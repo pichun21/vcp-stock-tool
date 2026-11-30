@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28 12:46",
+  "generated_at": "2026-11-30 09:13",
   "timezone": "Asia/Taipei",
   "new_feature_version": 2,
   "dual_snapshot_version": 1,
@@ -35,7 +35,7 @@
     "TW": {
       "data_date": "2026-11-27",
       "count": 5,
-      "scanned_at": "2026-11-27 22:52",
+      "scanned_at": "2026-11-30 09:13",
       "snapshot_type": "intraday"
     },
     "US": {
@@ -107,8 +107,8 @@
         "id": "^TWII",
         "label": "上市｜加權指數",
         "close": 39110.5,
-        "change_points": -151.89,
-        "change_pct": -0.39,
+        "change_points": null,
+        "change_pct": null,
         "data_time": "2026-11-27 13:25",
         "source": "Yahoo/yfinance intraday"
       },
@@ -297,9 +297,9 @@
         "heat_level": "warming",
         "heat_label": "🟠 資金升溫",
         "market_share_pct": 0.3,
-        "value_ratio": 0.89,
-        "breadth_pct": 56.0,
-        "avg_change_pct": 0.41,
+        "value_ratio": 0.88,
+        "breadth_pct": 53.8,
+        "avg_change_pct": 0.39,
         "vcp_count": 1,
         "breakout_count": 0,
         "vcp_stocks": [
@@ -314,23 +314,23 @@
           }
         ],
         "breakout_stocks": [],
-        "stock_count": 50,
+        "stock_count": 52,
         "data_date": "2026-11-27"
       },
       {
         "industry": "食品工業",
-        "heat_score": 73,
+        "heat_score": 72,
         "heat_level": "warming",
         "heat_label": "🟠 資金升溫",
-        "market_share_pct": 0.2,
+        "market_share_pct": 0.3,
         "value_ratio": 0.99,
-        "breadth_pct": 51.5,
-        "avg_change_pct": 0.32,
+        "breadth_pct": 50.0,
+        "avg_change_pct": 0.31,
         "vcp_count": 0,
         "breakout_count": 0,
         "vcp_stocks": [],
         "breakout_stocks": [],
-        "stock_count": 33,
+        "stock_count": 34,
         "data_date": "2026-11-27"
       },
       {
@@ -338,8 +338,8 @@
         "heat_score": 70,
         "heat_level": "warming",
         "heat_label": "🟠 資金升溫",
-        "market_share_pct": 4.7,
-        "value_ratio": 1.12,
+        "market_share_pct": 4.8,
+        "value_ratio": 1.11,
         "breadth_pct": 25.8,
         "avg_change_pct": -0.76,
         "vcp_count": 0,
@@ -355,7 +355,7 @@
         "heat_level": "warming",
         "heat_label": "🟠 資金升溫",
         "market_share_pct": 0.1,
-        "value_ratio": 1.05,
+        "value_ratio": 1.04,
         "breadth_pct": 50.0,
         "avg_change_pct": 0.42,
         "vcp_count": 0,
@@ -1125,7 +1125,7 @@
           "strongBreadthPct": 45,
           "volumeExpansionPct": 21,
           "moneyFlowScore": 20,
-          "priceStrengthScore": 60,
+          "priceStrengthScore": 58,
           "breakoutWeightedPct": 0,
           "nearPivotWeightedPct": 0,
           "vcpQualityScore": 0,
@@ -1166,7 +1166,7 @@
               "name": ""
             }
           ],
-          "marketReturnPct": -0.39
+          "marketReturnPct": 0.0
         },
         {
           "theme": "重電/強韌電網",
@@ -1177,7 +1177,7 @@
           },
           "weightMode": "evidence",
           "effectiveWeight": 3.55,
-          "heat": 26,
+          "heat": 25,
           "setup": 17,
           "lifecycle": "dormant",
           "lifecycleLabel": "休眠",
@@ -1185,7 +1185,7 @@
           "strongBreadthPct": 0,
           "volumeExpansionPct": 21,
           "moneyFlowScore": 20,
-          "priceStrengthScore": 43,
+          "priceStrengthScore": 38,
           "breakoutWeightedPct": 0,
           "nearPivotWeightedPct": 0,
           "vcpQualityScore": 0,
@@ -1226,7 +1226,7 @@
               "name": "士電"
             }
           ],
-          "marketReturnPct": -0.39
+          "marketReturnPct": 0.0
         },
         {
           "theme": "AI伺服器",
@@ -1245,7 +1245,7 @@
           "strongBreadthPct": 12,
           "volumeExpansionPct": 21,
           "moneyFlowScore": 20,
-          "priceStrengthScore": 37,
+          "priceStrengthScore": 33,
           "breakoutWeightedPct": 0,
           "nearPivotWeightedPct": 0,
           "vcpQualityScore": 0,
@@ -1286,7 +1286,7 @@
               "name": ""
             }
           ],
-          "marketReturnPct": -0.39
+          "marketReturnPct": 0.0
         },
         {
           "theme": "液冷",
@@ -1305,7 +1305,7 @@
           "strongBreadthPct": 13,
           "volumeExpansionPct": 21,
           "moneyFlowScore": 20,
-          "priceStrengthScore": 28,
+          "priceStrengthScore": 26,
           "breakoutWeightedPct": 0,
           "nearPivotWeightedPct": 0,
           "vcpQualityScore": 0,
@@ -1346,70 +1346,8 @@
               "name": "建準"
             }
           ],
-          "marketReturnPct": -0.39
+          "marketReturnPct": 0.0
         },
-        {
-          "theme": "AI電力基建",
-          "constituents": 12,
-          "evidenceCoverage": {
-            "verified": 11,
-            "total": 12
-          },
-          "weightMode": "evidence",
-          "effectiveWeight": 7.47,
-          "heat": 22,
-          "setup": 17,
-          "lifecycle": "dormant",
-          "lifecycleLabel": "休眠",
-          "breadthPct": 27,
-          "strongBreadthPct": 0,
-          "volumeExpansionPct": 21,
-          "moneyFlowScore": 20,
-          "priceStrengthScore": 31,
-          "breakoutWeightedPct": 0,
-          "nearPivotWeightedPct": 0,
-          "vcpQualityScore": 0,
-          "volumeDryupScore": 0,
-          "breakoutCount": 0,
-          "nearPivotCount": 0,
-          "newCandidateCount": 0,
-          "dominantSegments": [
-            "電源與 BBU",
-            "Power Rack"
-          ],
-          "topStocks": [
-            "2308",
-            "6282",
-            "3211",
-            "2301",
-            "3617"
-          ],
-          "topStockDetails": [
-            {
-              "symbol": "2308",
-              "name": "台達電"
-            },
-            {
-              "symbol": "6282",
-              "name": "康舒"
-            },
-            {
-              "symbol": "3211",
-              "name": "順達"
-            },
-            {
-              "symbol": "2301",
-              "name": "光寶科"
-            },
-            {
-              "symbol": "3617",
-              "name": ""
-            }
-          ],
-          "marketReturnPct": -0.39
-        }
-      ],
-      "setupTop5": [
         {
           "theme": "IC載板",
           "constituents": 4,
@@ -1427,7 +1365,7 @@
           "strongBreadthPct": 0,
           "volumeExpansionPct": 21,
           "moneyFlowScore": 20,
-          "priceStrengthScore": 30,
+          "priceStrengthScore": 25,
           "breakoutWeightedPct": 0,
           "nearPivotWeightedPct": 0,
           "vcpQualityScore": 0,
@@ -1463,8 +1401,10 @@
               "name": "臻鼎-KY"
             }
           ],
-          "marketReturnPct": -0.39
-        },
+          "marketReturnPct": 0.0
+        }
+      ],
+      "setupTop5": [
         {
           "theme": "機器人",
           "constituents": 17,
@@ -1482,7 +1422,7 @@
           "strongBreadthPct": 9,
           "volumeExpansionPct": 21,
           "moneyFlowScore": 20,
-          "priceStrengthScore": 32,
+          "priceStrengthScore": 27,
           "breakoutWeightedPct": 0,
           "nearPivotWeightedPct": 0,
           "vcpQualityScore": 0,
@@ -1523,7 +1463,67 @@
               "name": "宇隆"
             }
           ],
-          "marketReturnPct": -0.39
+          "marketReturnPct": 0.0
+        },
+        {
+          "theme": "AI電力基建",
+          "constituents": 12,
+          "evidenceCoverage": {
+            "verified": 11,
+            "total": 12
+          },
+          "weightMode": "evidence",
+          "effectiveWeight": 7.47,
+          "heat": 21,
+          "setup": 17,
+          "lifecycle": "dormant",
+          "lifecycleLabel": "休眠",
+          "breadthPct": 27,
+          "strongBreadthPct": 0,
+          "volumeExpansionPct": 21,
+          "moneyFlowScore": 20,
+          "priceStrengthScore": 26,
+          "breakoutWeightedPct": 0,
+          "nearPivotWeightedPct": 0,
+          "vcpQualityScore": 0,
+          "volumeDryupScore": 0,
+          "breakoutCount": 0,
+          "nearPivotCount": 0,
+          "newCandidateCount": 0,
+          "dominantSegments": [
+            "電源與 BBU",
+            "Power Rack"
+          ],
+          "topStocks": [
+            "2308",
+            "6282",
+            "3211",
+            "2301",
+            "3617"
+          ],
+          "topStockDetails": [
+            {
+              "symbol": "2308",
+              "name": "台達電"
+            },
+            {
+              "symbol": "6282",
+              "name": "康舒"
+            },
+            {
+              "symbol": "3211",
+              "name": "順達"
+            },
+            {
+              "symbol": "2301",
+              "name": "光寶科"
+            },
+            {
+              "symbol": "3617",
+              "name": ""
+            }
+          ],
+          "marketReturnPct": 0.0
         },
         {
           "theme": "先進封裝供應鏈",
@@ -1542,7 +1542,7 @@
           "strongBreadthPct": 5,
           "volumeExpansionPct": 21,
           "moneyFlowScore": 20,
-          "priceStrengthScore": 27,
+          "priceStrengthScore": 23,
           "breakoutWeightedPct": 0,
           "nearPivotWeightedPct": 0,
           "vcpQualityScore": 0,
@@ -1583,7 +1583,7 @@
               "name": "志聖"
             }
           ],
-          "marketReturnPct": -0.39
+          "marketReturnPct": 0.0
         },
         {
           "theme": "半導體設備",
@@ -1594,7 +1594,7 @@
           },
           "weightMode": "evidence",
           "effectiveWeight": 10.33,
-          "heat": 18,
+          "heat": 17,
           "setup": 16,
           "lifecycle": "dormant",
           "lifecycleLabel": "休眠",
@@ -1602,7 +1602,7 @@
           "strongBreadthPct": 0,
           "volumeExpansionPct": 21,
           "moneyFlowScore": 20,
-          "priceStrengthScore": 26,
+          "priceStrengthScore": 22,
           "breakoutWeightedPct": 0,
           "nearPivotWeightedPct": 0,
           "vcpQualityScore": 0,
@@ -1643,7 +1643,7 @@
               "name": ""
             }
           ],
-          "marketReturnPct": -0.39
+          "marketReturnPct": 0.0
         },
         {
           "theme": "AI PCB",
@@ -1662,7 +1662,7 @@
           "strongBreadthPct": 5,
           "volumeExpansionPct": 21,
           "moneyFlowScore": 20,
-          "priceStrengthScore": 16,
+          "priceStrengthScore": 13,
           "breakoutWeightedPct": 0,
           "nearPivotWeightedPct": 0,
           "vcpQualityScore": 0,
@@ -1703,7 +1703,7 @@
               "name": "建榮"
             }
           ],
-          "marketReturnPct": -0.39
+          "marketReturnPct": 0.0
         }
       ],
       "weightShadow": {
@@ -1725,7 +1725,7 @@
           },
           {
             "theme": "重電/強韌電網",
-            "heat": 29,
+            "heat": 28,
             "setup": 18,
             "constituents": 4,
             "topStocks": [
@@ -1737,7 +1737,7 @@
           },
           {
             "theme": "AI電力基建",
-            "heat": 28,
+            "heat": 27,
             "setup": 18,
             "constituents": 8,
             "topStocks": [
@@ -1762,20 +1762,6 @@
             ]
           },
           {
-            "theme": "IC載板",
-            "heat": 22,
-            "setup": 17,
-            "constituents": 4,
-            "topStocks": [
-              "3037",
-              "8046",
-              "3189",
-              "4958"
-            ]
-          }
-        ],
-        "setupTop5": [
-          {
             "theme": "機器人關鍵零組件",
             "heat": 21,
             "setup": 17,
@@ -1787,10 +1773,24 @@
               "2233",
               "4583"
             ]
+          }
+        ],
+        "setupTop5": [
+          {
+            "theme": "IC載板",
+            "heat": 21,
+            "setup": 17,
+            "constituents": 4,
+            "topStocks": [
+              "3037",
+              "8046",
+              "3189",
+              "4958"
+            ]
           },
           {
             "theme": "機器人",
-            "heat": 21,
+            "heat": 20,
             "setup": 17,
             "constituents": 14,
             "topStocks": [
@@ -1815,7 +1815,7 @@
           },
           {
             "theme": "先進封裝供應鏈",
-            "heat": 19,
+            "heat": 18,
             "setup": 16,
             "constituents": 16,
             "topStocks": [
@@ -1828,7 +1828,7 @@
           },
           {
             "theme": "CPO/矽光子",
-            "heat": 16,
+            "heat": 15,
             "setup": 16,
             "constituents": 14,
             "topStocks": [
@@ -72995,7 +72995,7 @@
       "4804": {
         "price": 3.27,
         "prev_close": 3.27,
-        "data_date": "2026-11-26",
+        "data_date": "2026-11-27",
         "name": "大略-KY",
         "source": "VCPulse scanner",
         "tt_count": 0,
@@ -73014,22 +73014,12 @@
         "prev_close": 5.54,
         "data_date": "2026-11-17",
         "name": "永冠-KY",
-        "source": "VCPulse scanner",
-        "tt_count": 0,
-        "tt_fail": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7
-        ]
+        "source": "VCPulse scanner"
       },
       "8084": {
         "price": 5.54,
         "prev_close": 5.54,
-        "data_date": "2026-11-26",
+        "data_date": "2026-11-27",
         "name": "巨虹",
         "source": "VCPulse scanner",
         "tt_count": 0,
@@ -73046,7 +73036,7 @@
       "8291": {
         "price": 52.0408,
         "prev_close": 52.0408,
-        "data_date": "2026-11-26",
+        "data_date": "2026-11-27",
         "name": "尚茂",
         "source": "VCPulse scanner",
         "tt_count": 3,
@@ -73078,7 +73068,7 @@
         "data_date": "2026-11-27",
         "name": "新纖",
         "source": "VCPulse scanner",
-        "rs_rating": 78,
+        "rs_rating": 77,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -73156,7 +73146,7 @@
         "data_date": "2026-11-27",
         "name": "廣豐",
         "source": "VCPulse scanner",
-        "rs_rating": 86,
+        "rs_rating": 87,
         "tt_count": 6,
         "tt_fail": [
           7
@@ -73571,7 +73561,7 @@
         "data_date": "2026-11-27",
         "name": "台聚",
         "source": "VCPulse scanner",
-        "rs_rating": 41,
+        "rs_rating": 39,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -73692,7 +73682,7 @@
         "data_date": "2026-11-27",
         "name": "東陽",
         "source": "VCPulse scanner",
-        "rs_rating": 24,
+        "rs_rating": 25,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -73807,7 +73797,7 @@
         "data_date": "2026-11-27",
         "name": "國喬",
         "source": "VCPulse scanner",
-        "rs_rating": 42,
+        "rs_rating": 40,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -73824,7 +73814,7 @@
         "data_date": "2026-11-27",
         "name": "聯成",
         "source": "VCPulse scanner",
-        "rs_rating": 59,
+        "rs_rating": 54,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -74030,7 +74020,7 @@
         "data_date": "2026-11-27",
         "name": "聯華",
         "source": "VCPulse scanner",
-        "rs_rating": 57,
+        "rs_rating": 58,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -74060,7 +74050,7 @@
         "data_date": "2026-11-27",
         "name": "聯華食",
         "source": "VCPulse scanner",
-        "rs_rating": 39,
+        "rs_rating": 40,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -74153,7 +74143,7 @@
         "data_date": "2026-11-27",
         "name": "台泥",
         "source": "VCPulse scanner",
-        "rs_rating": 73,
+        "rs_rating": 72,
         "tt_count": 5,
         "tt_fail": [
           5,
@@ -74166,7 +74156,7 @@
         "data_date": "2026-11-27",
         "name": "亞泥",
         "source": "VCPulse scanner",
-        "rs_rating": 57,
+        "rs_rating": 55,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -74320,8 +74310,8 @@
       },
       "3629": {
         "price": 10.8,
-        "prev_close": 10.6,
-        "data_date": "2026-11-26",
+        "prev_close": 10.8,
+        "data_date": "2026-11-27",
         "name": "地心引力",
         "source": "VCPulse scanner",
         "tt_count": 0,
@@ -74389,7 +74379,7 @@
         "data_date": "2026-11-27",
         "name": "貿聯-KY",
         "source": "VCPulse scanner",
-        "rs_rating": 64,
+        "rs_rating": 62,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -74420,7 +74410,7 @@
         "data_date": "2026-11-27",
         "name": "達邁",
         "source": "VCPulse scanner",
-        "rs_rating": 12,
+        "rs_rating": 11,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -74437,7 +74427,7 @@
         "data_date": "2026-11-27",
         "name": "神達",
         "source": "VCPulse scanner",
-        "rs_rating": 20,
+        "rs_rating": 21,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -74484,7 +74474,7 @@
         "data_date": "2026-11-27",
         "name": "上緯投控",
         "source": "VCPulse scanner",
-        "rs_rating": 23,
+        "rs_rating": 24,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -74547,7 +74537,7 @@
         "data_date": "2026-11-27",
         "name": "湧德",
         "source": "VCPulse scanner",
-        "rs_rating": 24,
+        "rs_rating": 25,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -74579,7 +74569,7 @@
         "data_date": "2026-11-27",
         "name": "營邦",
         "source": "VCPulse scanner",
-        "rs_rating": 74,
+        "rs_rating": 75,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -74593,7 +74583,7 @@
         "data_date": "2026-11-27",
         "name": "海華",
         "source": "VCPulse scanner",
-        "rs_rating": 5,
+        "rs_rating": 6,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -74624,7 +74614,7 @@
         "data_date": "2026-11-27",
         "name": "大聯大",
         "source": "VCPulse scanner",
-        "rs_rating": 47,
+        "rs_rating": 49,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -74750,7 +74740,7 @@
         "data_date": "2026-11-27",
         "name": "合勤控",
         "source": "VCPulse scanner",
-        "rs_rating": 37,
+        "rs_rating": 36,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -74895,7 +74885,7 @@
         "data_date": "2026-11-27",
         "name": "定穎投控",
         "source": "VCPulse scanner",
-        "rs_rating": 77,
+        "rs_rating": 78,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -75056,7 +75046,7 @@
         "data_date": "2026-11-27",
         "name": "晟德",
         "source": "VCPulse scanner",
-        "rs_rating": 16,
+        "rs_rating": 15,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -75217,8 +75207,8 @@
       },
       "4139": {
         "price": 36.45,
-        "prev_close": 35.45,
-        "data_date": "2026-11-26",
+        "prev_close": 36.45,
+        "data_date": "2026-11-27",
         "name": "馬光-KY",
         "source": "VCPulse scanner",
         "tt_count": 6,
@@ -75312,7 +75302,7 @@
         "data_date": "2026-11-27",
         "name": "訊映",
         "source": "VCPulse scanner",
-        "rs_rating": 62,
+        "rs_rating": 63,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -75343,7 +75333,7 @@
         "data_date": "2026-11-27",
         "name": "元創精密",
         "source": "VCPulse scanner",
-        "rs_rating": 40,
+        "rs_rating": 39,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -75357,8 +75347,8 @@
       },
       "3684": {
         "price": 43.5,
-        "prev_close": 42.05,
-        "data_date": "2026-11-26",
+        "prev_close": 43.5,
+        "data_date": "2026-11-27",
         "name": "榮昌",
         "source": "VCPulse scanner",
         "tt_count": 0,
@@ -75378,7 +75368,7 @@
         "data_date": "2026-11-27",
         "name": "飛宏",
         "source": "VCPulse scanner",
-        "rs_rating": 4,
+        "rs_rating": 5,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -75396,7 +75386,7 @@
         "data_date": "2026-11-27",
         "name": "TPK-KY",
         "source": "VCPulse scanner",
-        "rs_rating": 44,
+        "rs_rating": 46,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -75412,7 +75402,7 @@
         "data_date": "2026-11-27",
         "name": "德微",
         "source": "VCPulse scanner",
-        "rs_rating": 48,
+        "rs_rating": 46,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -75489,7 +75479,7 @@
         "data_date": "2026-11-27",
         "name": "台達電",
         "source": "VCPulse scanner",
-        "rs_rating": 23,
+        "rs_rating": 22,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -75505,7 +75495,7 @@
         "data_date": "2026-11-27",
         "name": "金寶",
         "source": "VCPulse scanner",
-        "rs_rating": 29,
+        "rs_rating": 28,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -75522,7 +75512,7 @@
         "data_date": "2026-11-27",
         "name": "麗正",
         "source": "VCPulse scanner",
-        "rs_rating": 82,
+        "rs_rating": 83,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -75536,7 +75526,7 @@
         "data_date": "2026-11-27",
         "name": "楠梓電",
         "source": "VCPulse scanner",
-        "rs_rating": 51,
+        "rs_rating": 49,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -75551,7 +75541,7 @@
         "data_date": "2026-11-27",
         "name": "鴻海",
         "source": "VCPulse scanner",
-        "rs_rating": 49,
+        "rs_rating": 50,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -75564,7 +75554,7 @@
       "2321": {
         "price": 30.5,
         "prev_close": 30.5,
-        "data_date": "2026-11-26",
+        "data_date": "2026-11-27",
         "name": "東訊",
         "source": "VCPulse scanner",
         "tt_count": 5,
@@ -75613,7 +75603,7 @@
         "data_date": "2026-11-27",
         "name": "華通",
         "source": "VCPulse scanner",
-        "rs_rating": 77,
+        "rs_rating": 78,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -75677,7 +75667,7 @@
         "data_date": "2026-11-27",
         "name": "三商電",
         "source": "VCPulse scanner",
-        "rs_rating": 18,
+        "rs_rating": 17,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -75695,7 +75685,7 @@
         "data_date": "2026-11-27",
         "name": "興勤",
         "source": "VCPulse scanner",
-        "rs_rating": 12,
+        "rs_rating": 13,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -75711,7 +75701,7 @@
         "data_date": "2026-11-27",
         "name": "光寶科",
         "source": "VCPulse scanner",
-        "rs_rating": 44,
+        "rs_rating": 43,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -75822,7 +75812,7 @@
         "data_date": "2026-11-27",
         "name": "菱生",
         "source": "VCPulse scanner",
-        "rs_rating": 22,
+        "rs_rating": 23,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -75882,7 +75872,7 @@
         "data_date": "2026-11-27",
         "name": "百達-KY",
         "source": "VCPulse scanner",
-        "rs_rating": 13,
+        "rs_rating": 12,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -75912,7 +75902,7 @@
         "data_date": "2026-11-27",
         "name": "佳世達",
         "source": "VCPulse scanner",
-        "rs_rating": 46,
+        "rs_rating": 48,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -75977,7 +75967,7 @@
         "data_date": "2026-11-27",
         "name": "英業達",
         "source": "VCPulse scanner",
-        "rs_rating": 25,
+        "rs_rating": 24,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -76038,7 +76028,7 @@
         "data_date": "2026-11-27",
         "name": "中華",
         "source": "VCPulse scanner",
-        "rs_rating": 44,
+        "rs_rating": 45,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -76055,7 +76045,7 @@
         "data_date": "2026-11-27",
         "name": "三陽工業",
         "source": "VCPulse scanner",
-        "rs_rating": 69,
+        "rs_rating": 70,
         "tt_count": 5,
         "tt_fail": [
           5,
@@ -76117,7 +76107,7 @@
         "data_date": "2026-11-27",
         "name": "大甲",
         "source": "VCPulse scanner",
-        "rs_rating": 98,
+        "rs_rating": 99,
         "tt_count": 5,
         "tt_fail": [
           5,
@@ -76212,8 +76202,8 @@
       },
       "2235": {
         "price": 30.7,
-        "prev_close": 29.9,
-        "data_date": "2026-11-26",
+        "prev_close": 30.7,
+        "data_date": "2026-11-27",
         "name": "謚源",
         "source": "VCPulse scanner",
         "tt_count": 3,
@@ -76486,7 +76476,7 @@
         "data_date": "2026-11-27",
         "name": "瑞昱",
         "source": "VCPulse scanner",
-        "rs_rating": 90,
+        "rs_rating": 89,
         "tt_count": 7,
         "tt_fail": []
       },
@@ -76531,7 +76521,7 @@
         "data_date": "2026-11-27",
         "name": "亞德客-KY",
         "source": "VCPulse scanner",
-        "rs_rating": 29,
+        "rs_rating": 30,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -76604,7 +76594,7 @@
         "data_date": "2026-11-27",
         "name": "南亞科",
         "source": "VCPulse scanner",
-        "rs_rating": 76,
+        "rs_rating": 75,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -76666,7 +76656,7 @@
         "data_date": "2026-11-27",
         "name": "漢唐",
         "source": "VCPulse scanner",
-        "rs_rating": 52,
+        "rs_rating": 53,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -76683,7 +76673,7 @@
         "data_date": "2026-11-27",
         "name": "億光",
         "source": "VCPulse scanner",
-        "rs_rating": 66,
+        "rs_rating": 67,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -76714,7 +76704,7 @@
         "data_date": "2026-11-27",
         "name": "國碩",
         "source": "VCPulse scanner",
-        "rs_rating": 46,
+        "rs_rating": 50,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -76732,7 +76722,7 @@
         "data_date": "2026-11-27",
         "name": "映泰",
         "source": "VCPulse scanner",
-        "rs_rating": 54,
+        "rs_rating": 55,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -76764,7 +76754,7 @@
         "data_date": "2026-11-27",
         "name": "京元電子",
         "source": "VCPulse scanner",
-        "rs_rating": 17,
+        "rs_rating": 18,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -76798,7 +76788,7 @@
         "data_date": "2026-11-27",
         "name": "創見",
         "source": "VCPulse scanner",
-        "rs_rating": 55,
+        "rs_rating": 59,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -76964,7 +76954,7 @@
         "data_date": "2026-11-27",
         "name": "廣達",
         "source": "VCPulse scanner",
-        "rs_rating": 50,
+        "rs_rating": 49,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -76980,7 +76970,7 @@
         "data_date": "2026-11-27",
         "name": "台光電",
         "source": "VCPulse scanner",
-        "rs_rating": 86,
+        "rs_rating": 87,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -77142,7 +77132,7 @@
         "data_date": "2026-11-27",
         "name": "偉詮電",
         "source": "VCPulse scanner",
-        "rs_rating": 24,
+        "rs_rating": 22,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -77209,7 +77199,7 @@
         "data_date": "2026-11-27",
         "name": "建準",
         "source": "VCPulse scanner",
-        "rs_rating": 26,
+        "rs_rating": 27,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -77290,15 +77280,14 @@
         "data_date": "2026-11-27",
         "name": "名軒",
         "source": "VCPulse scanner",
-        "tt_count": 0,
+        "tt_count": 1,
         "tt_fail": [
           1,
           2,
           3,
           4,
           5,
-          6,
-          7
+          6
         ]
       },
       "1441": {
@@ -77324,7 +77313,7 @@
         "data_date": "2026-11-27",
         "name": "南紡",
         "source": "VCPulse scanner",
-        "rs_rating": 36,
+        "rs_rating": 37,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -77356,7 +77345,7 @@
         "data_date": "2026-11-27",
         "name": "華邦電",
         "source": "VCPulse scanner",
-        "rs_rating": 50,
+        "rs_rating": 49,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -77402,7 +77391,7 @@
         "data_date": "2026-11-27",
         "name": "致茂",
         "source": "VCPulse scanner",
-        "rs_rating": 21,
+        "rs_rating": 23,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -77417,7 +77406,7 @@
         "data_date": "2026-11-27",
         "name": "國巨*",
         "source": "VCPulse scanner",
-        "rs_rating": 46,
+        "rs_rating": 48,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -77516,7 +77505,7 @@
         "data_date": "2026-11-27",
         "name": "友訊",
         "source": "VCPulse scanner",
-        "rs_rating": 56,
+        "rs_rating": 55,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -77546,7 +77535,7 @@
         "data_date": "2026-11-27",
         "name": "順德",
         "source": "VCPulse scanner",
-        "rs_rating": 39,
+        "rs_rating": 38,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -77561,7 +77550,7 @@
         "data_date": "2026-11-27",
         "name": "光罩",
         "source": "VCPulse scanner",
-        "rs_rating": 41,
+        "rs_rating": 40,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -77579,7 +77568,7 @@
         "data_date": "2026-11-27",
         "name": "台亞",
         "source": "VCPulse scanner",
-        "rs_rating": 63,
+        "rs_rating": 62,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -77679,7 +77668,7 @@
         "data_date": "2026-11-27",
         "name": "萬海",
         "source": "VCPulse scanner",
-        "rs_rating": 79,
+        "rs_rating": 78,
         "tt_count": 6,
         "tt_fail": [
           5
@@ -77769,7 +77758,7 @@
         "data_date": "2026-11-27",
         "name": "漢翔",
         "source": "VCPulse scanner",
-        "rs_rating": 39,
+        "rs_rating": 40,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -77785,7 +77774,7 @@
         "data_date": "2026-11-27",
         "name": "台驊控股",
         "source": "VCPulse scanner",
-        "rs_rating": 70,
+        "rs_rating": 71,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -77815,7 +77804,7 @@
         "data_date": "2026-11-27",
         "name": "慧洋-KY",
         "source": "VCPulse scanner",
-        "rs_rating": 82,
+        "rs_rating": 81,
         "tt_count": 6,
         "tt_fail": [
           5
@@ -77875,7 +77864,7 @@
         "data_date": "2026-11-27",
         "name": "長榮航太",
         "source": "VCPulse scanner",
-        "rs_rating": 59,
+        "rs_rating": 60,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -77919,7 +77908,7 @@
         "data_date": "2026-11-27",
         "name": "華固",
         "source": "VCPulse scanner",
-        "rs_rating": 52,
+        "rs_rating": 53,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -77967,7 +77956,7 @@
         "data_date": "2026-11-27",
         "name": "國產",
         "source": "VCPulse scanner",
-        "rs_rating": 60,
+        "rs_rating": 61,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -78046,7 +78035,7 @@
         "data_date": "2026-11-27",
         "name": "立隆電",
         "source": "VCPulse scanner",
-        "rs_rating": 33,
+        "rs_rating": 35,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -78144,7 +78133,7 @@
         "data_date": "2026-11-27",
         "name": "新興",
         "source": "VCPulse scanner",
-        "rs_rating": 68,
+        "rs_rating": 65,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -78160,7 +78149,7 @@
         "data_date": "2026-11-27",
         "name": "裕民",
         "source": "VCPulse scanner",
-        "rs_rating": 67,
+        "rs_rating": 66,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -78270,7 +78259,7 @@
         "data_date": "2026-11-27",
         "name": "茂訊",
         "source": "VCPulse scanner",
-        "rs_rating": 53,
+        "rs_rating": 54,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -78321,7 +78310,7 @@
         "data_date": "2026-11-27",
         "name": "倚強科",
         "source": "VCPulse scanner",
-        "rs_rating": 79,
+        "rs_rating": 78,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -78335,7 +78324,7 @@
         "data_date": "2026-11-27",
         "name": "台嘉碩",
         "source": "VCPulse scanner",
-        "rs_rating": 72,
+        "rs_rating": 73,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -78461,7 +78450,7 @@
         "data_date": "2026-11-27",
         "name": "光環",
         "source": "VCPulse scanner",
-        "rs_rating": 83,
+        "rs_rating": 80,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -78475,7 +78464,7 @@
         "data_date": "2026-11-27",
         "name": "千如",
         "source": "VCPulse scanner",
-        "rs_rating": 39,
+        "rs_rating": 42,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -78582,8 +78571,8 @@
       },
       "2949": {
         "price": 52.5,
-        "prev_close": 51.1,
-        "data_date": "2026-11-26",
+        "prev_close": 52.5,
+        "data_date": "2026-11-27",
         "name": "欣新網",
         "source": "VCPulse scanner",
         "tt_count": 1,
@@ -78662,7 +78651,7 @@
         "data_date": "2026-11-27",
         "name": "冠德",
         "source": "VCPulse scanner",
-        "rs_rating": 66,
+        "rs_rating": 67,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -78835,7 +78824,7 @@
         "data_date": "2026-11-27",
         "name": "愛山林",
         "source": "VCPulse scanner",
-        "rs_rating": 62,
+        "rs_rating": 63,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -78901,7 +78890,7 @@
         "data_date": "2026-11-27",
         "name": "根基",
         "source": "VCPulse scanner",
-        "rs_rating": 73,
+        "rs_rating": 74,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -78965,7 +78954,7 @@
         "data_date": "2026-11-27",
         "name": "欣銓",
         "source": "VCPulse scanner",
-        "rs_rating": 59,
+        "rs_rating": 64,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -79085,7 +79074,7 @@
         "data_date": "2026-11-27",
         "name": "國票金",
         "source": "VCPulse scanner",
-        "rs_rating": 54,
+        "rs_rating": 53,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -79126,7 +79115,7 @@
         "data_date": "2026-11-27",
         "name": "潤泰全",
         "source": "VCPulse scanner",
-        "rs_rating": 60,
+        "rs_rating": 61,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -79239,8 +79228,8 @@
       },
       "2937": {
         "price": 43.45,
-        "prev_close": 43.95,
-        "data_date": "2026-11-26",
+        "prev_close": 43.45,
+        "data_date": "2026-11-27",
         "name": "集雅社",
         "source": "VCPulse scanner",
         "tt_count": 5,
@@ -79303,7 +79292,7 @@
         "data_date": "2026-11-27",
         "name": "晶豪科",
         "source": "VCPulse scanner",
-        "rs_rating": 81,
+        "rs_rating": 82,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -79391,7 +79380,7 @@
         "data_date": "2026-11-27",
         "name": "豐達科",
         "source": "VCPulse scanner",
-        "rs_rating": 75,
+        "rs_rating": 79,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -79501,7 +79490,7 @@
         "data_date": "2026-11-27",
         "name": "吉祥全",
         "source": "VCPulse scanner",
-        "rs_rating": 88,
+        "rs_rating": 86,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -79515,7 +79504,7 @@
         "data_date": "2026-11-27",
         "name": "華新科",
         "source": "VCPulse scanner",
-        "rs_rating": 78,
+        "rs_rating": 79,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -79530,7 +79519,7 @@
         "data_date": "2026-11-27",
         "name": "揚博",
         "source": "VCPulse scanner",
-        "rs_rating": 58,
+        "rs_rating": 57,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -79545,7 +79534,7 @@
         "data_date": "2026-11-27",
         "name": "普安",
         "source": "VCPulse scanner",
-        "rs_rating": 14,
+        "rs_rating": 16,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -79673,7 +79662,7 @@
         "data_date": "2026-11-27",
         "name": "盟立",
         "source": "VCPulse scanner",
-        "rs_rating": 89,
+        "rs_rating": 90,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -79716,7 +79705,7 @@
         "data_date": "2026-11-27",
         "name": "三商",
         "source": "VCPulse scanner",
-        "rs_rating": 35,
+        "rs_rating": 34,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -79781,7 +79770,7 @@
         "data_date": "2026-11-27",
         "name": "統一超",
         "source": "VCPulse scanner",
-        "rs_rating": 55,
+        "rs_rating": 54,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -79858,7 +79847,7 @@
         "data_date": "2026-11-27",
         "name": "強茂",
         "source": "VCPulse scanner",
-        "rs_rating": 29,
+        "rs_rating": 28,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -79891,7 +79880,7 @@
         "data_date": "2026-11-27",
         "name": "百容",
         "source": "VCPulse scanner",
-        "rs_rating": 67,
+        "rs_rating": 68,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -79920,14 +79909,15 @@
         "data_date": "2026-11-27",
         "name": "兆赫",
         "source": "VCPulse scanner",
-        "rs_rating": 23,
-        "tt_count": 1,
+        "rs_rating": 20,
+        "tt_count": 0,
         "tt_fail": [
           1,
           2,
           3,
           4,
           5,
+          6,
           7
         ]
       },
@@ -79937,7 +79927,7 @@
         "data_date": "2026-11-27",
         "name": "大毅",
         "source": "VCPulse scanner",
-        "rs_rating": 54,
+        "rs_rating": 58,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -79964,7 +79954,7 @@
         "data_date": "2026-11-27",
         "name": "台星科",
         "source": "VCPulse scanner",
-        "rs_rating": 30,
+        "rs_rating": 31,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -80011,7 +80001,7 @@
         "data_date": "2026-11-27",
         "name": "亞光",
         "source": "VCPulse scanner",
-        "rs_rating": 27,
+        "rs_rating": 28,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -80028,7 +80018,7 @@
         "data_date": "2026-11-27",
         "name": "威強電",
         "source": "VCPulse scanner",
-        "rs_rating": 49,
+        "rs_rating": 48,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -80044,7 +80034,7 @@
         "data_date": "2026-11-27",
         "name": "信邦",
         "source": "VCPulse scanner",
-        "rs_rating": 65,
+        "rs_rating": 66,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -80204,7 +80194,7 @@
         "data_date": "2026-11-27",
         "name": "欣興",
         "source": "VCPulse scanner",
-        "rs_rating": 92,
+        "rs_rating": 91,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -80268,7 +80258,7 @@
         "data_date": "2026-11-27",
         "name": "晶技",
         "source": "VCPulse scanner",
-        "rs_rating": 60,
+        "rs_rating": 61,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -80283,7 +80273,7 @@
         "data_date": "2026-11-27",
         "name": "奇鋐",
         "source": "VCPulse scanner",
-        "rs_rating": 91,
+        "rs_rating": 92,
         "tt_count": 5,
         "tt_fail": [
           1,
@@ -80313,7 +80303,7 @@
         "data_date": "2026-11-27",
         "name": "文曄",
         "source": "VCPulse scanner",
-        "rs_rating": 50,
+        "rs_rating": 51,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -80329,7 +80319,7 @@
         "data_date": "2026-11-27",
         "name": "增你強",
         "source": "VCPulse scanner",
-        "rs_rating": 60,
+        "rs_rating": 63,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -80390,7 +80380,7 @@
         "data_date": "2026-11-27",
         "name": "健鼎",
         "source": "VCPulse scanner",
-        "rs_rating": 83,
+        "rs_rating": 84,
         "tt_count": 5,
         "tt_fail": [
           1,
@@ -80403,7 +80393,7 @@
         "data_date": "2026-11-27",
         "name": "聯亞",
         "source": "VCPulse scanner",
-        "rs_rating": 80,
+        "rs_rating": 81,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -80431,7 +80421,7 @@
       "3085": {
         "price": 14.5,
         "prev_close": 14.5,
-        "data_date": "2026-11-26",
+        "data_date": "2026-11-27",
         "name": "新零售",
         "source": "VCPulse scanner",
         "tt_count": 0,
@@ -80561,7 +80551,7 @@
         "data_date": "2026-11-27",
         "name": "銘異",
         "source": "VCPulse scanner",
-        "rs_rating": 23,
+        "rs_rating": 25,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -80642,7 +80632,7 @@
       "3064": {
         "price": 12.5,
         "prev_close": 12.5,
-        "data_date": "2026-11-26",
+        "data_date": "2026-11-27",
         "name": "泰偉",
         "source": "VCPulse scanner",
         "tt_count": 0,
@@ -80696,7 +80686,7 @@
         "data_date": "2026-11-27",
         "name": "艾訊",
         "source": "VCPulse scanner",
-        "rs_rating": 58,
+        "rs_rating": 59,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -80711,7 +80701,7 @@
         "data_date": "2026-11-27",
         "name": "日電貿",
         "source": "VCPulse scanner",
-        "rs_rating": 33,
+        "rs_rating": 34,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -80760,7 +80750,7 @@
         "data_date": "2026-11-27",
         "name": "台灣大",
         "source": "VCPulse scanner",
-        "rs_rating": 80,
+        "rs_rating": 81,
         "tt_count": 5,
         "tt_fail": [
           5,
@@ -80789,7 +80779,7 @@
         "data_date": "2026-11-27",
         "name": "穩懋",
         "source": "VCPulse scanner",
-        "rs_rating": 96,
+        "rs_rating": 95,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -80831,7 +80821,7 @@
       "3118": {
         "price": 29.65,
         "prev_close": 29.65,
-        "data_date": "2026-11-26",
+        "data_date": "2026-11-27",
         "name": "進階",
         "source": "VCPulse scanner",
         "tt_count": 1,
@@ -81061,7 +81051,7 @@
         "data_date": "2026-11-27",
         "name": "泰谷",
         "source": "VCPulse scanner",
-        "rs_rating": 17,
+        "rs_rating": 18,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -81089,8 +81079,8 @@
       },
       "3191": {
         "price": 14.5,
-        "prev_close": 14.4,
-        "data_date": "2026-11-26",
+        "prev_close": 14.5,
+        "data_date": "2026-11-27",
         "name": "雲嘉南",
         "source": "VCPulse scanner",
         "tt_count": 1,
@@ -81141,7 +81131,7 @@
         "data_date": "2026-11-27",
         "name": "臺慶科",
         "source": "VCPulse scanner",
-        "rs_rating": 28,
+        "rs_rating": 29,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -81240,7 +81230,7 @@
         "data_date": "2026-11-27",
         "name": "精材",
         "source": "VCPulse scanner",
-        "rs_rating": 95,
+        "rs_rating": 94,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -81333,7 +81323,7 @@
         "data_date": "2026-11-27",
         "name": "晶宏",
         "source": "VCPulse scanner",
-        "rs_rating": 68,
+        "rs_rating": 63,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -81442,7 +81432,7 @@
         "data_date": "2026-11-27",
         "name": "波若威",
         "source": "VCPulse scanner",
-        "rs_rating": 11,
+        "rs_rating": 9,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -81570,7 +81560,7 @@
         "data_date": "2026-11-27",
         "name": "新日興",
         "source": "VCPulse scanner",
-        "rs_rating": 1,
+        "rs_rating": 2,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -81620,7 +81610,7 @@
         "data_date": "2026-11-27",
         "name": "閎暉",
         "source": "VCPulse scanner",
-        "rs_rating": 74,
+        "rs_rating": 73,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -81635,7 +81625,7 @@
         "data_date": "2026-11-27",
         "name": "弘憶股",
         "source": "VCPulse scanner",
-        "rs_rating": 22,
+        "rs_rating": 23,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -81748,7 +81738,7 @@
         "data_date": "2026-11-27",
         "name": "德律",
         "source": "VCPulse scanner",
-        "rs_rating": 48,
+        "rs_rating": 47,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -81763,7 +81753,7 @@
         "data_date": "2026-11-27",
         "name": "佰鴻",
         "source": "VCPulse scanner",
-        "rs_rating": 61,
+        "rs_rating": 62,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -81811,7 +81801,7 @@
         "data_date": "2026-11-27",
         "name": "聯詠",
         "source": "VCPulse scanner",
-        "rs_rating": 61,
+        "rs_rating": 62,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -81826,7 +81816,7 @@
         "data_date": "2026-11-27",
         "name": "凌航",
         "source": "VCPulse scanner",
-        "rs_rating": 46,
+        "rs_rating": 49,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -81907,7 +81897,7 @@
         "data_date": "2026-11-27",
         "name": "漢科",
         "source": "VCPulse scanner",
-        "rs_rating": 31,
+        "rs_rating": 32,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -81972,7 +81962,7 @@
         "data_date": "2026-11-27",
         "name": "雙鴻",
         "source": "VCPulse scanner",
-        "rs_rating": 28,
+        "rs_rating": 29,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -82059,7 +82049,7 @@
         "data_date": "2026-11-27",
         "name": "宜特",
         "source": "VCPulse scanner",
-        "rs_rating": 20,
+        "rs_rating": 21,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -82076,7 +82066,7 @@
         "data_date": "2026-11-27",
         "name": "東浦",
         "source": "VCPulse scanner",
-        "rs_rating": 47,
+        "rs_rating": 48,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -82092,7 +82082,7 @@
         "data_date": "2026-11-27",
         "name": "鈊象",
         "source": "VCPulse scanner",
-        "rs_rating": 78,
+        "rs_rating": 79,
         "tt_count": 6,
         "tt_fail": [
           6
@@ -82184,7 +82174,7 @@
         "data_date": "2026-11-27",
         "name": "昇貿",
         "source": "VCPulse scanner",
-        "rs_rating": 39,
+        "rs_rating": 40,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -82201,7 +82191,7 @@
         "data_date": "2026-11-27",
         "name": "明泰",
         "source": "VCPulse scanner",
-        "rs_rating": 45,
+        "rs_rating": 47,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -82267,7 +82257,7 @@
         "data_date": "2026-11-27",
         "name": "雙鍵",
         "source": "VCPulse scanner",
-        "rs_rating": 10,
+        "rs_rating": 8,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -82330,7 +82320,7 @@
         "data_date": "2026-11-27",
         "name": "材料*-KY",
         "source": "VCPulse scanner",
-        "rs_rating": 18,
+        "rs_rating": 19,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -82395,7 +82385,7 @@
         "data_date": "2026-11-27",
         "name": "聯光通",
         "source": "VCPulse scanner",
-        "rs_rating": 47,
+        "rs_rating": 46,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -82411,7 +82401,7 @@
         "data_date": "2026-11-27",
         "name": "遠傳",
         "source": "VCPulse scanner",
-        "rs_rating": 79,
+        "rs_rating": 78,
         "tt_count": 5,
         "tt_fail": [
           5,
@@ -82499,7 +82489,7 @@
         "data_date": "2026-11-27",
         "name": "勤凱",
         "source": "VCPulse scanner",
-        "rs_rating": 50,
+        "rs_rating": 49,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -82532,7 +82522,7 @@
         "data_date": "2026-11-27",
         "name": "敦泰",
         "source": "VCPulse scanner",
-        "rs_rating": 18,
+        "rs_rating": 19,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -82677,7 +82667,7 @@
         "data_date": "2026-11-27",
         "name": "牧德",
         "source": "VCPulse scanner",
-        "rs_rating": 34,
+        "rs_rating": 33,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -82824,7 +82814,7 @@
         "data_date": "2026-11-27",
         "name": "神準",
         "source": "VCPulse scanner",
-        "rs_rating": 12,
+        "rs_rating": 13,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -82883,7 +82873,7 @@
         "data_date": "2026-11-27",
         "name": "有成精密",
         "source": "VCPulse scanner",
-        "rs_rating": 72,
+        "rs_rating": 71,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -82945,7 +82935,7 @@
         "data_date": "2026-11-27",
         "name": "緯致",
         "source": "VCPulse scanner",
-        "rs_rating": 34,
+        "rs_rating": 33,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -82962,7 +82952,7 @@
         "data_date": "2026-11-27",
         "name": "光鋐",
         "source": "VCPulse scanner",
-        "rs_rating": 65,
+        "rs_rating": 62,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -82977,7 +82967,7 @@
         "data_date": "2026-11-27",
         "name": "前鼎",
         "source": "VCPulse scanner",
-        "rs_rating": 73,
+        "rs_rating": 71,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -82992,7 +82982,7 @@
         "data_date": "2026-11-27",
         "name": "臻鼎-KY",
         "source": "VCPulse scanner",
-        "rs_rating": 90,
+        "rs_rating": 89,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -83024,7 +83014,7 @@
         "data_date": "2026-11-27",
         "name": "譜瑞-KY",
         "source": "VCPulse scanner",
-        "rs_rating": 7,
+        "rs_rating": 8,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -83055,7 +83045,7 @@
         "data_date": "2026-11-27",
         "name": "立積",
         "source": "VCPulse scanner",
-        "rs_rating": 8,
+        "rs_rating": 7,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -83073,7 +83063,7 @@
         "data_date": "2026-11-27",
         "name": "IET-KY",
         "source": "VCPulse scanner",
-        "rs_rating": 19,
+        "rs_rating": 18,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -83120,7 +83110,7 @@
         "data_date": "2026-11-27",
         "name": "正文",
         "source": "VCPulse scanner",
-        "rs_rating": 46,
+        "rs_rating": 48,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -83199,7 +83189,7 @@
         "data_date": "2026-11-27",
         "name": "大立",
         "source": "VCPulse scanner",
-        "rs_rating": 31,
+        "rs_rating": 30,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -83370,7 +83360,7 @@
         "data_date": "2026-11-27",
         "name": "泓瀚",
         "source": "VCPulse scanner",
-        "rs_rating": 85,
+        "rs_rating": 86,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -83418,7 +83408,7 @@
         "data_date": "2026-11-27",
         "name": "州巧",
         "source": "VCPulse scanner",
-        "rs_rating": 59,
+        "rs_rating": 60,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -83451,7 +83441,7 @@
         "data_date": "2026-11-27",
         "name": "凡甲",
         "source": "VCPulse scanner",
-        "rs_rating": 13,
+        "rs_rating": 14,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -83513,8 +83503,8 @@
       },
       "3489": {
         "price": 22.3,
-        "prev_close": 22.0,
-        "data_date": "2026-11-26",
+        "prev_close": 22.3,
+        "data_date": "2026-11-27",
         "name": "森寶",
         "source": "VCPulse scanner",
         "tt_count": 4,
@@ -83640,7 +83630,7 @@
         "data_date": "2026-11-27",
         "name": "聯一光",
         "source": "VCPulse scanner",
-        "rs_rating": 99,
+        "rs_rating": 98,
         "tt_count": 5,
         "tt_fail": [
           5,
@@ -83682,7 +83672,7 @@
         "data_date": "2026-11-27",
         "name": "利機",
         "source": "VCPulse scanner",
-        "rs_rating": 31,
+        "rs_rating": 32,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -83748,7 +83738,7 @@
         "data_date": "2026-11-27",
         "name": "聯嘉投控",
         "source": "VCPulse scanner",
-        "rs_rating": 56,
+        "rs_rating": 57,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -83853,7 +83843,7 @@
         "data_date": "2026-11-27",
         "name": "陽程",
         "source": "VCPulse scanner",
-        "rs_rating": 95,
+        "rs_rating": 96,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -83951,7 +83941,7 @@
         "data_date": "2026-11-27",
         "name": "單井",
         "source": "VCPulse scanner",
-        "rs_rating": 20,
+        "rs_rating": 19,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -84061,7 +84051,7 @@
         "data_date": "2026-11-27",
         "name": "由田",
         "source": "VCPulse scanner",
-        "rs_rating": 34,
+        "rs_rating": 33,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -84183,7 +84173,7 @@
         "data_date": "2026-11-27",
         "name": "台勝科",
         "source": "VCPulse scanner",
-        "rs_rating": 64,
+        "rs_rating": 55,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -84197,7 +84187,7 @@
         "data_date": "2026-11-27",
         "name": "嘉澤",
         "source": "VCPulse scanner",
-        "rs_rating": 55,
+        "rs_rating": 57,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -84213,7 +84203,7 @@
         "data_date": "2026-11-27",
         "name": "晶彩科",
         "source": "VCPulse scanner",
-        "rs_rating": 5,
+        "rs_rating": 4,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -84280,7 +84270,7 @@
         "data_date": "2026-11-27",
         "name": "瑞鼎",
         "source": "VCPulse scanner",
-        "rs_rating": 39,
+        "rs_rating": 40,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -84474,7 +84464,7 @@
         "data_date": "2026-11-27",
         "name": "友威科",
         "source": "VCPulse scanner",
-        "rs_rating": 63,
+        "rs_rating": 59,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -84489,7 +84479,7 @@
         "data_date": "2026-11-27",
         "name": "博磊",
         "source": "VCPulse scanner",
-        "rs_rating": 7,
+        "rs_rating": 8,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -84505,7 +84495,7 @@
         "data_date": "2026-11-27",
         "name": "辛耘",
         "source": "VCPulse scanner",
-        "rs_rating": 30,
+        "rs_rating": 31,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -84635,7 +84625,7 @@
         "data_date": "2026-11-27",
         "name": "全球傳動",
         "source": "VCPulse scanner",
-        "rs_rating": 40,
+        "rs_rating": 41,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -84651,7 +84641,7 @@
         "data_date": "2026-11-27",
         "name": "晟田",
         "source": "VCPulse scanner",
-        "rs_rating": 35,
+        "rs_rating": 36,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -84869,8 +84859,8 @@
       },
       "4550": {
         "price": 23.25,
-        "prev_close": 23.95,
-        "data_date": "2026-11-26",
+        "prev_close": 23.25,
+        "data_date": "2026-11-27",
         "name": "長佳",
         "source": "VCPulse scanner",
         "tt_count": 1,
@@ -84905,7 +84895,7 @@
         "data_date": "2026-11-27",
         "name": "協易機",
         "source": "VCPulse scanner",
-        "rs_rating": 56,
+        "rs_rating": 57,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -84938,7 +84928,7 @@
         "data_date": "2026-11-27",
         "name": "達航科技",
         "source": "VCPulse scanner",
-        "rs_rating": 41,
+        "rs_rating": 42,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -85016,7 +85006,7 @@
       "4584": {
         "price": 35.0,
         "prev_close": 35.0,
-        "data_date": "2026-11-26",
+        "data_date": "2026-11-27",
         "name": "君帆",
         "source": "VCPulse scanner",
         "tt_count": 0,
@@ -85086,7 +85076,7 @@
         "data_date": "2026-11-27",
         "name": "大銀微系統",
         "source": "VCPulse scanner",
-        "rs_rating": 79,
+        "rs_rating": 80,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -85101,7 +85091,7 @@
         "data_date": "2026-11-27",
         "name": "東台",
         "source": "VCPulse scanner",
-        "rs_rating": 62,
+        "rs_rating": 63,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -85162,8 +85152,8 @@
       },
       "4530": {
         "price": 25.4,
-        "prev_close": 25.55,
-        "data_date": "2026-11-26",
+        "prev_close": 25.4,
+        "data_date": "2026-11-27",
         "name": "天意能創",
         "source": "VCPulse scanner",
         "tt_count": 2,
@@ -85181,7 +85171,7 @@
         "data_date": "2026-11-27",
         "name": "瑞智",
         "source": "VCPulse scanner",
-        "rs_rating": 37,
+        "rs_rating": 38,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -85213,7 +85203,7 @@
         "data_date": "2026-11-27",
         "name": "彰銀",
         "source": "VCPulse scanner",
-        "rs_rating": 85,
+        "rs_rating": 86,
         "tt_count": 6,
         "tt_fail": [
           5
@@ -85327,7 +85317,7 @@
         "data_date": "2026-11-27",
         "name": "美食-KY",
         "source": "VCPulse scanner",
-        "rs_rating": 45,
+        "rs_rating": 47,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -85339,8 +85329,8 @@
       },
       "2724": {
         "price": 10.95,
-        "prev_close": 11.1,
-        "data_date": "2026-11-26",
+        "prev_close": 10.95,
+        "data_date": "2026-11-27",
         "name": "藝舍-KY",
         "source": "VCPulse scanner",
         "tt_count": 0,
@@ -85537,8 +85527,8 @@
       },
       "2751": {
         "price": 52.0,
-        "prev_close": 51.8,
-        "data_date": "2026-11-26",
+        "prev_close": 52.0,
+        "data_date": "2026-11-27",
         "name": "王座",
         "source": "VCPulse scanner",
         "tt_count": 1,
@@ -85573,7 +85563,7 @@
         "data_date": "2026-11-27",
         "name": "雄獅",
         "source": "VCPulse scanner",
-        "rs_rating": 30,
+        "rs_rating": 31,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -85651,7 +85641,7 @@
         "data_date": "2026-11-27",
         "name": "華票",
         "source": "VCPulse scanner",
-        "rs_rating": 58,
+        "rs_rating": 57,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -85682,7 +85672,7 @@
         "data_date": "2026-11-27",
         "name": "臺企銀",
         "source": "VCPulse scanner",
-        "rs_rating": 75,
+        "rs_rating": 74,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -85727,7 +85717,7 @@
         "data_date": "2026-11-27",
         "name": "遠東銀",
         "source": "VCPulse scanner",
-        "rs_rating": 61,
+        "rs_rating": 62,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -85765,7 +85755,7 @@
         "data_date": "2026-11-27",
         "name": "中再保",
         "source": "VCPulse scanner",
-        "rs_rating": 87,
+        "rs_rating": 86,
         "tt_count": 6,
         "tt_fail": [
           5
@@ -85855,7 +85845,7 @@
         "data_date": "2026-11-27",
         "name": "鈞興-KY",
         "source": "VCPulse scanner",
-        "rs_rating": 43,
+        "rs_rating": 44,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -85872,7 +85862,7 @@
         "data_date": "2026-11-27",
         "name": "亞電",
         "source": "VCPulse scanner",
-        "rs_rating": 67,
+        "rs_rating": 59,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -85886,7 +85876,7 @@
         "data_date": "2026-11-27",
         "name": "融程電",
         "source": "VCPulse scanner",
-        "rs_rating": 40,
+        "rs_rating": 41,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -85898,8 +85888,8 @@
       },
       "4304": {
         "price": 13.0,
-        "prev_close": 13.05,
-        "data_date": "2026-11-26",
+        "prev_close": 13.0,
+        "data_date": "2026-11-27",
         "name": "勝昱",
         "source": "VCPulse scanner",
         "tt_count": 0,
@@ -85977,8 +85967,8 @@
       },
       "4406": {
         "price": 9.65,
-        "prev_close": 9.66,
-        "data_date": "2026-11-26",
+        "prev_close": 9.65,
+        "data_date": "2026-11-27",
         "name": "新昕纖",
         "source": "VCPulse scanner",
         "tt_count": 2,
@@ -85992,8 +85982,8 @@
       },
       "4413": {
         "price": 16.6,
-        "prev_close": 16.65,
-        "data_date": "2026-11-26",
+        "prev_close": 16.6,
+        "data_date": "2026-11-27",
         "name": "飛寶企業",
         "source": "VCPulse scanner",
         "tt_count": 2,
@@ -86160,7 +86150,7 @@
         "data_date": "2026-11-27",
         "name": "天鈺",
         "source": "VCPulse scanner",
-        "rs_rating": 79,
+        "rs_rating": 80,
         "tt_count": 5,
         "tt_fail": [
           5,
@@ -86238,7 +86228,7 @@
         "data_date": "2026-11-27",
         "name": "聯德控股-KY",
         "source": "VCPulse scanner",
-        "rs_rating": 33,
+        "rs_rating": 34,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -86282,7 +86272,7 @@
         "data_date": "2026-11-27",
         "name": "新唐",
         "source": "VCPulse scanner",
-        "rs_rating": 64,
+        "rs_rating": 65,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -86297,7 +86287,7 @@
         "data_date": "2026-11-27",
         "name": "力士",
         "source": "VCPulse scanner",
-        "rs_rating": 75,
+        "rs_rating": 74,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -86340,7 +86330,7 @@
         "data_date": "2026-11-27",
         "name": "泰鼎-KY",
         "source": "VCPulse scanner",
-        "rs_rating": 87,
+        "rs_rating": 86,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -86371,7 +86361,7 @@
         "data_date": "2026-11-27",
         "name": "新盛力",
         "source": "VCPulse scanner",
-        "rs_rating": 18,
+        "rs_rating": 14,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -86481,7 +86471,7 @@
       "4183": {
         "price": 14.4,
         "prev_close": 14.4,
-        "data_date": "2026-11-26",
+        "data_date": "2026-11-27",
         "name": "福永生技",
         "source": "VCPulse scanner",
         "tt_count": 2,
@@ -86681,7 +86671,7 @@
         "data_date": "2026-11-27",
         "name": "時碩工業",
         "source": "VCPulse scanner",
-        "rs_rating": 66,
+        "rs_rating": 67,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -86801,7 +86791,7 @@
         "data_date": "2026-11-27",
         "name": "振大環球",
         "source": "VCPulse scanner",
-        "rs_rating": 32,
+        "rs_rating": 33,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -86880,7 +86870,7 @@
         "data_date": "2026-11-27",
         "name": "高鋒",
         "source": "VCPulse scanner",
-        "rs_rating": 9,
+        "rs_rating": 10,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -87129,7 +87119,7 @@
         "data_date": "2026-11-27",
         "name": "創惟",
         "source": "VCPulse scanner",
-        "rs_rating": 10,
+        "rs_rating": 11,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -87164,7 +87154,7 @@
         "data_date": "2026-11-27",
         "name": "統新",
         "source": "VCPulse scanner",
-        "rs_rating": 94,
+        "rs_rating": 93,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -87194,7 +87184,7 @@
         "data_date": "2026-11-27",
         "name": "擎邦",
         "source": "VCPulse scanner",
-        "rs_rating": 71,
+        "rs_rating": 72,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -87254,7 +87244,7 @@
         "data_date": "2026-11-27",
         "name": "詠昇",
         "source": "VCPulse scanner",
-        "rs_rating": 62,
+        "rs_rating": 64,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -87288,7 +87278,7 @@
         "data_date": "2026-11-27",
         "name": "京晨科",
         "source": "VCPulse scanner",
-        "rs_rating": 78,
+        "rs_rating": 79,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -87320,7 +87310,7 @@
         "data_date": "2026-11-27",
         "name": "矽力*-KY",
         "source": "VCPulse scanner",
-        "rs_rating": 54,
+        "rs_rating": 51,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -87369,7 +87359,7 @@
         "data_date": "2026-11-27",
         "name": "柏承",
         "source": "VCPulse scanner",
-        "rs_rating": 94,
+        "rs_rating": 95,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -87395,7 +87385,7 @@
         "data_date": "2026-11-27",
         "name": "亞翔",
         "source": "VCPulse scanner",
-        "rs_rating": 55,
+        "rs_rating": 56,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -87410,7 +87400,7 @@
         "data_date": "2026-11-27",
         "name": "良維",
         "source": "VCPulse scanner",
-        "rs_rating": 12,
+        "rs_rating": 13,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -87441,7 +87431,7 @@
         "data_date": "2026-11-27",
         "name": "茂達",
         "source": "VCPulse scanner",
-        "rs_rating": 13,
+        "rs_rating": 15,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -87535,7 +87525,7 @@
         "data_date": "2026-11-27",
         "name": "樺漢",
         "source": "VCPulse scanner",
-        "rs_rating": 52,
+        "rs_rating": 54,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -87821,7 +87811,7 @@
         "data_date": "2026-11-27",
         "name": "大中",
         "source": "VCPulse scanner",
-        "rs_rating": 49,
+        "rs_rating": 48,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -87836,7 +87826,7 @@
         "data_date": "2026-11-27",
         "name": "元晶",
         "source": "VCPulse scanner",
-        "rs_rating": 73,
+        "rs_rating": 74,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -87933,7 +87923,7 @@
         "data_date": "2026-11-27",
         "name": "訊芯-KY",
         "source": "VCPulse scanner",
-        "rs_rating": 14,
+        "rs_rating": 13,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -87981,7 +87971,7 @@
         "data_date": "2026-11-27",
         "name": "旺玖",
         "source": "VCPulse scanner",
-        "rs_rating": 84,
+        "rs_rating": 83,
         "tt_count": 4,
         "tt_fail": [
           2,
@@ -87995,7 +87985,7 @@
         "data_date": "2026-11-27",
         "name": "中租-KY",
         "source": "VCPulse scanner",
-        "rs_rating": 51,
+        "rs_rating": 52,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -88011,7 +88001,7 @@
         "data_date": "2026-11-27",
         "name": "雷科",
         "source": "VCPulse scanner",
-        "rs_rating": 76,
+        "rs_rating": 75,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -88041,7 +88031,7 @@
         "data_date": "2026-11-27",
         "name": "詮欣",
         "source": "VCPulse scanner",
-        "rs_rating": 38,
+        "rs_rating": 39,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -88075,7 +88065,7 @@
         "data_date": "2026-11-27",
         "name": "驊宏資",
         "source": "VCPulse scanner",
-        "rs_rating": 93,
+        "rs_rating": 94,
         "tt_count": 6,
         "tt_fail": [
           7
@@ -88087,7 +88077,7 @@
         "data_date": "2026-11-27",
         "name": "頎邦",
         "source": "VCPulse scanner",
-        "rs_rating": 92,
+        "rs_rating": 91,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -88145,7 +88135,7 @@
         "data_date": "2026-11-27",
         "name": "群益證",
         "source": "VCPulse scanner",
-        "rs_rating": 38,
+        "rs_rating": 39,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -88502,7 +88492,7 @@
         "data_date": "2026-11-27",
         "name": "旭隼",
         "source": "VCPulse scanner",
-        "rs_rating": 29,
+        "rs_rating": 30,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -88587,7 +88577,7 @@
         "data_date": "2026-11-27",
         "name": "九豪",
         "source": "VCPulse scanner",
-        "rs_rating": 42,
+        "rs_rating": 44,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -88666,7 +88656,7 @@
         "data_date": "2026-11-27",
         "name": "遠雄港",
         "source": "VCPulse scanner",
-        "rs_rating": 49,
+        "rs_rating": 51,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -88682,7 +88672,7 @@
         "data_date": "2026-11-27",
         "name": "四維航",
         "source": "VCPulse scanner",
-        "rs_rating": 39,
+        "rs_rating": 38,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -88699,7 +88689,7 @@
         "data_date": "2026-11-27",
         "name": "大樹",
         "source": "VCPulse scanner",
-        "rs_rating": 9,
+        "rs_rating": 10,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -88728,9 +88718,9 @@
         ]
       },
       "5543": {
-        "price": 24.2,
-        "prev_close": 23.8,
-        "data_date": "2026-11-26",
+        "price": 25.2,
+        "prev_close": 24.2,
+        "data_date": "2026-11-27",
         "name": "桓鼎-KY",
         "source": "VCPulse scanner",
         "tt_count": 1,
@@ -88828,7 +88818,7 @@
         "data_date": "2026-11-27",
         "name": "神盾",
         "source": "VCPulse scanner",
-        "rs_rating": 6,
+        "rs_rating": 5,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -88860,7 +88850,7 @@
         "data_date": "2026-11-27",
         "name": "致和證",
         "source": "VCPulse scanner",
-        "rs_rating": 63,
+        "rs_rating": 64,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -89002,7 +88992,7 @@
         "data_date": "2026-11-27",
         "name": "創新服務",
         "source": "VCPulse scanner",
-        "rs_rating": 92,
+        "rs_rating": 91,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -89081,7 +89071,7 @@
         "data_date": "2026-11-27",
         "name": "騏億鑫",
         "source": "VCPulse scanner",
-        "rs_rating": 9,
+        "rs_rating": 8,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -89247,7 +89237,7 @@
         "data_date": "2026-11-27",
         "name": "匯鑽科",
         "source": "VCPulse scanner",
-        "rs_rating": 18,
+        "rs_rating": 20,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -89309,7 +89299,7 @@
         "data_date": "2026-11-27",
         "name": "大江",
         "source": "VCPulse scanner",
-        "rs_rating": 17,
+        "rs_rating": 18,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -89490,7 +89480,7 @@
         "data_date": "2026-11-27",
         "name": "台汽電",
         "source": "VCPulse scanner",
-        "rs_rating": 38,
+        "rs_rating": 39,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -89726,8 +89716,8 @@
       },
       "8917": {
         "price": 52.9,
-        "prev_close": 52.0,
-        "data_date": "2026-11-26",
+        "prev_close": 52.9,
+        "data_date": "2026-11-27",
         "name": "欣泰",
         "source": "VCPulse scanner",
         "tt_count": 2,
@@ -89923,7 +89913,7 @@
         "data_date": "2026-11-27",
         "name": "台虹",
         "source": "VCPulse scanner",
-        "rs_rating": 80,
+        "rs_rating": 75,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -89937,7 +89927,7 @@
         "data_date": "2026-11-27",
         "name": "九暘",
         "source": "VCPulse scanner",
-        "rs_rating": 66,
+        "rs_rating": 65,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -89952,7 +89942,7 @@
         "data_date": "2026-11-27",
         "name": "金山電",
         "source": "VCPulse scanner",
-        "rs_rating": 65,
+        "rs_rating": 60,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -89967,7 +89957,7 @@
         "data_date": "2026-11-27",
         "name": "蜜望實",
         "source": "VCPulse scanner",
-        "rs_rating": 13,
+        "rs_rating": 12,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -90085,7 +90075,7 @@
         "data_date": "2026-11-27",
         "name": "廣積",
         "source": "VCPulse scanner",
-        "rs_rating": 60,
+        "rs_rating": 61,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -90135,7 +90125,7 @@
         "data_date": "2026-11-27",
         "name": "東捷",
         "source": "VCPulse scanner",
-        "rs_rating": 74,
+        "rs_rating": 73,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -90198,7 +90188,7 @@
         "data_date": "2026-11-27",
         "name": "鈦昇",
         "source": "VCPulse scanner",
-        "rs_rating": 26,
+        "rs_rating": 22,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -90231,7 +90221,7 @@
         "data_date": "2026-11-27",
         "name": "禾榮科",
         "source": "VCPulse scanner",
-        "rs_rating": 73,
+        "rs_rating": 72,
         "tt_count": 4,
         "tt_fail": [
           2,
@@ -90245,7 +90235,7 @@
         "data_date": "2026-11-27",
         "name": "能率亞洲",
         "source": "VCPulse scanner",
-        "rs_rating": 8,
+        "rs_rating": 6,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -90296,7 +90286,7 @@
         "data_date": "2026-11-27",
         "name": "東方風能",
         "source": "VCPulse scanner",
-        "rs_rating": 22,
+        "rs_rating": 23,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -90376,7 +90366,7 @@
         "data_date": "2026-11-27",
         "name": "昇陽半導體",
         "source": "VCPulse scanner",
-        "rs_rating": 19,
+        "rs_rating": 18,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -90416,7 +90406,7 @@
         "data_date": "2026-11-27",
         "name": "威聯通",
         "source": "VCPulse scanner",
-        "rs_rating": 7,
+        "rs_rating": 5,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -90621,7 +90611,7 @@
         "data_date": "2026-11-27",
         "name": "今國光",
         "source": "VCPulse scanner",
-        "rs_rating": 44,
+        "rs_rating": 45,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -90632,8 +90622,8 @@
       },
       "6210": {
         "price": 18.4,
-        "prev_close": 18.0,
-        "data_date": "2026-11-26",
+        "prev_close": 18.4,
+        "data_date": "2026-11-27",
         "name": "慶生",
         "source": "VCPulse scanner",
         "tt_count": 2,
@@ -90651,7 +90641,7 @@
         "data_date": "2026-11-27",
         "name": "漢達",
         "source": "VCPulse scanner",
-        "rs_rating": 61,
+        "rs_rating": 63,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -90727,7 +90717,7 @@
         "data_date": "2026-11-27",
         "name": "雷笛克光學",
         "source": "VCPulse scanner",
-        "rs_rating": 97,
+        "rs_rating": 96,
         "tt_count": 7,
         "tt_fail": []
       },
@@ -90753,7 +90743,7 @@
         "data_date": "2026-11-27",
         "name": "華容",
         "source": "VCPulse scanner",
-        "rs_rating": 63,
+        "rs_rating": 64,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -90834,7 +90824,7 @@
         "data_date": "2026-11-27",
         "name": "達興材料",
         "source": "VCPulse scanner",
-        "rs_rating": 8,
+        "rs_rating": 9,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -90963,7 +90953,7 @@
         "data_date": "2026-11-27",
         "name": "富驊",
         "source": "VCPulse scanner",
-        "rs_rating": 61,
+        "rs_rating": 60,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -91010,7 +91000,7 @@
         "data_date": "2026-11-27",
         "name": "德宏",
         "source": "VCPulse scanner",
-        "rs_rating": 74,
+        "rs_rating": 77,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -91118,7 +91108,7 @@
         "data_date": "2026-11-27",
         "name": "穎崴",
         "source": "VCPulse scanner",
-        "rs_rating": 11,
+        "rs_rating": 12,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -91181,7 +91171,7 @@
         "data_date": "2026-11-27",
         "name": "中美晶",
         "source": "VCPulse scanner",
-        "rs_rating": 70,
+        "rs_rating": 69,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -91410,7 +91400,7 @@
         "data_date": "2026-11-27",
         "name": "帝寶",
         "source": "VCPulse scanner",
-        "rs_rating": 49,
+        "rs_rating": 50,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -91443,7 +91433,7 @@
         "data_date": "2026-11-27",
         "name": "瀧澤科",
         "source": "VCPulse scanner",
-        "rs_rating": 53,
+        "rs_rating": 52,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -91531,7 +91521,7 @@
         "data_date": "2026-11-27",
         "name": "共信-KY",
         "source": "VCPulse scanner",
-        "rs_rating": 66,
+        "rs_rating": 68,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -91577,7 +91567,7 @@
         "data_date": "2026-11-27",
         "name": "東典光電",
         "source": "VCPulse scanner",
-        "rs_rating": 57,
+        "rs_rating": 43,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -91593,7 +91583,7 @@
         "data_date": "2026-11-27",
         "name": "台康生技",
         "source": "VCPulse scanner",
-        "rs_rating": 35,
+        "rs_rating": 34,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -91718,7 +91708,7 @@
         "data_date": "2026-11-27",
         "name": "力新",
         "source": "VCPulse scanner",
-        "rs_rating": 86,
+        "rs_rating": 85,
         "tt_count": 4,
         "tt_fail": [
           2,
@@ -91749,7 +91739,7 @@
         "data_date": "2026-11-27",
         "name": "資拓宏宇",
         "source": "VCPulse scanner",
-        "rs_rating": 77,
+        "rs_rating": 78,
         "tt_count": 4,
         "tt_fail": [
           2,
@@ -91812,7 +91802,7 @@
         "data_date": "2026-11-27",
         "name": "達發",
         "source": "VCPulse scanner",
-        "rs_rating": 86,
+        "rs_rating": 85,
         "tt_count": 5,
         "tt_fail": [
           1,
@@ -92015,7 +92005,7 @@
         "data_date": "2026-11-27",
         "name": "高端疫苗",
         "source": "VCPulse scanner",
-        "rs_rating": 48,
+        "rs_rating": 46,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -92046,7 +92036,7 @@
         "data_date": "2026-11-27",
         "name": "宣德",
         "source": "VCPulse scanner",
-        "rs_rating": 60,
+        "rs_rating": 61,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -92077,7 +92067,7 @@
         "data_date": "2026-11-27",
         "name": "台半",
         "source": "VCPulse scanner",
-        "rs_rating": 37,
+        "rs_rating": 38,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -92127,7 +92117,7 @@
         "data_date": "2026-11-27",
         "name": "崇越",
         "source": "VCPulse scanner",
-        "rs_rating": 73,
+        "rs_rating": 74,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -92192,7 +92182,7 @@
         "data_date": "2026-11-27",
         "name": "高技",
         "source": "VCPulse scanner",
-        "rs_rating": 2,
+        "rs_rating": 1,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -92272,7 +92262,7 @@
         "data_date": "2026-11-27",
         "name": "長科*",
         "source": "VCPulse scanner",
-        "rs_rating": 71,
+        "rs_rating": 73,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -92287,7 +92277,7 @@
         "data_date": "2026-11-27",
         "name": "順藥",
         "source": "VCPulse scanner",
-        "rs_rating": 6,
+        "rs_rating": 7,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -92351,7 +92341,7 @@
         "data_date": "2026-11-27",
         "name": "晶心科",
         "source": "VCPulse scanner",
-        "rs_rating": 30,
+        "rs_rating": 29,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -92604,7 +92594,7 @@
         "data_date": "2026-11-27",
         "name": "精測",
         "source": "VCPulse scanner",
-        "rs_rating": 48,
+        "rs_rating": 47,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -92637,7 +92627,7 @@
         "data_date": "2026-11-27",
         "name": "凱崴",
         "source": "VCPulse scanner",
-        "rs_rating": 25,
+        "rs_rating": 26,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -92671,7 +92661,7 @@
         "data_date": "2026-11-27",
         "name": "松翰",
         "source": "VCPulse scanner",
-        "rs_rating": 25,
+        "rs_rating": 26,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -92720,7 +92710,7 @@
         "data_date": "2026-11-27",
         "name": "遠雄",
         "source": "VCPulse scanner",
-        "rs_rating": 64,
+        "rs_rating": 66,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -92865,7 +92855,7 @@
         "data_date": "2026-11-27",
         "name": "霖宏",
         "source": "VCPulse scanner",
-        "rs_rating": 15,
+        "rs_rating": 16,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -92878,7 +92868,7 @@
       "5520": {
         "price": 77.6,
         "prev_close": 77.6,
-        "data_date": "2026-11-26",
+        "data_date": "2026-11-27",
         "name": "力泰",
         "source": "VCPulse scanner",
         "tt_count": 1,
@@ -92944,7 +92934,7 @@
         "data_date": "2026-11-27",
         "name": "建國",
         "source": "VCPulse scanner",
-        "rs_rating": 72,
+        "rs_rating": 74,
         "tt_count": 5,
         "tt_fail": [
           1,
@@ -93080,7 +93070,7 @@
         "data_date": "2026-11-27",
         "name": "聚和",
         "source": "VCPulse scanner",
-        "rs_rating": 56,
+        "rs_rating": 55,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -93112,7 +93102,7 @@
         "data_date": "2026-11-27",
         "name": "是方",
         "source": "VCPulse scanner",
-        "rs_rating": 54,
+        "rs_rating": 53,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -93143,7 +93133,7 @@
         "data_date": "2026-11-27",
         "name": "台燿",
         "source": "VCPulse scanner",
-        "rs_rating": 53,
+        "rs_rating": 56,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -93225,7 +93215,7 @@
         "data_date": "2026-11-27",
         "name": "鈞寶",
         "source": "VCPulse scanner",
-        "rs_rating": 41,
+        "rs_rating": 39,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -93254,7 +93244,7 @@
         "data_date": "2026-11-27",
         "name": "浪凡",
         "source": "VCPulse scanner",
-        "rs_rating": 19,
+        "rs_rating": 20,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -93320,7 +93310,7 @@
         "data_date": "2026-11-27",
         "name": "旺矽",
         "source": "VCPulse scanner",
-        "rs_rating": 78,
+        "rs_rating": 77,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -93350,7 +93340,7 @@
         "data_date": "2026-11-27",
         "name": "晉泰",
         "source": "VCPulse scanner",
-        "rs_rating": 86,
+        "rs_rating": 85,
         "tt_count": 4,
         "tt_fail": [
           2,
@@ -93364,7 +93354,7 @@
         "data_date": "2026-11-27",
         "name": "立端",
         "source": "VCPulse scanner",
-        "rs_rating": 58,
+        "rs_rating": 59,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -93429,7 +93419,7 @@
         "data_date": "2026-11-27",
         "name": "華電網",
         "source": "VCPulse scanner",
-        "rs_rating": 31,
+        "rs_rating": 25,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -93481,15 +93471,14 @@
         "data_date": "2026-11-27",
         "name": "全國電",
         "source": "VCPulse scanner",
-        "tt_count": 0,
+        "tt_count": 1,
         "tt_fail": [
           1,
           2,
           3,
           4,
           5,
-          6,
-          7
+          6
         ]
       },
       "6152": {
@@ -93498,7 +93487,7 @@
         "data_date": "2026-11-27",
         "name": "百一",
         "source": "VCPulse scanner",
-        "rs_rating": 91,
+        "rs_rating": 90,
         "tt_count": 5,
         "tt_fail": [
           2,
@@ -93594,7 +93583,7 @@
         "data_date": "2026-11-27",
         "name": "嘉聯益",
         "source": "VCPulse scanner",
-        "rs_rating": 32,
+        "rs_rating": 31,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -93625,7 +93614,7 @@
         "data_date": "2026-11-27",
         "name": "宏正",
         "source": "VCPulse scanner",
-        "rs_rating": 55,
+        "rs_rating": 54,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -93735,7 +93724,7 @@
         "data_date": "2026-11-27",
         "name": "佳必琪",
         "source": "VCPulse scanner",
-        "rs_rating": 64,
+        "rs_rating": 66,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -93924,7 +93913,7 @@
         "data_date": "2026-11-27",
         "name": "萬泰科",
         "source": "VCPulse scanner",
-        "rs_rating": 84,
+        "rs_rating": 85,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -93954,7 +93943,7 @@
         "data_date": "2026-11-27",
         "name": "和椿",
         "source": "VCPulse scanner",
-        "rs_rating": 6,
+        "rs_rating": 7,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -93986,7 +93975,7 @@
         "data_date": "2026-11-27",
         "name": "茂迪",
         "source": "VCPulse scanner",
-        "rs_rating": 22,
+        "rs_rating": 20,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -94045,7 +94034,7 @@
         "data_date": "2026-11-27",
         "name": "系微",
         "source": "VCPulse scanner",
-        "rs_rating": 14,
+        "rs_rating": 13,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -94163,7 +94152,7 @@
         "data_date": "2026-11-27",
         "name": "茂綸",
         "source": "VCPulse scanner",
-        "rs_rating": 37,
+        "rs_rating": 38,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -94217,7 +94206,7 @@
         "data_date": "2026-11-27",
         "name": "中探針",
         "source": "VCPulse scanner",
-        "rs_rating": 52,
+        "rs_rating": 51,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -94249,7 +94238,7 @@
         "data_date": "2026-11-27",
         "name": "萬潤",
         "source": "VCPulse scanner",
-        "rs_rating": 75,
+        "rs_rating": 74,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -94330,7 +94319,7 @@
         "data_date": "2026-11-27",
         "name": "乙盛-KY",
         "source": "VCPulse scanner",
-        "rs_rating": 32,
+        "rs_rating": 33,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -94394,7 +94383,7 @@
         "data_date": "2026-11-27",
         "name": "環宇-KY",
         "source": "VCPulse scanner",
-        "rs_rating": 19,
+        "rs_rating": 21,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -94535,7 +94524,7 @@
       "5301": {
         "price": 6.4,
         "prev_close": 6.4,
-        "data_date": "2026-11-26",
+        "data_date": "2026-11-27",
         "name": "寶得利",
         "source": "VCPulse scanner",
         "tt_count": 0,
@@ -94572,7 +94561,7 @@
         "data_date": "2026-11-27",
         "name": "宜鼎",
         "source": "VCPulse scanner",
-        "rs_rating": 38,
+        "rs_rating": 39,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -94614,7 +94603,7 @@
         "data_date": "2026-11-27",
         "name": "界霖",
         "source": "VCPulse scanner",
-        "rs_rating": 57,
+        "rs_rating": 58,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -94836,7 +94825,7 @@
         "data_date": "2026-11-27",
         "name": "富邦媒",
         "source": "VCPulse scanner",
-        "rs_rating": 54,
+        "rs_rating": 56,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -94882,7 +94871,7 @@
         "data_date": "2026-11-27",
         "name": "同欣電",
         "source": "VCPulse scanner",
-        "rs_rating": 71,
+        "rs_rating": 72,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -94914,7 +94903,7 @@
         "data_date": "2026-11-27",
         "name": "凌華",
         "source": "VCPulse scanner",
-        "rs_rating": 48,
+        "rs_rating": 47,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -94945,7 +94934,7 @@
         "data_date": "2026-11-27",
         "name": "方土昶",
         "source": "VCPulse scanner",
-        "rs_rating": 26,
+        "rs_rating": 31,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -94977,7 +94966,7 @@
         "data_date": "2026-11-27",
         "name": "普萊德",
         "source": "VCPulse scanner",
-        "rs_rating": 61,
+        "rs_rating": 60,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -95091,7 +95080,7 @@
         "data_date": "2026-11-27",
         "name": "亞通",
         "source": "VCPulse scanner",
-        "rs_rating": 59,
+        "rs_rating": 58,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -95106,7 +95095,7 @@
         "data_date": "2026-11-27",
         "name": "矽格",
         "source": "VCPulse scanner",
-        "rs_rating": 53,
+        "rs_rating": 56,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -95121,7 +95110,7 @@
         "data_date": "2026-11-27",
         "name": "達麗",
         "source": "VCPulse scanner",
-        "rs_rating": 49,
+        "rs_rating": 50,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -95153,7 +95142,7 @@
         "data_date": "2026-11-27",
         "name": "久元",
         "source": "VCPulse scanner",
-        "rs_rating": 22,
+        "rs_rating": 21,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -95202,7 +95191,7 @@
         "data_date": "2026-11-27",
         "name": "立敦",
         "source": "VCPulse scanner",
-        "rs_rating": 20,
+        "rs_rating": 19,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -95218,7 +95207,7 @@
         "data_date": "2026-11-27",
         "name": "信驊",
         "source": "VCPulse scanner",
-        "rs_rating": 47,
+        "rs_rating": 45,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -95266,15 +95255,14 @@
         "data_date": "2026-11-27",
         "name": "泰金-KY",
         "source": "VCPulse scanner",
-        "tt_count": 0,
+        "tt_count": 1,
         "tt_fail": [
           1,
           2,
           3,
           4,
           5,
-          6,
-          7
+          6
         ]
       },
       "5269": {
@@ -95283,7 +95271,7 @@
         "data_date": "2026-11-27",
         "name": "祥碩",
         "source": "VCPulse scanner",
-        "rs_rating": 33,
+        "rs_rating": 35,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -95368,7 +95356,7 @@
         "data_date": "2026-11-27",
         "name": "世紀*",
         "source": "VCPulse scanner",
-        "rs_rating": 33,
+        "rs_rating": 34,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -95383,7 +95371,7 @@
         "data_date": "2026-11-27",
         "name": "高僑",
         "source": "VCPulse scanner",
-        "rs_rating": 89,
+        "rs_rating": 90,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -95412,7 +95400,7 @@
         "data_date": "2026-11-27",
         "name": "安碁",
         "source": "VCPulse scanner",
-        "rs_rating": 74,
+        "rs_rating": 73,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -95427,7 +95415,7 @@
         "data_date": "2026-11-27",
         "name": "信昌電",
         "source": "VCPulse scanner",
-        "rs_rating": 86,
+        "rs_rating": 87,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -95484,8 +95472,8 @@
       },
       "6574": {
         "price": 101.5,
-        "prev_close": 98.0,
-        "data_date": "2026-11-26",
+        "prev_close": 101.5,
+        "data_date": "2026-11-27",
         "name": "霈方",
         "source": "VCPulse scanner",
         "tt_count": 3,
@@ -95514,7 +95502,7 @@
         "data_date": "2026-11-27",
         "name": "柏文",
         "source": "VCPulse scanner",
-        "rs_rating": 65,
+        "rs_rating": 66,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -95760,7 +95748,7 @@
         "data_date": "2026-11-27",
         "name": "衛司特",
         "source": "VCPulse scanner",
-        "rs_rating": 70,
+        "rs_rating": 69,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -95841,7 +95829,7 @@
         "data_date": "2026-11-27",
         "name": "鴻呈",
         "source": "VCPulse scanner",
-        "rs_rating": 56,
+        "rs_rating": 55,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -95957,7 +95945,7 @@
         "data_date": "2026-11-27",
         "name": "巨漢",
         "source": "VCPulse scanner",
-        "rs_rating": 36,
+        "rs_rating": 37,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -96007,7 +95995,7 @@
         "data_date": "2026-11-27",
         "name": "華星光",
         "source": "VCPulse scanner",
-        "rs_rating": 10,
+        "rs_rating": 9,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -96023,7 +96011,7 @@
         "data_date": "2026-11-27",
         "name": "眾達-KY",
         "source": "VCPulse scanner",
-        "rs_rating": 40,
+        "rs_rating": 38,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -96308,7 +96296,7 @@
         "data_date": "2026-11-27",
         "name": "天虹",
         "source": "VCPulse scanner",
-        "rs_rating": 15,
+        "rs_rating": 14,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -96325,7 +96313,7 @@
         "data_date": "2026-11-27",
         "name": "藍新資訊",
         "source": "VCPulse scanner",
-        "rs_rating": 30,
+        "rs_rating": 31,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -96455,7 +96443,7 @@
         "data_date": "2026-11-27",
         "name": "竑騰",
         "source": "VCPulse scanner",
-        "rs_rating": 40,
+        "rs_rating": 28,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -96504,7 +96492,7 @@
         "data_date": "2026-11-27",
         "name": "意騰-KY",
         "source": "VCPulse scanner",
-        "rs_rating": 3,
+        "rs_rating": 4,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -96538,7 +96526,7 @@
         "data_date": "2026-11-27",
         "name": "中華資安",
         "source": "VCPulse scanner",
-        "rs_rating": 85,
+        "rs_rating": 86,
         "tt_count": 5,
         "tt_fail": [
           2,
@@ -96551,7 +96539,7 @@
         "data_date": "2026-11-27",
         "name": "仁大資訊",
         "source": "VCPulse scanner",
-        "rs_rating": 87,
+        "rs_rating": 88,
         "tt_count": 7,
         "tt_fail": []
       },
@@ -96733,7 +96721,7 @@
         "data_date": "2026-11-27",
         "name": "萊德光電-KY",
         "source": "VCPulse scanner",
-        "rs_rating": 90,
+        "rs_rating": 92,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -96952,7 +96940,7 @@
         "data_date": "2026-11-27",
         "name": "LINEPAY",
         "source": "VCPulse scanner",
-        "rs_rating": 16,
+        "rs_rating": 15,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -96987,13 +96975,14 @@
         "data_date": "2026-11-27",
         "name": "光焱科技",
         "source": "VCPulse scanner",
-        "tt_count": 1,
+        "tt_count": 0,
         "tt_fail": [
           1,
           2,
           3,
           4,
           5,
+          6,
           7
         ]
       },
@@ -97003,7 +96992,7 @@
         "data_date": "2026-11-27",
         "name": "暉盛-創",
         "source": "VCPulse scanner",
-        "rs_rating": 78,
+        "rs_rating": 79,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -97149,7 +97138,7 @@
         "data_date": "2026-11-27",
         "name": "台玻",
         "source": "VCPulse scanner",
-        "rs_rating": 79,
+        "rs_rating": 76,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -97542,7 +97531,7 @@
         "data_date": "2026-11-27",
         "name": "華城",
         "source": "VCPulse scanner",
-        "rs_rating": 9,
+        "rs_rating": 10,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -97758,7 +97747,7 @@
         "data_date": "2026-11-27",
         "name": "和大",
         "source": "VCPulse scanner",
-        "rs_rating": 5,
+        "rs_rating": 6,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -97999,7 +97988,7 @@
         "data_date": "2026-11-27",
         "name": "巧新",
         "source": "VCPulse scanner",
-        "rs_rating": 13,
+        "rs_rating": 12,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -98110,7 +98099,7 @@
         "data_date": "2026-11-27",
         "name": "信錦",
         "source": "VCPulse scanner",
-        "rs_rating": 21,
+        "rs_rating": 22,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -98162,7 +98151,7 @@
         "data_date": "2026-11-27",
         "name": "宏泰",
         "source": "VCPulse scanner",
-        "rs_rating": 28,
+        "rs_rating": 29,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -98414,7 +98403,7 @@
         "data_date": "2026-11-27",
         "name": "和益",
         "source": "VCPulse scanner",
-        "rs_rating": 96,
+        "rs_rating": 97,
         "tt_count": 5,
         "tt_fail": [
           5,
@@ -98444,7 +98433,7 @@
         "data_date": "2026-11-27",
         "name": "東聯",
         "source": "VCPulse scanner",
-        "rs_rating": 76,
+        "rs_rating": 75,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -98522,7 +98511,7 @@
         "data_date": "2026-11-27",
         "name": "長興",
         "source": "VCPulse scanner",
-        "rs_rating": 43,
+        "rs_rating": 44,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -98587,7 +98576,7 @@
         "data_date": "2026-11-27",
         "name": "亞力",
         "source": "VCPulse scanner",
-        "rs_rating": 15,
+        "rs_rating": 16,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -98666,7 +98655,7 @@
         "data_date": "2026-11-27",
         "name": "和成",
         "source": "VCPulse scanner",
-        "rs_rating": 34,
+        "rs_rating": 36,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -98679,7 +98668,7 @@
       "1813": {
         "price": 10.0,
         "prev_close": 10.0,
-        "data_date": "2026-11-26",
+        "data_date": "2026-11-27",
         "name": "寶利徠",
         "source": "VCPulse scanner",
         "tt_count": 0,
@@ -98771,7 +98760,7 @@
         "data_date": "2026-11-27",
         "name": "川湖",
         "source": "VCPulse scanner",
-        "rs_rating": 91,
+        "rs_rating": 92,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -98828,8 +98817,8 @@
       },
       "2064": {
         "price": 11.2,
-        "prev_close": 11.25,
-        "data_date": "2026-11-26",
+        "prev_close": 11.2,
+        "data_date": "2026-11-27",
         "name": "晉椿",
         "source": "VCPulse scanner",
         "tt_count": 1,
@@ -98861,7 +98850,7 @@
         "data_date": "2026-11-27",
         "name": "允強",
         "source": "VCPulse scanner",
-        "rs_rating": 70,
+        "rs_rating": 69,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -98937,7 +98926,7 @@
         "data_date": "2026-11-27",
         "name": "潤隆",
         "source": "VCPulse scanner",
-        "rs_rating": 47,
+        "rs_rating": 48,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -99018,7 +99007,7 @@
         "data_date": "2026-11-27",
         "name": "中碳",
         "source": "VCPulse scanner",
-        "rs_rating": 38,
+        "rs_rating": 40,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -99062,7 +99051,7 @@
         "data_date": "2026-11-27",
         "name": "中華化",
         "source": "VCPulse scanner",
-        "rs_rating": 74,
+        "rs_rating": 76,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -99186,7 +99175,7 @@
         "data_date": "2026-11-27",
         "name": "第一銅",
         "source": "VCPulse scanner",
-        "rs_rating": 15,
+        "rs_rating": 13,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -99236,7 +99225,7 @@
         "data_date": "2026-11-27",
         "name": "中鴻",
         "source": "VCPulse scanner",
-        "rs_rating": 25,
+        "rs_rating": 24,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -99497,7 +99486,7 @@
         "data_date": "2026-11-27",
         "name": "中興電",
         "source": "VCPulse scanner",
-        "rs_rating": 36,
+        "rs_rating": 37,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -99556,7 +99545,7 @@
         "data_date": "2026-11-27",
         "name": "東和鋼鐵",
         "source": "VCPulse scanner",
-        "rs_rating": 81,
+        "rs_rating": 79,
         "tt_count": 5,
         "tt_fail": [
           5,
@@ -99638,7 +99627,7 @@
         "data_date": "2026-11-27",
         "name": "台橡",
         "source": "VCPulse scanner",
-        "rs_rating": 65,
+        "rs_rating": 64,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -99652,7 +99641,7 @@
         "data_date": "2026-11-27",
         "name": "國際中橡",
         "source": "VCPulse scanner",
-        "rs_rating": 38,
+        "rs_rating": 36,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -99803,7 +99792,7 @@
         "data_date": "2026-11-27",
         "name": "正隆",
         "source": "VCPulse scanner",
-        "rs_rating": 62,
+        "rs_rating": 60,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -99851,7 +99840,7 @@
         "data_date": "2026-11-27",
         "name": "永豐餘",
         "source": "VCPulse scanner",
-        "rs_rating": 56,
+        "rs_rating": 54,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -99865,7 +99854,7 @@
         "data_date": "2026-11-27",
         "name": "榮成",
         "source": "VCPulse scanner",
-        "rs_rating": 31,
+        "rs_rating": 30,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -99882,7 +99871,7 @@
         "data_date": "2026-11-27",
         "name": "中鋼",
         "source": "VCPulse scanner",
-        "rs_rating": 48,
+        "rs_rating": 46,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -99926,7 +99915,7 @@
       "6997": {
         "price": 65.3,
         "prev_close": 65.3,
-        "data_date": "2026-11-26",
+        "data_date": "2026-11-27",
         "name": "博弘",
         "source": "VCPulse scanner",
         "tt_count": 0,
@@ -100022,8 +100011,8 @@
       },
       "8409": {
         "price": 16.95,
-        "prev_close": 16.5,
-        "data_date": "2026-11-26",
+        "prev_close": 16.95,
+        "data_date": "2026-11-27",
         "name": "商之器",
         "source": "VCPulse scanner",
         "tt_count": 1,
@@ -100119,7 +100108,7 @@
         "data_date": "2026-11-27",
         "name": "千附",
         "source": "VCPulse scanner",
-        "rs_rating": 75,
+        "rs_rating": 76,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -100227,7 +100216,7 @@
         "data_date": "2026-11-27",
         "name": "志超",
         "source": "VCPulse scanner",
-        "rs_rating": 72,
+        "rs_rating": 73,
         "tt_count": 5,
         "tt_fail": [
           5,
@@ -100240,7 +100229,7 @@
         "data_date": "2026-11-27",
         "name": "群聯",
         "source": "VCPulse scanner",
-        "rs_rating": 45,
+        "rs_rating": 44,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -100301,7 +100290,7 @@
         "data_date": "2026-11-27",
         "name": "擎亞",
         "source": "VCPulse scanner",
-        "rs_rating": 16,
+        "rs_rating": 17,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -100429,7 +100418,7 @@
         "data_date": "2026-11-27",
         "name": "日友",
         "source": "VCPulse scanner",
-        "rs_rating": 57,
+        "rs_rating": 56,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -100540,7 +100529,7 @@
         "data_date": "2026-11-27",
         "name": "巨有科技",
         "source": "VCPulse scanner",
-        "rs_rating": 85,
+        "rs_rating": 84,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -100601,7 +100590,7 @@
         "data_date": "2026-11-27",
         "name": "千附精密",
         "source": "VCPulse scanner",
-        "rs_rating": 51,
+        "rs_rating": 52,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -100715,7 +100704,7 @@
         "data_date": "2026-11-27",
         "name": "富鼎",
         "source": "VCPulse scanner",
-        "rs_rating": 21,
+        "rs_rating": 22,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -100951,7 +100940,7 @@
         "data_date": "2026-11-27",
         "name": "AES-KY",
         "source": "VCPulse scanner",
-        "rs_rating": 4,
+        "rs_rating": 3,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -101063,8 +101052,8 @@
       },
       "9960": {
         "price": 37.5,
-        "prev_close": 39.15,
-        "data_date": "2026-11-26",
+        "prev_close": 37.5,
+        "data_date": "2026-11-27",
         "name": "邁達康",
         "source": "VCPulse scanner",
         "tt_count": 6,
@@ -101206,7 +101195,7 @@
         "data_date": "2026-11-27",
         "name": "高力",
         "source": "VCPulse scanner",
-        "rs_rating": 72,
+        "rs_rating": 71,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -101303,7 +101292,7 @@
         "data_date": "2026-11-27",
         "name": "統一實",
         "source": "VCPulse scanner",
-        "rs_rating": 31,
+        "rs_rating": 32,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -101403,7 +101392,7 @@
         "data_date": "2026-11-27",
         "name": "億豐",
         "source": "VCPulse scanner",
-        "rs_rating": 63,
+        "rs_rating": 64,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -101501,7 +101490,7 @@
         "data_date": "2026-11-27",
         "name": "國統",
         "source": "VCPulse scanner",
-        "rs_rating": 8,
+        "rs_rating": 9,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -101630,7 +101619,7 @@
         "data_date": "2026-11-27",
         "name": "百和",
         "source": "VCPulse scanner",
-        "rs_rating": 9,
+        "rs_rating": 10,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -101679,7 +101668,7 @@
         "data_date": "2026-11-27",
         "name": "裕融",
         "source": "VCPulse scanner",
-        "rs_rating": 40,
+        "rs_rating": 41,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -101736,7 +101725,7 @@
         "data_date": "2026-11-27",
         "name": "大台北",
         "source": "VCPulse scanner",
-        "rs_rating": 64,
+        "rs_rating": 65,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -101770,7 +101759,7 @@
         "data_date": "2026-11-27",
         "name": "福懋科",
         "source": "VCPulse scanner",
-        "rs_rating": 34,
+        "rs_rating": 35,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -101788,7 +101777,7 @@
         "data_date": "2026-11-27",
         "name": "正淩",
         "source": "VCPulse scanner",
-        "rs_rating": 14,
+        "rs_rating": 15,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -101805,7 +101794,7 @@
         "data_date": "2026-11-27",
         "name": "南茂",
         "source": "VCPulse scanner",
-        "rs_rating": 69,
+        "rs_rating": 70,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -101819,7 +101808,7 @@
         "data_date": "2026-11-27",
         "name": "博智",
         "source": "VCPulse scanner",
-        "rs_rating": 26,
+        "rs_rating": 27,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -101898,7 +101887,7 @@
         "data_date": "2026-11-27",
         "name": "鉅橡",
         "source": "VCPulse scanner",
-        "rs_rating": 8,
+        "rs_rating": 9,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -101966,7 +101955,7 @@
         "data_date": "2026-11-27",
         "name": "致新",
         "source": "VCPulse scanner",
-        "rs_rating": 48,
+        "rs_rating": 49,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -102015,7 +102004,7 @@
         "data_date": "2026-11-27",
         "name": "宏捷科",
         "source": "VCPulse scanner",
-        "rs_rating": 17,
+        "rs_rating": 16,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -102050,7 +102039,7 @@
         "data_date": "2026-11-27",
         "name": "振樺電",
         "source": "VCPulse scanner",
-        "rs_rating": 16,
+        "rs_rating": 17,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -102096,7 +102085,7 @@
         "data_date": "2026-11-27",
         "name": "中保科",
         "source": "VCPulse scanner",
-        "rs_rating": 68,
+        "rs_rating": 69,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -102206,7 +102195,7 @@
         "data_date": "2026-11-27",
         "name": "豐泰",
         "source": "VCPulse scanner",
-        "rs_rating": 13,
+        "rs_rating": 14,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -102288,7 +102277,7 @@
         "data_date": "2026-11-27",
         "name": "博大",
         "source": "VCPulse scanner",
-        "rs_rating": 63,
+        "rs_rating": 64,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -102303,7 +102292,7 @@
         "data_date": "2026-11-27",
         "name": "華東",
         "source": "VCPulse scanner",
-        "rs_rating": 10,
+        "rs_rating": 8,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -102321,7 +102310,7 @@
         "data_date": "2026-11-27",
         "name": "立碁",
         "source": "VCPulse scanner",
-        "rs_rating": 36,
+        "rs_rating": 37,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -102337,7 +102326,7 @@
         "data_date": "2026-11-27",
         "name": "至上",
         "source": "VCPulse scanner",
-        "rs_rating": 62,
+        "rs_rating": 61,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -102443,7 +102432,7 @@
         "data_date": "2026-11-27",
         "name": "威鋒電子",
         "source": "VCPulse scanner",
-        "rs_rating": 51,
+        "rs_rating": 52,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -102458,7 +102447,7 @@
         "data_date": "2026-11-27",
         "name": "台灣虎航",
         "source": "VCPulse scanner",
-        "rs_rating": 43,
+        "rs_rating": 42,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -102705,7 +102694,7 @@
         "data_date": "2026-11-27",
         "name": "群翊",
         "source": "VCPulse scanner",
-        "rs_rating": 28,
+        "rs_rating": 26,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -102737,7 +102726,7 @@
         "data_date": "2026-11-27",
         "name": "信紘科",
         "source": "VCPulse scanner",
-        "rs_rating": 69,
+        "rs_rating": 68,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -102805,7 +102794,7 @@
         "data_date": "2026-11-27",
         "name": "惠特",
         "source": "VCPulse scanner",
-        "rs_rating": 21,
+        "rs_rating": 18,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -102885,7 +102874,7 @@
         "data_date": "2026-11-27",
         "name": "明遠精密",
         "source": "VCPulse scanner",
-        "rs_rating": 69,
+        "rs_rating": 70,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -102954,7 +102943,7 @@
         "data_date": "2026-11-27",
         "name": "永擎",
         "source": "VCPulse scanner",
-        "rs_rating": 81,
+        "rs_rating": 82,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -102968,7 +102957,7 @@
         "data_date": "2026-11-27",
         "name": "博盛半導體",
         "source": "VCPulse scanner",
-        "rs_rating": 55,
+        "rs_rating": 56,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -102979,8 +102968,8 @@
       },
       "7713": {
         "price": 72.5,
-        "prev_close": 71.0,
-        "data_date": "2026-11-26",
+        "prev_close": 72.5,
+        "data_date": "2026-11-27",
         "name": "威力德生醫",
         "source": "VCPulse scanner",
         "tt_count": 5,
@@ -103056,7 +103045,7 @@
         "data_date": "2026-11-27",
         "name": "應廣",
         "source": "VCPulse scanner",
-        "rs_rating": 27,
+        "rs_rating": 26,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -103102,7 +103091,7 @@
       "6721": {
         "price": 44.5,
         "prev_close": 44.5,
-        "data_date": "2026-11-26",
+        "data_date": "2026-11-27",
         "name": "信實",
         "source": "VCPulse scanner",
         "tt_count": 0,
@@ -103139,7 +103128,7 @@
         "data_date": "2026-11-27",
         "name": "矽科宏晟",
         "source": "VCPulse scanner",
-        "rs_rating": 18,
+        "rs_rating": 17,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -103185,8 +103174,8 @@
       },
       "6730": {
         "price": 30.3,
-        "prev_close": 30.2,
-        "data_date": "2026-11-26",
+        "prev_close": 30.3,
+        "data_date": "2026-11-27",
         "name": "常廣",
         "source": "VCPulse scanner",
         "tt_count": 0,
@@ -103397,7 +103386,7 @@
         "data_date": "2026-11-27",
         "name": "鏵友益",
         "source": "VCPulse scanner",
-        "rs_rating": 49,
+        "rs_rating": 46,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -103526,12 +103515,13 @@
         "data_date": "2026-11-27",
         "name": "采鈺",
         "source": "VCPulse scanner",
-        "rs_rating": 46,
-        "tt_count": 3,
+        "rs_rating": 44,
+        "tt_count": 2,
         "tt_fail": [
           1,
           4,
           5,
+          6,
           7
         ]
       },
@@ -103624,7 +103614,7 @@
         "data_date": "2026-11-27",
         "name": "汎銓",
         "source": "VCPulse scanner",
-        "rs_rating": 74,
+        "rs_rating": 72,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -103771,7 +103761,7 @@
         "data_date": "2026-11-27",
         "name": "雍智科技",
         "source": "VCPulse scanner",
-        "rs_rating": 40,
+        "rs_rating": 30,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -103862,7 +103852,7 @@
         "data_date": "2026-11-27",
         "name": "廣閎科",
         "source": "VCPulse scanner",
-        "rs_rating": 42,
+        "rs_rating": 41,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -103891,7 +103881,7 @@
         "data_date": "2026-11-27",
         "name": "復盛應用",
         "source": "VCPulse scanner",
-        "rs_rating": 71,
+        "rs_rating": 70,
         "tt_count": 3,
         "tt_fail": [
           2,
@@ -103922,7 +103912,7 @@
         "data_date": "2026-11-27",
         "name": "緯穎",
         "source": "VCPulse scanner",
-        "rs_rating": 64,
+        "rs_rating": 65,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -104059,8 +104049,8 @@
       },
       "6846": {
         "price": 47.0,
-        "prev_close": 47.3,
-        "data_date": "2026-11-26",
+        "prev_close": 47.0,
+        "data_date": "2026-11-27",
         "name": "綠茵",
         "source": "VCPulse scanner",
         "tt_count": 0,
@@ -104130,7 +104120,7 @@
         "data_date": "2026-11-27",
         "name": "力積電",
         "source": "VCPulse scanner",
-        "rs_rating": 44,
+        "rs_rating": 43,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -178237,478 +178227,6 @@
   ],
   "intraday_results": [
     {
-      "market": "TW",
-      "symbol": "8415",
-      "name": "大國鋼",
-      "exchange": "TPEX",
-      "score": 2,
-      "stop_price": 38.4,
-      "breakout_vol_ratio": 1.44,
-      "score_components": {
-        "trend": true,
-        "two_contractions": true,
-        "contracting": false,
-        "volume_dry": false,
-        "pivot_condition": false
-      },
-      "structure_quality_good": false,
-      "structure_quality_label": "",
-      "structure_quality_components": {
-        "trend": true,
-        "two_contractions": true,
-        "regression_contracting": false,
-        "volume_dry": false,
-        "atr20_to_60_le_1": false,
-        "pivot_valid": true,
-        "current_clear_trigger": false
-      },
-      "atr20_to_60": 1.9435,
-      "contractions": [
-        1.2658,
-        4.2667,
-        2.8649,
-        5.5687
-      ],
-      "contraction_bars": [
-        2,
-        9,
-        4,
-        1
-      ],
-      "time_shrinking": false,
-      "last_tight": false,
-      "contracts": "-1% → -4% → -3% → -6%",
-      "pivot": 42.2,
-      "last": 42.5,
-      "distance": 0.71,
-      "change_pct": -0.23,
-      "volume_dry": false,
-      "type": "postbreakout",
-      "state": "🔵 突破後 D+1",
-      "squeeze_level": "none",
-      "squeeze_state": "⚪ 無壓縮",
-      "momentum": "↘ 多方減弱",
-      "momentum_dir": "bull_down",
-      "squeeze_run_days": 0,
-      "squeeze_fire_days": null,
-      "squeeze_fire": false,
-      "squeeze_fire_dir": null,
-      "squeeze_fire_prev_level": "",
-      "squeeze_fire_prev_bars": 0,
-      "sqz_w_level": "weak",
-      "sqz_w_run": 12,
-      "sqz_w_fire_weeks": null,
-      "sqz_w_fire": false,
-      "sqz_w_fire_dir": null,
-      "sqz_w_prev_level": "",
-      "sqz_w_prev_bars": 0,
-      "sqz_w_partial": false,
-      "combo": false,
-      "breakout_days": 1,
-      "breakout_date": "2026-11-26",
-      "breakout_return_pct": 0.71,
-      "breakout_high_pct": 2.73,
-      "holding_pivot": true,
-      "pulse_signal": "wait",
-      "pulse_label": "⏳ 等待",
-      "pulse_points": 2,
-      "pulse_reasons": [
-        "突破後仍守 Pivot"
-      ],
-      "data_date": "2026-11-27",
-      "avg_value_20d": 122098304.0,
-      "industry": "鋼鐵工業",
-      "split_adjusted": false,
-      "rs_rating": 86,
-      "rs_universe": 844,
-      "tt_count": 6,
-      "tt_fail": [
-        6
-      ],
-      "is_new": false,
-      "new_reason": ""
-    },
-    {
-      "market": "TW",
-      "symbol": "6782",
-      "name": "視陽",
-      "exchange": "TWSE",
-      "score": 2,
-      "stop_price": 255.0,
-      "breakout_vol_ratio": 1.91,
-      "score_components": {
-        "trend": true,
-        "two_contractions": true,
-        "contracting": false,
-        "volume_dry": false,
-        "pivot_condition": false
-      },
-      "structure_quality_good": false,
-      "structure_quality_label": "",
-      "structure_quality_components": {
-        "trend": true,
-        "two_contractions": true,
-        "regression_contracting": false,
-        "volume_dry": false,
-        "atr20_to_60_le_1": false,
-        "pivot_valid": true,
-        "current_clear_trigger": false
-      },
-      "atr20_to_60": 1.4825,
-      "contractions": [
-        6.2249,
-        5.3719,
-        5.5351,
-        7.4653
-      ],
-      "contraction_bars": [
-        5,
-        3,
-        7,
-        6
-      ],
-      "time_shrinking": false,
-      "last_tight": false,
-      "contracts": "-6% → -5% → -6% → -7%",
-      "pivot": 292.5,
-      "last": 306.5,
-      "distance": 4.79,
-      "change_pct": -1.29,
-      "volume_dry": false,
-      "type": "postbreakout",
-      "state": "🔵 突破後 D+1",
-      "squeeze_level": "weak",
-      "squeeze_state": "🩷 一般壓縮",
-      "momentum": "↘ 多方減弱",
-      "momentum_dir": "bull_down",
-      "squeeze_run_days": 16,
-      "squeeze_fire_days": null,
-      "squeeze_fire": false,
-      "squeeze_fire_dir": null,
-      "squeeze_fire_prev_level": "",
-      "squeeze_fire_prev_bars": 0,
-      "sqz_w_level": "",
-      "sqz_w_run": 0,
-      "sqz_w_fire_weeks": null,
-      "sqz_w_fire": false,
-      "sqz_w_fire_dir": null,
-      "sqz_w_prev_level": "",
-      "sqz_w_prev_bars": 0,
-      "sqz_w_partial": false,
-      "combo": false,
-      "breakout_days": 1,
-      "breakout_date": "2026-11-26",
-      "breakout_return_pct": 4.79,
-      "breakout_high_pct": 8.72,
-      "holding_pivot": true,
-      "pulse_signal": "wait",
-      "pulse_label": "⏳ 等待",
-      "pulse_points": 2.5,
-      "pulse_reasons": [
-        "突破後仍守 Pivot",
-        "一般壓縮"
-      ],
-      "data_date": "2026-11-27",
-      "avg_value_20d": 249509529.0,
-      "industry": "生技醫療業",
-      "split_adjusted": false,
-      "rs_rating": 95,
-      "rs_universe": 844,
-      "tt_count": 7,
-      "tt_fail": [],
-      "is_new": false,
-      "new_reason": ""
-    },
-    {
-      "market": "TW",
-      "symbol": "2501",
-      "name": "國建",
-      "exchange": "TWSE",
-      "score": 1,
-      "stop_price": 19.85,
-      "breakout_vol_ratio": 1.12,
-      "score_components": {
-        "trend": false,
-        "two_contractions": true,
-        "contracting": false,
-        "volume_dry": false,
-        "pivot_condition": false
-      },
-      "structure_quality_good": false,
-      "structure_quality_label": "",
-      "structure_quality_components": {
-        "trend": false,
-        "two_contractions": true,
-        "regression_contracting": false,
-        "volume_dry": false,
-        "atr20_to_60_le_1": false,
-        "pivot_valid": true,
-        "current_clear_trigger": false
-      },
-      "atr20_to_60": 1.4258,
-      "contractions": [
-        1.9324,
-        3.1785,
-        3.0879,
-        6.3084
-      ],
-      "contraction_bars": [
-        2,
-        2,
-        5,
-        4
-      ],
-      "time_shrinking": false,
-      "last_tight": false,
-      "contracts": "-2% → -3% → -3% → -6%",
-      "pivot": 21.4,
-      "last": 21.55,
-      "distance": 0.7,
-      "change_pct": 2.38,
-      "volume_dry": false,
-      "type": "postbreakout",
-      "state": "🔵 突破後 D+0",
-      "squeeze_level": "weak",
-      "squeeze_state": "🩷 一般壓縮",
-      "momentum": "↑ 多方增強",
-      "momentum_dir": "bull_up",
-      "squeeze_run_days": 21,
-      "squeeze_fire_days": null,
-      "squeeze_fire": false,
-      "squeeze_fire_dir": null,
-      "squeeze_fire_prev_level": "",
-      "squeeze_fire_prev_bars": 0,
-      "sqz_w_level": "weak",
-      "sqz_w_run": 1,
-      "sqz_w_fire_weeks": null,
-      "sqz_w_fire": false,
-      "sqz_w_fire_dir": null,
-      "sqz_w_prev_level": "",
-      "sqz_w_prev_bars": 0,
-      "sqz_w_partial": false,
-      "combo": false,
-      "breakout_days": 0,
-      "breakout_date": "2026-11-27",
-      "breakout_return_pct": 0.7,
-      "breakout_high_pct": 0.93,
-      "holding_pivot": true,
-      "pulse_signal": "wait",
-      "pulse_label": "⏳ 等待",
-      "pulse_points": 4.5,
-      "pulse_reasons": [
-        "突破後仍守 Pivot",
-        "一般壓縮",
-        "多方增強"
-      ],
-      "data_date": "2026-11-27",
-      "avg_value_20d": 53354671.0,
-      "industry": "建材營造",
-      "split_adjusted": false,
-      "rs_rating": 60,
-      "rs_universe": 844,
-      "tt_count": 2,
-      "tt_fail": [
-        1,
-        2,
-        3,
-        4,
-        6
-      ],
-      "is_new": false,
-      "new_reason": ""
-    },
-    {
-      "market": "TW",
-      "symbol": "1477",
-      "name": "聚陽",
-      "exchange": "TWSE",
-      "score": 1,
-      "stop_price": 216.5,
-      "breakout_vol_ratio": 1.87,
-      "score_components": {
-        "trend": false,
-        "two_contractions": true,
-        "contracting": false,
-        "volume_dry": false,
-        "pivot_condition": false
-      },
-      "structure_quality_good": false,
-      "structure_quality_label": "",
-      "structure_quality_components": {
-        "trend": false,
-        "two_contractions": true,
-        "regression_contracting": false,
-        "volume_dry": false,
-        "atr20_to_60_le_1": false,
-        "pivot_valid": true,
-        "current_clear_trigger": false
-      },
-      "atr20_to_60": 1.5201,
-      "contractions": [
-        1.6588,
-        2.6316,
-        1.3889,
-        2.8698
-      ],
-      "contraction_bars": [
-        2,
-        8,
-        2,
-        3
-      ],
-      "time_shrinking": false,
-      "last_tight": false,
-      "contracts": "-2% → -3% → -1% → -3%",
-      "pivot": 226.5,
-      "last": 235.0,
-      "distance": 3.75,
-      "change_pct": 0.86,
-      "volume_dry": false,
-      "type": "postbreakout",
-      "state": "🔵 突破後 D+1",
-      "squeeze_level": "none",
-      "squeeze_state": "⚪ 無壓縮",
-      "momentum": "↑ 多方增強",
-      "momentum_dir": "bull_up",
-      "squeeze_run_days": 0,
-      "squeeze_fire_days": null,
-      "squeeze_fire": false,
-      "squeeze_fire_dir": null,
-      "squeeze_fire_prev_level": "",
-      "squeeze_fire_prev_bars": 0,
-      "sqz_w_level": "",
-      "sqz_w_run": 0,
-      "sqz_w_fire_weeks": null,
-      "sqz_w_fire": false,
-      "sqz_w_fire_dir": null,
-      "sqz_w_prev_level": "",
-      "sqz_w_prev_bars": 0,
-      "sqz_w_partial": false,
-      "combo": false,
-      "breakout_days": 1,
-      "breakout_date": "2026-11-26",
-      "breakout_return_pct": 3.75,
-      "breakout_high_pct": 4.86,
-      "holding_pivot": true,
-      "pulse_signal": "wait",
-      "pulse_label": "⏳ 等待",
-      "pulse_points": 4,
-      "pulse_reasons": [
-        "突破後仍守 Pivot",
-        "多方增強"
-      ],
-      "data_date": "2026-11-27",
-      "avg_value_20d": 542755542.0,
-      "industry": "紡織纖維",
-      "split_adjusted": false,
-      "rs_rating": 67,
-      "rs_universe": 844,
-      "tt_count": 2,
-      "tt_fail": [
-        2,
-        3,
-        4,
-        6,
-        7
-      ],
-      "is_new": false,
-      "new_reason": ""
-    },
-    {
-      "market": "TW",
-      "symbol": "3293",
-      "name": "鈊象",
-      "exchange": "TPEX",
-      "score": 4,
-      "stop_price": 740.0,
-      "breakout_vol_ratio": null,
-      "score_components": {
-        "trend": true,
-        "two_contractions": true,
-        "contracting": false,
-        "volume_dry": true,
-        "pivot_condition": true
-      },
-      "structure_quality_good": false,
-      "structure_quality_label": "",
-      "structure_quality_components": {
-        "trend": true,
-        "two_contractions": true,
-        "regression_contracting": false,
-        "volume_dry": true,
-        "atr20_to_60_le_1": false,
-        "pivot_valid": true,
-        "current_clear_trigger": true
-      },
-      "atr20_to_60": 1.4262,
-      "contractions": [
-        4.1769,
-        4.5623,
-        9.1358,
-        5.632
-      ],
-      "contraction_bars": [
-        3,
-        3,
-        5,
-        5
-      ],
-      "time_shrinking": false,
-      "last_tight": false,
-      "contracts": "-4% → -5% → -9% → -6%",
-      "pivot": 811.0,
-      "last": 781.0,
-      "distance": -3.7,
-      "change_pct": -0.38,
-      "volume_dry": true,
-      "type": "near",
-      "state": "🟡 接近 Pivot",
-      "squeeze_level": "medium",
-      "squeeze_state": "🟠 中度壓縮",
-      "momentum": "↘ 多方減弱",
-      "momentum_dir": "bull_down",
-      "squeeze_run_days": 11,
-      "squeeze_fire_days": null,
-      "squeeze_fire": false,
-      "squeeze_fire_dir": null,
-      "squeeze_fire_prev_level": "",
-      "squeeze_fire_prev_bars": 0,
-      "sqz_w_level": "weak",
-      "sqz_w_run": 33,
-      "sqz_w_fire_weeks": null,
-      "sqz_w_fire": false,
-      "sqz_w_fire_dir": null,
-      "sqz_w_prev_level": "",
-      "sqz_w_prev_bars": 0,
-      "sqz_w_partial": false,
-      "combo": true,
-      "breakout_days": null,
-      "breakout_date": null,
-      "breakout_return_pct": null,
-      "breakout_high_pct": null,
-      "holding_pivot": false,
-      "pulse_signal": "wait",
-      "pulse_label": "⏳ 等待",
-      "pulse_points": 4,
-      "pulse_reasons": [
-        "VCP 4/5",
-        "接近 Pivot",
-        "中度壓縮"
-      ],
-      "data_date": "2026-11-27",
-      "avg_value_20d": 1183377571.0,
-      "industry": "文化創意業",
-      "split_adjusted": false,
-      "rs_rating": 78,
-      "rs_universe": 844,
-      "tt_count": 6,
-      "tt_fail": [
-        6
-      ],
-      "is_new": false,
-      "new_reason": ""
-    },
-    {
       "market": "US",
       "symbol": "DGX",
       "name": "Quest Diagnostics",
@@ -197438,6 +196956,478 @@
         4,
         6,
         7
+      ],
+      "is_new": false,
+      "new_reason": ""
+    },
+    {
+      "market": "TW",
+      "symbol": "8415",
+      "name": "大國鋼",
+      "exchange": "TPEX",
+      "score": 2,
+      "stop_price": 38.4,
+      "breakout_vol_ratio": 1.44,
+      "score_components": {
+        "trend": true,
+        "two_contractions": true,
+        "contracting": false,
+        "volume_dry": false,
+        "pivot_condition": false
+      },
+      "structure_quality_good": false,
+      "structure_quality_label": "",
+      "structure_quality_components": {
+        "trend": true,
+        "two_contractions": true,
+        "regression_contracting": false,
+        "volume_dry": false,
+        "atr20_to_60_le_1": false,
+        "pivot_valid": true,
+        "current_clear_trigger": false
+      },
+      "atr20_to_60": 1.9435,
+      "contractions": [
+        1.2658,
+        4.2667,
+        2.8649,
+        5.5687
+      ],
+      "contraction_bars": [
+        2,
+        9,
+        4,
+        1
+      ],
+      "time_shrinking": false,
+      "last_tight": false,
+      "contracts": "-1% → -4% → -3% → -6%",
+      "pivot": 42.2,
+      "last": 42.5,
+      "distance": 0.71,
+      "change_pct": -0.23,
+      "volume_dry": false,
+      "type": "postbreakout",
+      "state": "🔵 突破後 D+1",
+      "squeeze_level": "none",
+      "squeeze_state": "⚪ 無壓縮",
+      "momentum": "↘ 多方減弱",
+      "momentum_dir": "bull_down",
+      "squeeze_run_days": 0,
+      "squeeze_fire_days": null,
+      "squeeze_fire": false,
+      "squeeze_fire_dir": null,
+      "squeeze_fire_prev_level": "",
+      "squeeze_fire_prev_bars": 0,
+      "sqz_w_level": "weak",
+      "sqz_w_run": 12,
+      "sqz_w_fire_weeks": null,
+      "sqz_w_fire": false,
+      "sqz_w_fire_dir": null,
+      "sqz_w_prev_level": "",
+      "sqz_w_prev_bars": 0,
+      "sqz_w_partial": false,
+      "combo": false,
+      "breakout_days": 1,
+      "breakout_date": "2026-11-26",
+      "breakout_return_pct": 0.71,
+      "breakout_high_pct": 2.73,
+      "holding_pivot": true,
+      "pulse_signal": "wait",
+      "pulse_label": "⏳ 等待",
+      "pulse_points": 2,
+      "pulse_reasons": [
+        "突破後仍守 Pivot"
+      ],
+      "data_date": "2026-11-27",
+      "avg_value_20d": 122083573.0,
+      "industry": "鋼鐵工業",
+      "split_adjusted": false,
+      "rs_rating": 86,
+      "rs_universe": 844,
+      "tt_count": 6,
+      "tt_fail": [
+        6
+      ],
+      "is_new": false,
+      "new_reason": ""
+    },
+    {
+      "market": "TW",
+      "symbol": "6782",
+      "name": "視陽",
+      "exchange": "TWSE",
+      "score": 2,
+      "stop_price": 255.0,
+      "breakout_vol_ratio": 1.91,
+      "score_components": {
+        "trend": true,
+        "two_contractions": true,
+        "contracting": false,
+        "volume_dry": false,
+        "pivot_condition": false
+      },
+      "structure_quality_good": false,
+      "structure_quality_label": "",
+      "structure_quality_components": {
+        "trend": true,
+        "two_contractions": true,
+        "regression_contracting": false,
+        "volume_dry": false,
+        "atr20_to_60_le_1": false,
+        "pivot_valid": true,
+        "current_clear_trigger": false
+      },
+      "atr20_to_60": 1.4825,
+      "contractions": [
+        6.2249,
+        5.3719,
+        5.5351,
+        7.4653
+      ],
+      "contraction_bars": [
+        5,
+        3,
+        7,
+        6
+      ],
+      "time_shrinking": false,
+      "last_tight": false,
+      "contracts": "-6% → -5% → -6% → -7%",
+      "pivot": 292.5,
+      "last": 306.5,
+      "distance": 4.79,
+      "change_pct": -1.29,
+      "volume_dry": false,
+      "type": "postbreakout",
+      "state": "🔵 突破後 D+1",
+      "squeeze_level": "weak",
+      "squeeze_state": "🩷 一般壓縮",
+      "momentum": "↘ 多方減弱",
+      "momentum_dir": "bull_down",
+      "squeeze_run_days": 16,
+      "squeeze_fire_days": null,
+      "squeeze_fire": false,
+      "squeeze_fire_dir": null,
+      "squeeze_fire_prev_level": "",
+      "squeeze_fire_prev_bars": 0,
+      "sqz_w_level": "",
+      "sqz_w_run": 0,
+      "sqz_w_fire_weeks": null,
+      "sqz_w_fire": false,
+      "sqz_w_fire_dir": null,
+      "sqz_w_prev_level": "",
+      "sqz_w_prev_bars": 0,
+      "sqz_w_partial": false,
+      "combo": false,
+      "breakout_days": 1,
+      "breakout_date": "2026-11-26",
+      "breakout_return_pct": 4.79,
+      "breakout_high_pct": 8.72,
+      "holding_pivot": true,
+      "pulse_signal": "wait",
+      "pulse_label": "⏳ 等待",
+      "pulse_points": 2.5,
+      "pulse_reasons": [
+        "突破後仍守 Pivot",
+        "一般壓縮"
+      ],
+      "data_date": "2026-11-27",
+      "avg_value_20d": 249300803.0,
+      "industry": "生技醫療業",
+      "split_adjusted": false,
+      "rs_rating": 95,
+      "rs_universe": 844,
+      "tt_count": 7,
+      "tt_fail": [],
+      "is_new": false,
+      "new_reason": ""
+    },
+    {
+      "market": "TW",
+      "symbol": "2501",
+      "name": "國建",
+      "exchange": "TWSE",
+      "score": 1,
+      "stop_price": 19.85,
+      "breakout_vol_ratio": 1.11,
+      "score_components": {
+        "trend": false,
+        "two_contractions": true,
+        "contracting": false,
+        "volume_dry": false,
+        "pivot_condition": false
+      },
+      "structure_quality_good": false,
+      "structure_quality_label": "",
+      "structure_quality_components": {
+        "trend": false,
+        "two_contractions": true,
+        "regression_contracting": false,
+        "volume_dry": false,
+        "atr20_to_60_le_1": false,
+        "pivot_valid": true,
+        "current_clear_trigger": false
+      },
+      "atr20_to_60": 1.4258,
+      "contractions": [
+        1.9324,
+        3.1785,
+        3.0879,
+        6.3084
+      ],
+      "contraction_bars": [
+        2,
+        2,
+        5,
+        4
+      ],
+      "time_shrinking": false,
+      "last_tight": false,
+      "contracts": "-2% → -3% → -3% → -6%",
+      "pivot": 21.4,
+      "last": 21.55,
+      "distance": 0.7,
+      "change_pct": 2.38,
+      "volume_dry": false,
+      "type": "postbreakout",
+      "state": "🔵 突破後 D+0",
+      "squeeze_level": "weak",
+      "squeeze_state": "🩷 一般壓縮",
+      "momentum": "↑ 多方增強",
+      "momentum_dir": "bull_up",
+      "squeeze_run_days": 21,
+      "squeeze_fire_days": null,
+      "squeeze_fire": false,
+      "squeeze_fire_dir": null,
+      "squeeze_fire_prev_level": "",
+      "squeeze_fire_prev_bars": 0,
+      "sqz_w_level": "weak",
+      "sqz_w_run": 1,
+      "sqz_w_fire_weeks": null,
+      "sqz_w_fire": false,
+      "sqz_w_fire_dir": null,
+      "sqz_w_prev_level": "",
+      "sqz_w_prev_bars": 0,
+      "sqz_w_partial": false,
+      "combo": false,
+      "breakout_days": 0,
+      "breakout_date": "2026-11-27",
+      "breakout_return_pct": 0.7,
+      "breakout_high_pct": 0.93,
+      "holding_pivot": true,
+      "pulse_signal": "wait",
+      "pulse_label": "⏳ 等待",
+      "pulse_points": 4.5,
+      "pulse_reasons": [
+        "突破後仍守 Pivot",
+        "一般壓縮",
+        "多方增強"
+      ],
+      "data_date": "2026-11-27",
+      "avg_value_20d": 53347334.0,
+      "industry": "建材營造",
+      "split_adjusted": false,
+      "rs_rating": 60,
+      "rs_universe": 844,
+      "tt_count": 2,
+      "tt_fail": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "is_new": false,
+      "new_reason": ""
+    },
+    {
+      "market": "TW",
+      "symbol": "1477",
+      "name": "聚陽",
+      "exchange": "TWSE",
+      "score": 1,
+      "stop_price": 216.5,
+      "breakout_vol_ratio": 1.87,
+      "score_components": {
+        "trend": false,
+        "two_contractions": true,
+        "contracting": false,
+        "volume_dry": false,
+        "pivot_condition": false
+      },
+      "structure_quality_good": false,
+      "structure_quality_label": "",
+      "structure_quality_components": {
+        "trend": false,
+        "two_contractions": true,
+        "regression_contracting": false,
+        "volume_dry": false,
+        "atr20_to_60_le_1": false,
+        "pivot_valid": true,
+        "current_clear_trigger": false
+      },
+      "atr20_to_60": 1.5201,
+      "contractions": [
+        1.6588,
+        2.6316,
+        1.3889,
+        2.8698
+      ],
+      "contraction_bars": [
+        2,
+        8,
+        2,
+        3
+      ],
+      "time_shrinking": false,
+      "last_tight": false,
+      "contracts": "-2% → -3% → -1% → -3%",
+      "pivot": 226.5,
+      "last": 235.0,
+      "distance": 3.75,
+      "change_pct": 0.86,
+      "volume_dry": false,
+      "type": "postbreakout",
+      "state": "🔵 突破後 D+1",
+      "squeeze_level": "none",
+      "squeeze_state": "⚪ 無壓縮",
+      "momentum": "↑ 多方增強",
+      "momentum_dir": "bull_up",
+      "squeeze_run_days": 0,
+      "squeeze_fire_days": null,
+      "squeeze_fire": false,
+      "squeeze_fire_dir": null,
+      "squeeze_fire_prev_level": "",
+      "squeeze_fire_prev_bars": 0,
+      "sqz_w_level": "",
+      "sqz_w_run": 0,
+      "sqz_w_fire_weeks": null,
+      "sqz_w_fire": false,
+      "sqz_w_fire_dir": null,
+      "sqz_w_prev_level": "",
+      "sqz_w_prev_bars": 0,
+      "sqz_w_partial": false,
+      "combo": false,
+      "breakout_days": 1,
+      "breakout_date": "2026-11-26",
+      "breakout_return_pct": 3.75,
+      "breakout_high_pct": 4.86,
+      "holding_pivot": true,
+      "pulse_signal": "wait",
+      "pulse_label": "⏳ 等待",
+      "pulse_points": 4,
+      "pulse_reasons": [
+        "突破後仍守 Pivot",
+        "多方增強"
+      ],
+      "data_date": "2026-11-27",
+      "avg_value_20d": 542213362.0,
+      "industry": "紡織纖維",
+      "split_adjusted": false,
+      "rs_rating": 67,
+      "rs_universe": 844,
+      "tt_count": 2,
+      "tt_fail": [
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "is_new": false,
+      "new_reason": ""
+    },
+    {
+      "market": "TW",
+      "symbol": "3293",
+      "name": "鈊象",
+      "exchange": "TPEX",
+      "score": 4,
+      "stop_price": 740.0,
+      "breakout_vol_ratio": null,
+      "score_components": {
+        "trend": true,
+        "two_contractions": true,
+        "contracting": false,
+        "volume_dry": true,
+        "pivot_condition": true
+      },
+      "structure_quality_good": false,
+      "structure_quality_label": "",
+      "structure_quality_components": {
+        "trend": true,
+        "two_contractions": true,
+        "regression_contracting": false,
+        "volume_dry": true,
+        "atr20_to_60_le_1": false,
+        "pivot_valid": true,
+        "current_clear_trigger": true
+      },
+      "atr20_to_60": 1.4262,
+      "contractions": [
+        4.1769,
+        4.5623,
+        9.1358,
+        5.632
+      ],
+      "contraction_bars": [
+        3,
+        3,
+        5,
+        5
+      ],
+      "time_shrinking": false,
+      "last_tight": false,
+      "contracts": "-4% → -5% → -9% → -6%",
+      "pivot": 811.0,
+      "last": 781.0,
+      "distance": -3.7,
+      "change_pct": -0.38,
+      "volume_dry": true,
+      "type": "near",
+      "state": "🟡 接近 Pivot",
+      "squeeze_level": "medium",
+      "squeeze_state": "🟠 中度壓縮",
+      "momentum": "↘ 多方減弱",
+      "momentum_dir": "bull_down",
+      "squeeze_run_days": 11,
+      "squeeze_fire_days": null,
+      "squeeze_fire": false,
+      "squeeze_fire_dir": null,
+      "squeeze_fire_prev_level": "",
+      "squeeze_fire_prev_bars": 0,
+      "sqz_w_level": "weak",
+      "sqz_w_run": 32,
+      "sqz_w_fire_weeks": null,
+      "sqz_w_fire": false,
+      "sqz_w_fire_dir": null,
+      "sqz_w_prev_level": "",
+      "sqz_w_prev_bars": 0,
+      "sqz_w_partial": false,
+      "combo": true,
+      "breakout_days": null,
+      "breakout_date": null,
+      "breakout_return_pct": null,
+      "breakout_high_pct": null,
+      "holding_pivot": false,
+      "pulse_signal": "wait",
+      "pulse_label": "⏳ 等待",
+      "pulse_points": 4,
+      "pulse_reasons": [
+        "VCP 4/5",
+        "接近 Pivot",
+        "中度壓縮"
+      ],
+      "data_date": "2026-11-27",
+      "avg_value_20d": 1182357898.0,
+      "industry": "文化創意業",
+      "split_adjusted": false,
+      "rs_rating": 79,
+      "rs_universe": 844,
+      "tt_count": 6,
+      "tt_fail": [
+        6
       ],
       "is_new": false,
       "new_reason": ""
