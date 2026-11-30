@@ -1,31 +1,45 @@
 {
   "version": 1,
   "market": "TW",
-  "generated_at": "2026-11-30 13:05:55",
-  "generated_at_iso": "2026-11-30T13:05:55+08:00",
+  "generated_at": "2026-11-30 13:16:03",
+  "generated_at_iso": "2026-11-30T13:16:03+08:00",
   "data_dates": [
     "2026-11-30"
   ],
-  "latest_quote_time": "13:05:15",
-  "target_count": 10,
-  "quote_count": 10,
+  "latest_quote_time": "13:16:03",
+  "target_count": 11,
+  "quote_count": 11,
   "source": "TWSE MIS",
   "scope": "radar",
   "errors": [],
   "quotes": {
+    "2412": {
+      "open": 167.0,
+      "high": 170.5,
+      "low": 165.5,
+      "symbol": "2412",
+      "name": "中華電",
+      "price": 166.5,
+      "prev_close": 165.5,
+      "change_pct": 0.6042,
+      "data_date": "2026-11-30",
+      "quote_time": "13:16:01",
+      "source": "TWSE MIS",
+      "price_kind": "best_bid_indicative"
+    },
     "2254": {
       "open": 111.0,
       "high": 112.0,
       "low": 111.0,
       "symbol": "2254",
       "name": "巨鎧精密-創",
-      "price": 111.5,
+      "price": 112.0,
       "prev_close": 111.0,
-      "change_pct": 0.4505,
+      "change_pct": 0.9009,
       "data_date": "2026-11-30",
-      "quote_time": "13:02:15",
+      "quote_time": "13:15:20",
       "source": "TWSE MIS",
-      "price_kind": "best_bid_indicative"
+      "price_kind": "last_trade"
     },
     "6199": {
       "open": 173.0,
@@ -37,21 +51,7 @@
       "prev_close": 173.0,
       "change_pct": 0.578,
       "data_date": "2026-11-30",
-      "quote_time": "13:04:35",
-      "source": "TWSE MIS",
-      "price_kind": "last_trade"
-    },
-    "2412": {
-      "open": 167.0,
-      "high": 170.5,
-      "low": 165.5,
-      "symbol": "2412",
-      "name": "中華電",
-      "price": 167.0,
-      "prev_close": 165.5,
-      "change_pct": 0.9063,
-      "data_date": "2026-11-30",
-      "quote_time": "13:04:51",
+      "quote_time": "13:15:10",
       "source": "TWSE MIS",
       "price_kind": "last_trade"
     },
@@ -61,11 +61,11 @@
       "low": 486.5,
       "symbol": "6870",
       "name": "騰雲",
-      "price": 505.0,
+      "price": 502.0,
       "prev_close": 486.5,
-      "change_pct": 3.8027,
+      "change_pct": 3.186,
       "data_date": "2026-11-30",
-      "quote_time": "13:03:41",
+      "quote_time": "13:16:03",
       "source": "TWSE MIS",
       "price_kind": "best_bid_indicative"
     },
@@ -75,13 +75,13 @@
       "low": 42.65,
       "symbol": "8415",
       "name": "大國鋼",
-      "price": 43.7,
+      "price": 43.45,
       "prev_close": 42.5,
-      "change_pct": 2.8235,
+      "change_pct": 2.2353,
       "data_date": "2026-11-30",
-      "quote_time": "13:04:56",
+      "quote_time": "13:15:56",
       "source": "TWSE MIS",
-      "price_kind": "last_trade"
+      "price_kind": "best_bid_indicative"
     },
     "6782": {
       "open": 308.0,
@@ -93,7 +93,7 @@
       "prev_close": 306.5,
       "change_pct": 1.3051,
       "data_date": "2026-11-30",
-      "quote_time": "13:03:53",
+      "quote_time": "13:15:21",
       "source": "TWSE MIS",
       "price_kind": "best_bid_indicative"
     },
@@ -107,9 +107,9 @@
       "prev_close": 556.0,
       "change_pct": 9.8921,
       "data_date": "2026-11-30",
-      "quote_time": "12:58:33",
+      "quote_time": "13:14:44",
       "source": "TWSE MIS",
-      "price_kind": "best_bid_indicative"
+      "price_kind": "last_trade"
     },
     "3227": {
       "open": 190.5,
@@ -117,11 +117,25 @@
       "low": 186.0,
       "symbol": "3227",
       "name": "原相",
-      "price": 189.0,
+      "price": 188.0,
       "prev_close": 186.5,
-      "change_pct": 1.3405,
+      "change_pct": 0.8043,
       "data_date": "2026-11-30",
-      "quote_time": "13:05:14",
+      "quote_time": "13:15:50",
+      "source": "TWSE MIS",
+      "price_kind": "best_bid_indicative"
+    },
+    "2453": {
+      "open": 57.7,
+      "high": 61.6,
+      "low": 57.7,
+      "symbol": "2453",
+      "name": "凌群",
+      "price": 60.8,
+      "prev_close": 56.5,
+      "change_pct": 7.6106,
+      "data_date": "2026-11-30",
+      "quote_time": "13:15:40",
       "source": "TWSE MIS",
       "price_kind": "best_bid_indicative"
     },
@@ -135,9 +149,9 @@
       "prev_close": 235.0,
       "change_pct": 1.2766,
       "data_date": "2026-11-30",
-      "quote_time": "13:05:15",
+      "quote_time": "13:15:51",
       "source": "TWSE MIS",
-      "price_kind": "best_bid_indicative"
+      "price_kind": "last_trade"
     },
     "5457": {
       "open": 30.45,
@@ -145,13 +159,13 @@
       "low": 29.1,
       "symbol": "5457",
       "name": "宣德",
-      "price": 31.45,
+      "price": 31.4,
       "prev_close": 30.1,
-      "change_pct": 4.485,
+      "change_pct": 4.3189,
       "data_date": "2026-11-30",
-      "quote_time": "13:04:51",
+      "quote_time": "13:16:00",
       "source": "TWSE MIS",
-      "price_kind": "last_trade"
+      "price_kind": "best_bid_indicative"
     }
   }
 }
