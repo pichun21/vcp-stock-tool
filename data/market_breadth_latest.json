@@ -1,31 +1,31 @@
 {
-  "data_date": "2026-11-30",
+  "data_date": "2026-12-01",
   "v0.1": {
     "version": "market_breadth_v0.1",
-    "generated_at": "2026-12-01 07:27",
-    "data_date": "2026-11-30",
+    "generated_at": "2026-12-01 18:13",
+    "data_date": "2026-12-01",
     "market": "TW",
-    "score": 20.3,
+    "score": 17.3,
     "regime": "偏空",
-    "candidate_count": 9,
+    "candidate_count": 17,
     "breakout_count": 0,
-    "postbreakout_count": 9,
+    "postbreakout_count": 17,
     "near_pivot_count": 0,
     "forming_count": 0,
     "volume_breakout_count": 0,
-    "active_industry_count": 7,
-    "industry_count": 7,
+    "active_industry_count": 11,
+    "industry_count": 11,
     "warm_hotspot_count": 5,
-    "extended_count": 1,
+    "extended_count": 5,
     "failed_count": 0,
-    "avg_vcp_score": 1.667,
+    "avg_vcp_score": 1.412,
     "components": {
       "breakout_breadth": 0.0,
       "volume_breakout": 0.0,
       "setup_pressure": 0.0,
-      "vcp_quality": 18.3,
+      "vcp_quality": 15.5,
       "industry_breadth": 100.0,
-      "risk_control": 25.9
+      "risk_control": 0.0
     },
     "weights": {
       "breakout_breadth": 0.25,
@@ -35,32 +35,32 @@
       "industry_breadth": 0.15,
       "risk_control": 0.1
     },
-    "twse_close": 41119.55,
-    "twse_change_pct": 4.61,
+    "twse_close": 41540.04,
+    "twse_change_pct": 1.02,
     "note": "Beta research score; thresholds are heuristic and not yet predictive probabilities. Validate T+1/T+3/T+5 before product use."
   },
   "v0.2": {
     "version": "market_breadth_v0.2",
-    "data_date": "2026-11-30",
-    "score": 38.6,
+    "data_date": "2026-12-01",
+    "score": 37.1,
     "regime": "中性偏空",
-    "candidate_count": 9,
+    "candidate_count": 17,
     "breakout_count": 0,
-    "postbreakout_count": 9,
+    "postbreakout_count": 17,
     "near_pivot_count": 0,
     "forming_count": 0,
     "volume_breakout_count": 0,
-    "active_industry_count": 7,
-    "industry_count": 7,
-    "extended_count": 1,
+    "active_industry_count": 11,
+    "industry_count": 11,
+    "extended_count": 5,
     "failed_count": 0,
     "components": {
       "breakout_impulse": 0,
       "postbreakout_health": 100,
       "setup_pressure": 0,
-      "vcp_quality": 16.7,
+      "vcp_quality": 14.1,
       "industry_spread": 100,
-      "risk_control": 7.4
+      "risk_control": 0
     },
     "weights": {
       "breakout_impulse": 0.2,
@@ -70,8 +70,8 @@
       "industry_spread": 0.15,
       "risk_control": 0.15
     },
-    "twse_close": 41119.55,
-    "twse_change_pct": 4.61,
+    "twse_close": 41540.04,
+    "twse_change_pct": 1.02,
     "note": "Experimental calibration; not a trading signal or predictive probability."
   },
   "note": "Research-only. Scores are not predictive probabilities or trading signals."
