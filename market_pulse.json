@@ -2,13 +2,13 @@
   "version": "market-pulse-v0.6.3-beta",
   "status": "ok",
   "experimental": true,
-  "generated_at": "2026-12-04T07:16:05.269337+08:00",
+  "generated_at": "2026-12-04T19:32:47.198702+08:00",
   "target_date": "2026-12-04",
   "data_cutoff": "07:00 Asia/Taipei",
-  "score": 63.5,
+  "score": 65.5,
   "state": "中性",
   "emoji": "🟡",
-  "predicted_tw_close_ret": 0.488,
+  "predicted_tw_close_ret": 0.564,
   "consistency": "高",
   "reason": "費半偏多、台指夜盤偏多、台股相對科技股偏空",
   "signals": {
@@ -28,45 +28,45 @@
       "source": "Yahoo Finance (history-aligned cutoff)"
     },
     "sox": {
-      "value": 3.900508458087626,
+      "value": 3.900467881259617,
       "date": "2026-12-03",
-      "close": 10002.2939453125,
+      "close": 10002.2900390625,
       "unit": "percent",
       "source": "Yahoo Finance (history-aligned cutoff)"
     },
     "us10y": {
-      "value": -4.76837158203125e-05,
+      "value": 0.0,
       "date": "2026-12-03",
-      "close": 5.075999736785889,
+      "close": 5.076000213623047,
       "unit": "bp",
       "source": "Yahoo Finance (history-aligned cutoff)"
     },
     "brent": {
-      "value": -5.433756640806386,
+      "value": -2.5070799787500597,
       "date": "2026-12-03",
-      "close": 90.1500015258789,
+      "close": 92.94000244140625,
       "unit": "percent",
       "source": "Yahoo Finance (history-aligned cutoff)"
     },
     "usdtwd": {
-      "value": 0.04862721454410579,
+      "value": 0.18752898617939717,
       "date": "2026-12-03",
-      "close": 32.91699981689453,
+      "close": 32.96269989013672,
       "unit": "percent",
       "source": "Yahoo Finance (history-aligned cutoff)"
     }
   },
   "derived": {
     "tx_tech_divergence": -1.5504,
-    "oil_yield_shock": 0
+    "oil_yield_shock": 0.0
   },
   "contributions": {
     "tx_night": 0.3531,
     "nasdaq": 0.0244,
     "sox": 0.397,
     "us10y": 0.0002,
-    "brent": -0.1683,
-    "usdtwd": -0.0042,
+    "brent": -0.0787,
+    "usdtwd": -0.0175,
     "tx_tech_divergence": -0.2166,
     "oil_yield_shock": 0.0124
   },
