@@ -2,19 +2,31 @@
   "version": "1.0",
   "status": "ok",
   "market": "TW",
-  "mode": "full",
-  "generated_at": "2026-12-04T07:01:41+08:00",
+  "mode": "intraday",
+  "generated_at": "2026-12-04T09:26:15+08:00",
   "source_note": "近期新聞由 Google News RSS 公開索引彙整；VCPulse 僅整理事件、可能影響與當下價格反應，不預測新聞一定造成上漲或下跌。",
-  "updated_stocks": 40,
-  "ok": 35,
-  "failed": 5,
+  "updated_stocks": 38,
+  "ok": 38,
+  "failed": 0,
   "stocks": {
     "2464": {
       "symbol": "2464",
       "name": "盟立",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
+        {
+          "title": "《其他電》注意股：盟立 近5日漲26.76%",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcFlXRnRRejlPQTU2OG12UEdyM3diZkY2MWZVZUZNcE95X2RxT2tsX05sQzh2XzRYX25CMlNreHBwb2MzMG1KN291TWdPd2k5Y2RNRmYtMmkzTll0eHYxenR6elNrT3pCNkJqOUtZbVdGZFVQZXJ3Y0ZlLXlQMUhlMTl4d05oN2x5?oc=5",
+          "source": "富聯網",
+          "published_at": "2026-12-04T08:05+08:00",
+          "event": "公司／產業動態",
+          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
+          "horizon": "短中期",
+          "possible_impact": "營運、需求與市場預期",
+          "market_reaction": "當日價格反應偏強（+5.6%）。 目前為今日帶量突破 Pivot。",
+          "vcp_relation": "VCP 4/5；量縮"
+        },
         {
           "title": "【即時新聞】盟立(2464)爆量大漲逾5%，這「4檔設備概念股」買盤接棒上攻！",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMDBNU1BoNlFPbkFvZ3V0LTdjZ2dCV1NoTjgzQ243MS1wa2tmTGR2ZHlNMDF6bVd6bVRFSHkyUHZEY1RweVlDa2cwWFprWVhDVzRkaUQ0YVA5SVhRc0hKTmc1enZSZmxVY3RCczlGTDc3QlBINzNWYTVKUzM4elgxdzBMaUNLdExDMnFjZjRsNng?oc=5",
@@ -38,18 +50,6 @@
           "possible_impact": "營運、需求與市場預期",
           "market_reaction": "當日價格反應偏強（+5.6%）。 目前為今日帶量突破 Pivot。",
           "vcp_relation": "VCP 4/5；量縮"
-        },
-        {
-          "title": "全民權證／盟立 挑價內外15%",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wVDEwbVBIaWxxMXJNanFwdUg2X3ROZ0V6OVlIUWFULV9aZDM0QXZSeXVfSkJ4dmRYUGEzNXByV09iUmVldDh3dFRtUnE0bnhv0gFWQVVfeXFMT21RN0xBampILU04aXlTUHBCeDAzTWlLbVpIVHRKSGxmZ25wOV9Mc1Vxd2hxQnBtMzg2Ni1qQnBBUVg0NU96ZVJITGdaMl9WbVdCU0JEWnc?oc=5",
-          "source": "udn",
-          "published_at": "2026-12-03T01:58+08:00",
-          "event": "公司／產業動態",
-          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
-          "horizon": "短中期",
-          "possible_impact": "營運、需求與市場預期",
-          "market_reaction": "當日價格反應偏強（+5.6%）。 目前為今日帶量突破 Pivot。",
-          "vcp_relation": "VCP 4/5；量縮"
         }
       ]
     },
@@ -57,27 +57,14 @@
       "symbol": "6023",
       "name": "元大期",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
-      "items": [
-        {
-          "title": "元大期發行115年度第四次有擔保次順位普通公司債，計9.5億元(補充)",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZTVjTU5xWnpPbGdIQldXbU03Q0JpRmQ4R0VXRU4wMFJuQ0dlN3pJbFJPOVh0LVdRcmNCQ2VWX2hlM0gtXzdQRG5oT2dUUk5FdFgybEQ4MWJyalhSXzYzZTlkOF9acVB4M3hjVExvelM0NVhPY205Nnk1cFhUWVRNbldUa1prRmZEc3lNRGRLMWY4UQ?oc=5",
-          "source": "台視全球資訊網",
-          "published_at": "2026-12-02T16:07+08:00",
-          "event": "公司／產業動態",
-          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
-          "horizon": "短中期",
-          "possible_impact": "營運、需求與市場預期",
-          "market_reaction": "當日價格反應相對有限（+1.1%）。 目前接近 Pivot。",
-          "vcp_relation": "VCP 4/5；量縮"
-        }
-      ]
+      "updated_at": "2026-12-04T09:26+08:00",
+      "items": []
     },
     "2453": {
       "symbol": "2453",
       "name": "凌群",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
         {
           "title": "陸祭機器人出口管制 凌華、新漢、研華、凌群出頭天",
@@ -109,15 +96,64 @@
       "symbol": "6922",
       "name": "宸曜",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
-      "items": []
+      "updated_at": "2026-12-04T09:26+08:00",
+      "items": [
+        {
+          "title": "討論牆 | 盤中速報 - 宸曜(6922)大漲9.64%，報182元",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40MzNJd1p3d2VJUU1WWXh3TXVRX3hkMGg5TDZQb0N0R2dKcm5BUFFIaVdVQ3lTdkNlR1hncmdGcUJlNEV0M0JRVWx2V244U3NQNDNqakdTQmsxV1NuV0x4WUNwZ2Y?oc=5",
+          "source": "LINE TODAY",
+          "published_at": "2026-11-30T20:33+08:00",
+          "event": "公司／產業動態",
+          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
+          "horizon": "短中期",
+          "possible_impact": "營運、需求與市場預期",
+          "market_reaction": "當日價格反應偏強（+3.0%）。 目前處於突破後追蹤階段。",
+          "vcp_relation": "VCP 2/5"
+        },
+        {
+          "title": "個股：宸曜(6922)12/8受邀參加凱基證券舉辦之法人說明會",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObHkwYTRnVU5yX0hOb09TalczZW5kbndzSUlKbHE1emNJTHhONmxoMXBCTlR1NzNONWc4SndTM3d0V2p4TTJpb0Y3b3QtZjlaODZ0N3RQbkJfMkF6Z0Z6OGJxQmJpQW80N1VjaHNtYldTak9IN29jck5ZajN2dEZwbEYzSUl0aDlQ?oc=5",
+          "source": "富聯網",
+          "published_at": "2026-11-30T14:34+08:00",
+          "event": "公司／產業動態",
+          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
+          "horizon": "短中期",
+          "possible_impact": "營運、需求與市場預期",
+          "market_reaction": "當日價格反應偏強（+3.0%）。 目前處於突破後追蹤階段。",
+          "vcp_relation": "VCP 2/5"
+        }
+      ]
     },
     "2471": {
       "symbol": "2471",
       "name": "資通",
       "market": "TW",
-      "updated_at": "2026-12-04T06:03+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
+        {
+          "title": "【09:11 即時新聞】資通(2471)亮燈漲停，資安族群買盤持續聚焦",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU0pBNzNSb2V6RWVneXdFUzFMcnFOelA4X3ZZeExoR0Q5YnhnTEczSjU1RllOWTh1VWhVVXZhOUJmenNNLUVKM1Nob29VT2pCR2hZY2hZNXAtWnNVRm1kNmdrR1ZJdU9JTHBVUTJ6N01rMFNkeUM3Uk51UlNIQk03b1NvYkx1ZGFKWWt1YVBB?oc=5",
+          "source": "CMoney投資網誌",
+          "published_at": "2026-12-04T09:11+08:00",
+          "event": "公司／產業動態",
+          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
+          "horizon": "短中期",
+          "possible_impact": "營運、需求與市場預期",
+          "market_reaction": "當日價格反應偏強（+9.9%）。 目前處於突破後追蹤階段。",
+          "vcp_relation": "VCP 2/5"
+        },
+        {
+          "title": "《資服股》注意股：資通 近5日漲24.36%",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTHo1T3dQS3kxN3FKTWsxRmZMTmF3czBwdWs3SDRRT1FpbnRJYUZoQ05ZVUlUSGdNWTRFNk1DNGRTWGktcFVPcTA1MjhpQmVVdDRPalp2b2xUVlFLVWc3Nk1PeFpweUFSWWc0WEFveDZ6aE16bUZ4SU0tUmVDY3l0c3U4ZjljZDBC?oc=5",
+          "source": "富聯網",
+          "published_at": "2026-12-04T08:05+08:00",
+          "event": "公司／產業動態",
+          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
+          "horizon": "短中期",
+          "possible_impact": "營運、需求與市場預期",
+          "market_reaction": "當日價格反應偏強（+9.9%）。 目前處於突破後追蹤階段。",
+          "vcp_relation": "VCP 2/5"
+        },
         {
           "title": "【10:13 即時新聞】資通(2471)亮燈漲停，短線技術面買盤急拉",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbThka2JLb2phSkJkbnFYTnlGeTYwczVRUXpuLXJNOUZuYkQ5U3ZSMGJna0NXR2haZF9hZFpHbERVYnNvZ09kWkpzTnQxOFVseW9ad1l2Z0s3VGt3bW5OYjFjcjVoa050UVRjSG9HbTJDQ1p5dXV2ZERWaUs5d2VVYXM3ZjQ0bEV1RGRQNUt3?oc=5",
@@ -129,39 +165,14 @@
           "possible_impact": "產品組合、營收、毛利率、量產進度",
           "market_reaction": "當日價格反應偏強（+9.9%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
-        },
-        {
-          "title": "【12:20 即時新聞】資通(2471)盤中小漲，主力買盤推升股價續強",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWUhhMUduS3R1LWFlRm5lZTF6TE51eVBBZUhXNm14SGhOSDI4eFFTWUdfcnVhMjBiYzc4LWZtLXNKWE4teEhGVjFkNk9PbHU4MmctU1VaNEloNWl0SzZ4WjJIMzRJaVhyUlVuV3Rmd2RBeFIydzVyYzZqQkU0VldhRE5Ed040cHVyNFZtVGl3?oc=5",
-          "source": "CMoney投資網誌",
-          "published_at": "2026-12-02T12:21+08:00",
-          "event": "公司／產業動態",
-          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
-          "horizon": "短中期",
-          "possible_impact": "營運、需求與市場預期",
-          "market_reaction": "當日價格反應偏強（+9.9%）。 目前處於突破後追蹤階段。",
-          "vcp_relation": "VCP 2/5"
-        },
-        {
-          "title": "資通續推AML法遵，明年增MES與電子表單",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQWEyMkkzT2xoSExBd0ZiR1JUR1RYb3h6QWN0OTdlZkpoejdMcFVRUldYZGl4ZWVfajY4dmloS0h5U0RLRWlMbkg5eW9mVzJvU2F5UVdrOGhrQjhTZmJkZC1zTmlIbGNLNWN4aEtSenZqTng2UlEzUTdWS0FPaXVmd3UxZmhENXM3T2toRWoySXRPdw?oc=5",
-          "source": "台視全球資訊網",
-          "published_at": "2026-12-01T12:50+08:00",
-          "event": "公司／產業動態",
-          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
-          "horizon": "短中期",
-          "possible_impact": "營運、需求與市場預期",
-          "market_reaction": "當日價格反應偏強（+9.9%）。 目前處於突破後追蹤階段。",
-          "vcp_relation": "VCP 2/5"
         }
-      ],
-      "fetch_error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E8%B3%87%E9%80%9A%22+%E5%8F%B0%E8%82%A1+OR+2471&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+      ]
     },
     "7765": {
       "symbol": "7765",
       "name": "中華資安",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
         {
           "title": "【即時新聞】中華資安營收飆3成亮燈369元，遭列注意股票還能追嗎？",
@@ -176,10 +187,10 @@
           "vcp_relation": "VCP 2/5"
         },
         {
-          "title": "7765 中華資安 - https://cmnews.com.tw/article/... - 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xaUs3Y1dSSXNEeHhpbTJCaUxuMm1uUl9fNkxHbnhWT2RsdW5idHRfWTRuWmlnRWdxX3VhRU90dXBiVkV2RFVpRHNiYjNBTDExenBxdHJqbGE?oc=5",
-          "source": "CMoney",
-          "published_at": "2026-12-04T02:30+08:00",
+          "title": "八大科技巨頭力挺量子密碼 中華資安、安碁資訊等多檔噴漲停",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE96aFFrZFVqWklqdE9fWm1UU0tQVHUyT2ZNeXhhaHAzMEJJX1ltVlczUkFBb1gxNVBXUV8yTmlCMGJKRGNmTl94MzBscjJjd3M?oc=5",
+          "source": "TVBS新聞",
+          "published_at": "2026-12-04T09:19+08:00",
           "event": "公司／產業動態",
           "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
           "horizon": "短中期",
@@ -188,10 +199,10 @@
           "vcp_relation": "VCP 2/5"
         },
         {
-          "title": "7765 中華資安- 下跌21天轉折❤️國安護盤V型反轉- 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HRUZJRklWeC1FR3lvLVpjb2VJU2ZGN2x3VHRfdEVQOTNxVkR3VjE0ZkFtSzFMSk53aV85ck5JUUhlZGJHbXJ3QUw5UmxVdDlxeW0xWE4zbHA?oc=5",
+          "title": "7765 中華資安- 【12/4 盤前焦點｜比特幣崩跌- 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IdE50ejdGNkZmczNUalgtUXljckhLdjNGU3QzUG9KeE9Ud1JtdXBuYWxTR3JUQjBLazltUk1Hc3lhQWdjREp2ZjhlcFo4Q0dkYVo1T2R5SjI?oc=5",
           "source": "CMoney",
-          "published_at": "2026-12-03T14:34+08:00",
+          "published_at": "2026-12-04T07:56+08:00",
           "event": "公司／產業動態",
           "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
           "horizon": "短中期",
@@ -205,12 +216,24 @@
       "symbol": "6690",
       "name": "安碁資訊",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
         {
-          "title": "【即時新聞】安碁資訊11月營收2.92億創歷史新高，股價飆漲逾32%強勢漲停",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVl9aU3l2SjBidGxSWEVqYWJXZUFLTXlxdzNyVHRzcFlPbTBKY2Z1MFZZOUdPTzVZUUxlYy1BTUFZV28xVVlqcWF0NG1jTXgzQ2JYOTJidkVQY080dEZwNFFHRWE0b0s0TW8yVTdpQ3JjVGFpQ2txR2tadUw3Y3UxZ1JISmdxWmRKVlR6eDhFM08?oc=5",
-          "source": "CMoney投資網誌",
+          "title": "安碁資訊11月營收月增39% 群電月增26%",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Nb3VzdG03blc0dlV6M2pTSTI5a1R5d0RYSDJvdlhNOV9NWHg5czdydnhMdEQwa0MzMENXLVkyQlR4ay1KRGZWUWJETkhxUUphSGFpeVB3VEJ6TkhBZUxn0gFfQVVfeXFMTU1vdXN0bTduVzR2VXozalNJMjlrVHl3RFhIMm92WE05X01YeDlzN3J2eEx0RDBrQzMwQ1ctWTJCVHhrLUpEZlZRYkROSHFRSmFIYWl5UHdUQnpOSEFlTGc?oc=5",
+          "source": "經濟日報",
+          "published_at": "2026-12-03T23:54+08:00",
+          "event": "財務／營運",
+          "why": "可能改變市場對營運成長與獲利能力的預期。",
+          "horizon": "中期",
+          "possible_impact": "營收、毛利率、EPS、公司財測",
+          "market_reaction": "當日價格反應偏強（+9.9%）。 目前處於突破後追蹤階段。",
+          "vcp_relation": "VCP 2/5"
+        },
+        {
+          "title": "【即時新聞】安碁資訊11月營收2.92億創歷史新高，股價飆漲逾32％強勢漲停",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxTER2SDYtNkVIaHp3blZpUnREM1ZteWN1X0QxUFo3d28wOUhsNmFDVXFmWjdTTGhBVjhCQzFfM2g3VDRqam1BZTBRM3lRVjl2eDJGMXRYR3Y3b0QybUxXT1pTWGZkOTQ?oc=5",
+          "source": "CMoney",
           "published_at": "2026-12-03T17:57+08:00",
           "event": "財務／營運",
           "why": "可能改變市場對營運成長與獲利能力的預期。",
@@ -230,18 +253,6 @@
           "possible_impact": "營收、毛利率、EPS、公司財測",
           "market_reaction": "當日價格反應偏強（+9.9%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
-        },
-        {
-          "title": "安碁資訊營收／11月2.92億元創新高 股價連四紅飆漲逾32%",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pVk9Vd1Y1U29BTXBmWGlTUHVXbVdvdFhubzlqa1ZMZ0daLUlUWm95WUdDRnhRZHFPSDhOYlc4c0puMXdyaXRUSWxnS0ZmVUw10gFWQVVfeXFMTVh5SkVGQmRMemw0RTdObmtHc18wV0FBUE9DUi12UUpYSldlUEpNZzVROUw0NjRtbTNTQ2J1RENPYnVZdUNuSzVFdks1eVlhYjZHU0paaWc?oc=5",
-          "source": "UDN",
-          "published_at": "2026-12-03T15:58+08:00",
-          "event": "財務／營運",
-          "why": "可能改變市場對營運成長與獲利能力的預期。",
-          "horizon": "中期",
-          "possible_impact": "營收、毛利率、EPS、公司財測",
-          "market_reaction": "當日價格反應偏強（+9.9%）。 目前處於突破後追蹤階段。",
-          "vcp_relation": "VCP 2/5"
         }
       ]
     },
@@ -249,13 +260,13 @@
       "symbol": "2355",
       "name": "敬鵬",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
         {
-          "title": "2355 敬鵬- 台燿、敬鵬瞄準150天期- 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pNUl3RElxNzRReE1EaG9QRTl0WGx0Z1Z3TDdYMnFRUlpfNmU1NHM5OHRFa3ZyQlk1MVdkUzlHN19aSDE2RFR6S0prY19lUS1pZmVMS05hUjU?oc=5",
+          "title": "2355 敬鵬- 敬鵬今天看狀況把兩百張賣掉- 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FbUtUOTBFcXpua1JfWkJ2a2pVMVN4QnctanExRjhWc1RUWklkVC10Nlk5cWlydGJ3NzJTNXFmTzVYVFV2azk3NEF3emRQLTBwRGlMQUxSN2Y?oc=5",
           "source": "CMoney",
-          "published_at": "2026-12-03T23:08+08:00",
+          "published_at": "2026-12-04T08:44+08:00",
           "event": "公司／產業動態",
           "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
           "horizon": "短中期",
@@ -264,10 +275,10 @@
           "vcp_relation": "VCP 2/5"
         },
         {
-          "title": "PCB族群滿面紅光！CCL廠3檔亮燈「台光電大漲415元」 富喬帶量漲停、敬鵬、金居、楠梓電全跟進",
-          "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQcm9lXzR1aW5kSm1XME4zVk9Bd21tQy1DZnRIYmcyN05CWjRtN0JOV1JwWndOcUZhQ052VXkzUE1iRkJLWnpxWW5oSnRHU3c2U2lELVBfamEzWFdTREkxSnlzNVFkY2NmT0pDQTFmcVBDc0ljVnh1ZGVvRmpwdklDNkZqeVpMRnptTHhYNmFiQmNRb214a3hJTDFCYUQwdHkwclBYc0tDSVRBbHRkR0xpQnM1ejZOYnlpMVNFaUlFOHFaWW5Kc2txQnRVMmMxenY1eTFON3lRaGJvUm9kRFc4N0tnS3dEVllqclFwbURIZndYeXJ2YWZyNjFIazl3XzY1dTBGQWtpMzcza3A5WkdCMmhSaGtjNERUNGlwcDNoRzhDVHdSNndsV3U0SFBTMDBkaEdySXdmYllWQXFUYVRfcUxoRW5uY0JzZDRaWGtveWkybVpOeVZ6QnZlR3VQZGo3bmJSa0M0SS04b1FOSnc2aENob0k1U2VBZHREZzl1WUNKX2pxd2RVZVpIbVliUQ?oc=5",
-          "source": "Yahoo股市",
-          "published_at": "2026-12-03T17:36+08:00",
+          "title": "《電零組》注意股：敬鵬 近5日漲27.41%",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObUdMVGoxNHZQNkFJNXVMaG90RE1HNGMyenlnZDJOdFdzLUFMcXFGOVZES2xrSHZzWWo0TWhYYzJUWnVRWkxBd1ctZGg5Y2Vwd09qRXZxU21LM01YZzQ2ZnRvVkZjQm5BQzZTQjFhYnMtaWFVOVlxWjFiVnU5MGRfaUpjTl85OEVN?oc=5",
+          "source": "富聯網",
+          "published_at": "2026-12-04T08:05+08:00",
           "event": "公司／產業動態",
           "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
           "horizon": "短中期",
@@ -276,10 +287,10 @@
           "vcp_relation": "VCP 2/5"
         },
         {
-          "title": "2355 敬鵬- 火火火-先公告12/4盤前-買買買-沖沖沖-888 - 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zUldQcE9IYkFFTEJheVVyRnhhLXg2RkhJRFZEVWpZQVp4OVJPc0p5MmVWTFdPdG9kSjZ6R05nZWQ3OGFGZXZkV3FONWQtcUV0dE1CWHZDUjE?oc=5",
-          "source": "CMoney",
-          "published_at": "2026-12-03T16:25+08:00",
+          "title": "《台北股市》注意股：4日60檔景碩、華新科、燿華、兆赫、敬鵬等- 上市櫃",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51NEhxcE9LNDVMYjE3WEMwTUFaQXFYbUhmV29rWkN0VElpczdaSW5ZZUVOZTZTQlVIQzNZYmRiRkRyb1ROaGM4SHprVURnTmh6N0J4aVo0eGpMUGhpZTdQVGQ2RXFwaHcxZUE?oc=5",
+          "source": "旺得富理財網",
+          "published_at": "2026-12-04T07:57+08:00",
           "event": "公司／產業動態",
           "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
           "horizon": "短中期",
@@ -293,7 +304,7 @@
       "symbol": "9933",
       "name": "中鼎",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
         {
           "title": "9933 中鼎 - 中鼎買方幾乎都是去年看走眼的外資 - 股市爆料同學會",
@@ -337,15 +348,39 @@
       "symbol": "2480",
       "name": "敦陽科",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": []
     },
     "6870": {
       "symbol": "6870",
       "name": "騰雲",
       "market": "TW",
-      "updated_at": "2026-12-04T06:03+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
+        {
+          "title": "《數雲端》注意股：騰雲 近5日漲47.59%",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUTdxcUpaalVfMEhSQmF2NnNrWXp6X0Q0UG9WM051czlXOUJkX3p3bkRiSGxuZ19wUjZYTmFsd0x6YzlFT1g2NjJRbkctOVZlRFkyVUFkQ1I5czJiZnBval9waktDMDVOQ29LQVRTSzYyRDlxRzZWTW44S0Rtd3pOOHlNaE0wMFlj?oc=5",
+          "source": "富聯網",
+          "published_at": "2026-12-04T08:15+08:00",
+          "event": "公司／產業動態",
+          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
+          "horizon": "短中期",
+          "possible_impact": "營運、需求與市場預期",
+          "market_reaction": "當日價格反應偏強（+8.8%）。 目前處於突破後追蹤階段。",
+          "vcp_relation": "VCP 2/5"
+        },
+        {
+          "title": "騰雲（6870）578買進605賣出－熱門話題｜股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xbVVLSzZoRHFjSWhpM21EWnhxaDNKS0VpZkxPTDFpY284TFVITFlKNndidzdmMzBYRUhtei1ka0pHTXl3aUFpNEZzZ3Rra2h0RGp2ZlpkcmR6Q0tPYVE?oc=5",
+          "source": "CMoney",
+          "published_at": "2026-12-03T16:03+08:00",
+          "event": "公司／產業動態",
+          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
+          "horizon": "短中期",
+          "possible_impact": "營運、需求與市場預期",
+          "market_reaction": "當日價格反應偏強（+8.8%）。 目前處於突破後追蹤階段。",
+          "vcp_relation": "VCP 2/5"
+        },
         {
           "title": "【11:40 即時新聞】騰雲(6870)亮燈漲停，智慧場域與TSpace成盤中焦點",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa3JZWFM1TjN1cXQxa2o1NVNOSmFGM2tNTFNNWm1ZQ0JSY3FXVTF5RzFvRG5oeUFNSlUyRUZ2TWhwSVN6Y2NFU3BMQzBPS09kbnlURlA2VncyRkJjenlQa2hweWRITDBFYk9kS0tFVTNVUmhxd3VKUXlRV3pzbjZpVl9WdFFnVU5pRDBVSzVB?oc=5",
@@ -357,45 +392,20 @@
           "possible_impact": "營運、需求與市場預期",
           "market_reaction": "當日價格反應偏強（+8.8%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
-        },
-        {
-          "title": "盤中速報 - 騰雲(6870)股價拉至漲停，漲停價666.0元，成交948張",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJTVZsV2RGTEZRbDlyTGJOcHJ0Y0pyMDl6VmZsX2U4X29CZFBSamdpcVhZNWE4clUtU0JXWFQ5T2o4SE5SRmZra2lqVQ?oc=5",
-          "source": "鉅亨網",
-          "published_at": "2026-12-03T11:38+08:00",
-          "event": "公司／產業動態",
-          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
-          "horizon": "短中期",
-          "possible_impact": "營運、需求與市場預期",
-          "market_reaction": "當日價格反應偏強（+8.8%）。 目前處於突破後追蹤階段。",
-          "vcp_relation": "VCP 2/5"
-        },
-        {
-          "title": "《數雲端》注意股：騰雲 近5日漲48.71%",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcnBnekRzNzVIdGU5VHF5WGhxekl2U1NJMThyelRrZ29JYWZfelYxN09feDI3bmhfQ19lbEZxTWFIeVN0d0hZbHBQdjIwdjNyZnFNZVlXRXZoTDMtTG94b3lpejJISUNrbVRMeDR4eVFZVDQ4TlAwSzlISFE5SjEwMUM5M1hzMkw0?oc=5",
-          "source": "富聯網",
-          "published_at": "2026-12-03T08:06+08:00",
-          "event": "公司／產業動態",
-          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
-          "horizon": "短中期",
-          "possible_impact": "營運、需求與市場預期",
-          "market_reaction": "當日價格反應偏強（+8.8%）。 目前處於突破後追蹤階段。",
-          "vcp_relation": "VCP 2/5"
         }
-      ],
-      "fetch_error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E9%A8%B0%E9%9B%B2%22+%E5%8F%B0%E8%82%A1+OR+6870&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+      ]
     },
     "6590": {
       "symbol": "6590",
       "name": "普鴻",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
         {
           "title": "盤中速報 - 普鴻(6590)股價拉至漲停，漲停價93.2元，成交563張",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Qd2xPcE10WWdlQmxRQ3hnZk1LNTJyTEFuaHY5eExvWVNzd3RPbjZNTk9iUlFQMW5ZRFFyaGRMZE1DSldfT0lZLWJvYmRxUDVlZGVOdk9vVGRJeXpuYk5MZWdTelM?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WLXNqSDdMR05yQmdyMXdNYUoxbDNLUlFsdGRDbVlKRExDRHd6dDduaDF4YUNKRXVQcXRmZHhTeU1sR2ZfQVI1Wkoyd1oxbk9uZ29NNUFzTXVmTlFNUEJ3VmViNWI?oc=5",
           "source": "TradingView",
-          "published_at": "2026-12-01T11:24+08:00",
+          "published_at": "2026-12-01T10:11+08:00",
           "event": "公司／產業動態",
           "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
           "horizon": "短中期",
@@ -409,7 +419,7 @@
       "symbol": "3661",
       "name": "世芯-KY",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
         {
           "title": "【即時新聞】世芯-KY受惠亞馬遜新品展現10倍效能，大摩看好強勁營收催化劑！",
@@ -424,22 +434,22 @@
           "vcp_relation": "VCP 1/5"
         },
         {
-          "title": "3661 世芯-KY - 不知不覺世芯報酬重回500%🔥 平常芯🚀 各位最近還好嗎？ - 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52eXBISEFnWVJyVUdacXlCTG92NXVYMzBwTlFfUUlFd3I4UG5va3lJNF9BV3J6U3NEamg1THNrOWlfVlRmdkFCbXY5VlYxVmZxQ2tiNjYtbUg?oc=5",
+          "title": "3661 世芯-KY - 2027 AI預估營收， 僅供參考。 - 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VZkxZWVRkNFFiUERNZVR6Nl94VTNwdEN6b2h5eTVQUllEdmJxRVdDU2NGQnYxM2NjOERnbXNzaTluU25YWW9Dd1htOVp2Q3VkclNVUWVITVc?oc=5",
           "source": "CMoney",
-          "published_at": "2026-12-03T15:02+08:00",
-          "event": "公司／產業動態",
-          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
-          "horizon": "短中期",
-          "possible_impact": "營運、需求與市場預期",
+          "published_at": "2026-12-04T07:33+08:00",
+          "event": "財務／營運",
+          "why": "可能改變市場對營運成長與獲利能力的預期。",
+          "horizon": "中期",
+          "possible_impact": "營收、毛利率、EPS、公司財測",
           "market_reaction": "當日價格反應偏強（+6.9%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         },
         {
-          "title": "打破砍單謠言！ 大摩力挺世芯-KY 目標價5888元",
-          "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPczRWdWtLdm92QWU4QlNnOEg5bEpTQmZ6eFBPYl9iUGdpLWppNGwweG9kZmQ2RjJ5N3ZmbEs5eUxKdlk4eXBqODRjcEo2MmczMng2X2d3MWFNRjNrOFJONzJiMTlzUXR6dHU3Q0p6M3NNZ3VEOVg5dWNGd0VoUlV4NHhuNm5WSExHd3hlMUgzZFlITFFQQ0xldF9kRUJsaWRTWDhJMUEzSWM1RGFSaVVoRFVxc281SXBOdGxBcDJSdElvN3JYNWdIUF9ORDhEZTE0azFSLVNOcWhQSU5DazY5WFpfNUFtYU1EN1VnaS0yNUZNWmVtaV9BODlxdUJFd2dtbllHTkhfZXl6cVNxQmRxX3FLU3pfRVlOT1RtODhXeUVKUk1xMWNJ?oc=5",
-          "source": "Yahoo股市",
-          "published_at": "2026-12-03T12:51+08:00",
+          "title": "世芯-KY(3661) 個股概覽 | 個股 - 股市",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KbVdYM0cyLWpXLUNmaUYybDdra0lrVGoyTldjVk1xNlV0Q3hWOVJCLVBlWUN1cmZudXRqekEyVHQxVV9nMXN4bDJlNUNEUGd5TS04?oc=5",
+          "source": "CMoney",
+          "published_at": "2026-12-04T05:09+08:00",
           "event": "公司／產業動態",
           "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
           "horizon": "短中期",
@@ -453,96 +463,51 @@
       "symbol": "7767",
       "name": "仁大資訊",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
         {
-          "title": "盤中速報 - 仁大資訊(7767)股價拉至漲停，漲停價72.8元，成交2,261張",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PSlNvU0dBT0FOX2FwTTQ0TmNIMDRWTFg0UC12QjF6VTlUQTVWeDI0ZDFZdE9YbXRQTGJ2cnBtR2lhdmJlV1F4MkxnWQ?oc=5",
-          "source": "鉅亨網",
-          "published_at": "2026-12-03T09:25+08:00",
-          "event": "公司／產業動態",
-          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
-          "horizon": "短中期",
-          "possible_impact": "營運、需求與市場預期",
-          "market_reaction": "當日價格反應偏強（+2.7%）。 目前處於突破後追蹤階段。",
-          "vcp_relation": "VCP 2/5"
-        },
-        {
-          "title": "【09:20 即時新聞】仁大資訊(7767)亮燈漲停，短線技術走強成盤中焦點",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMFlpWXQxdU12Mjg4MWNhZWJ2TzJOcldwRFNWSjlMTVdocTBLRkpybGRxWXdMQmtrblJVMi1NUkVfOEZNNzYwc2RpRFZiZUVjV3NmRi1MWnhQRTJ6LTlwVjU5bmRVM2llLWpPRTk2WWlWX2ltSnZMbnlyVHB4eVdNVjBLdlp2ZUhaZkdaMW5B?oc=5",
+          "title": "【09:01 即時新聞】仁大資訊(7767)亮燈漲停，主力與法人買盤成盤中焦點",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdktwTGRCZGlnbGYweWg0cThJTFVxSkNJczBJZXdGT0x2QzNqMUs1ckxUeXZvUWV5aFpGcGpncC1MazBxNmtSeGJtVWFtQUFaMTd4cmhiYXBoLW1WdUcyQnRjYlF5OTkxZUhPbElXX1A1cS1MYmpXSE5sZUNpeW5HYlhXcGZyelNCUGZENkdB?oc=5",
           "source": "CMoney投資網誌",
-          "published_at": "2026-12-03T09:20+08:00",
-          "event": "產品／技術",
-          "why": "產品或技術進展可能影響產品組合、量產時程與後續營收。",
-          "horizon": "中長期",
-          "possible_impact": "產品組合、營收、毛利率、量產進度",
-          "market_reaction": "當日價格反應偏強（+2.7%）。 目前處於突破後追蹤階段。",
-          "vcp_relation": "VCP 2/5"
-        },
-        {
-          "title": "《資服股》注意股：仁大資訊 近5日漲14.53%",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeUoxaW1lT0VpT2oxQ2pCV0Z6UGpXY2c3WEtXNUhDbFRybnBSaFdTbDJyZmxkT1NBTFpKLUVDVjE5QWJ4c3BvUGx6QXhFQjVqcnFfNkRfMUJ3bWhUZ1k2R1ZFbERKbmVIb1RsbEFJanF5aFUyZnRabkZXd3dycXZjY2JyeU1kRFBS?oc=5",
-          "source": "富聯網",
-          "published_at": "2026-12-03T08:06+08:00",
+          "published_at": "2026-12-04T09:01+08:00",
           "event": "公司／產業動態",
           "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
           "horizon": "短中期",
           "possible_impact": "營運、需求與市場預期",
+          "market_reaction": "當日價格反應偏強（+2.7%）。 目前處於突破後追蹤階段。",
+          "vcp_relation": "VCP 2/5"
+        },
+        {
+          "title": "《資服股》注意股：仁大資訊 近5日漲19.93%",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUVY0eVpWWUE3ZXZDUnRYWDRkM1BHM3BXTVktNU9qdnZ1NU5xNG9iWGJYcE9LbUVKUDNBaFcwdmdESnRDZFUzdWlYaExxS1hCTEVUdVJ4REtNdWRUVFU3SnZXLTZ4b0luSEM4ZzlVN1B5NTdlZGNVM1JzMm5TOXRhbmdtTldEVXE0?oc=5",
+          "source": "富聯網",
+          "published_at": "2026-12-04T08:15+08:00",
+          "event": "公司／產業動態",
+          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
+          "horizon": "短中期",
+          "possible_impact": "營運、需求與市場預期",
+          "market_reaction": "當日價格反應偏強（+2.7%）。 目前處於突破後追蹤階段。",
+          "vcp_relation": "VCP 2/5"
+        },
+        {
+          "title": "盈餘：仁大資訊(7767)股價遭警示，自結10月歸屬母公司淨利200萬，EPS 0.08元",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNFMydmZCRWRFN2ExOXN1WldHMG9ZdDd6ellXMWNidS01dC1DaEdWeDg3ZTBlWG01ZmhCSFkzQlVRUUs2SXJleXdZYTdjcHhFRWNyN2hlTE0zcklBb3ppU2xGTjBvancwd0k2clVfem5ZZVZnSFVzWmV0TzE0VTJBLWppWnY2alBa?oc=5",
+          "source": "富聯網",
+          "published_at": "2026-12-04T07:00+08:00",
+          "event": "財務／營運",
+          "why": "可能改變市場對營運成長與獲利能力的預期。",
+          "horizon": "中期",
+          "possible_impact": "營收、毛利率、EPS、公司財測",
           "market_reaction": "當日價格反應偏強（+2.7%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
       ]
     },
-    "2413": {
-      "symbol": "2413",
-      "name": "環科",
-      "market": "TW",
-      "updated_at": "2026-12-04T06:03+08:00",
-      "items": [
-        {
-          "title": "《電零組》注意股：環科 近5日漲27.35%",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcGFTV2ItdHRfLXVzZ3lQQUR4N1QwRXU5WjVCN1BuaEJoaEV6QzQ3aVdjMXJTeGtCbFNSRE0yYWpFSWJ0UHhTb2w3ekZLMk95bVE1RXd0Y3dJX3I3QUc1VWRadWk1NTFIdGJqWWlCWTFfZTZKQlM2bGZfMnFldzhjUVo3U3hMWUVL?oc=5",
-          "source": "富聯網",
-          "published_at": "2026-12-02T07:41+08:00",
-          "event": "公司／產業動態",
-          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
-          "horizon": "短中期",
-          "possible_impact": "營運、需求與市場預期",
-          "market_reaction": "當日價格反應偏強（+2.6%）。 目前處於突破後追蹤階段。",
-          "vcp_relation": "VCP 2/5"
-        },
-        {
-          "title": "盤中速報 - 環科(2413)股價拉至漲停，漲停價65.3元，成交26,528張",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OeXpMQzRFdVMzNzgtT0JtTTZSMG9BeDhadklSY2hzU1JKRlZUaGhHdzVmVzZ6UHk0SnFxTDFJcTRPZkdEcS1ERGVHanI4M0FQRmFKRGh6eDdnWkdnQzNTQXB4Uzk?oc=5",
-          "source": "TradingView",
-          "published_at": "2026-12-01T09:38+08:00",
-          "event": "公司／產業動態",
-          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
-          "horizon": "短中期",
-          "possible_impact": "營運、需求與市場預期",
-          "market_reaction": "當日價格反應偏強（+2.6%）。 目前處於突破後追蹤階段。",
-          "vcp_relation": "VCP 2/5"
-        },
-        {
-          "title": "【11:27 即時新聞】環科(2413)亮燈漲停，短線強勢成盤中焦點",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdkNmMUp4ei0zVDFqT20tR0VpSDNqMWRWUkJTNXRlRlZpaVJDRnlXZk5UdWJZeGVKR3FSNmZ0TVBVc1g2d3JqaHVuLXl6WTJGdHI3OFhWVmZIQ2UxOXJ0OUJkY0dfSTdfZ1Y5RDdJbVRHRGQya2N6MGpVMExWRTlYMzg3M0RMMURIWHV1ZjlR?oc=5",
-          "source": "CMoney投資網誌",
-          "published_at": "2026-11-30T11:27+08:00",
-          "event": "公司／產業動態",
-          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
-          "horizon": "短中期",
-          "possible_impact": "營運、需求與市場預期",
-          "market_reaction": "當日價格反應偏強（+2.6%）。 目前處於突破後追蹤階段。",
-          "vcp_relation": "VCP 2/5"
-        }
-      ],
-      "fetch_error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E7%92%B0%E7%A7%91%22+%E5%8F%B0%E8%82%A1+OR+2413&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
-    },
     "6150": {
       "symbol": "6150",
       "name": "撼訊",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
         {
           "title": "【12:14 即時新聞】撼訊(6150)盤中續揚，AI 顯卡與邊緣運算題材受關注",
@@ -586,10 +551,10 @@
       "symbol": "6614",
       "name": "資拓宏宇",
       "market": "TW",
-      "updated_at": "2026-12-04T06:03+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
         {
-          "title": "資拓宏宇（6614）外資跑了大戶趁機吃貨－熱門話題｜股市爆料同學會",
+          "title": "資拓宏宇（6614）誰在放空，嘎空喊話－熱門話題｜股市爆料同學會",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yM2xVN1k2aGc3cF90QmUtLVRjT21WekpHdkNLNFhyY1lQNkU2QUo1R2d4M2Z3VUE3a1RJSkQtTlYwNlFwajNlYXc0Z3FZNGwxNmFkbUZJa1I4YXhKVHc?oc=5",
           "source": "CMoney",
           "published_at": "2026-12-03T11:23+08:00",
@@ -624,14 +589,13 @@
           "market_reaction": "當日價格反應偏強（+9.8%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ],
-      "fetch_error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E8%B3%87%E6%8B%93%E5%AE%8F%E5%AE%87%22+%E5%8F%B0%E8%82%A1+OR+6614&hl=zh-TW&gl=TW&ceid=TW:zh-Ha"
+      ]
     },
     "3491": {
       "symbol": "3491",
       "name": "昇達科",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
         {
           "title": "3491 昇達科 20261203 法說會 站外",
@@ -646,10 +610,10 @@
           "vcp_relation": "VCP 1/5"
         },
         {
-          "title": "【即時新聞】昇達科受惠SpaceX低軌衛星題材發酵，10月獲利0.49元股價飆漲停！",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHb204YjZjVWdPb25yaTV2cDEyVG5naTJoNFNRdlNKb0pLdjRwUnhZUXlyWk9VYThZdzJDVjJWMGZSbzcwdG5Zblo5LWZZZGtQUUljMkM0dGFYLVB3YmVfYmpkQmcyTDQ?oc=5",
-          "source": "CMoney",
-          "published_at": "2026-12-04T06:55+08:00",
+          "title": "個股：昇達科(3491)10月EPS 0.49元、年減3成，兆赫(2485)轉虧每股淨損0.04元",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQWV2TWljekl5R2lEUTdQQ2g4eWdkUjdtTmNkZFFsZUlvaW5mS2pZd2s1WTRlUkpWaWZGMG9IdjAtYWU3Wnh2bUVjRERIalctd0NDM0thSjhRSmVrYkxEV3l3QmhzX3VrR0VlM3NTY19NdE5Xbk5vUmNpN1ZCeGVOZDU0cGNTcnB1?oc=5",
+          "source": "富聯網",
+          "published_at": "2026-12-04T08:59+08:00",
           "event": "財務／營運",
           "why": "可能改變市場對營運成長與獲利能力的預期。",
           "horizon": "中期",
@@ -658,10 +622,10 @@
           "vcp_relation": "VCP 1/5"
         },
         {
-          "title": "3491 昇達科 - 新聞：根據英國通訊管理局Ofcom發布的《2026年互聯國家... - 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3bnNNVVNWSFljR2tJd1RhMFE4bFJPT21OMjlxdm1hVEEzUFRyMWIwamc2RkllOTlLX2dKQ2JVdHdEenY1bmM2Y3hfWFVIb284UlA0OEk1X1g?oc=5",
-          "source": "CMoney",
-          "published_at": "2026-12-04T03:40+08:00",
+          "title": "《通網股》注意股：昇達科 近5日漲30.07%",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZHJpYlIyWkxhVkpSTzZxbWxPcU5OMU51c1lrbEtXelFsRTdnOExXdjUwLURFdE1ZZzlpaHpLWkE2TmVnZ3BCSE5iWWJnMHdGRVBmZkVodGdDUjh2aWlBNlJUOXg4Tk5RYXhxM1RWbE5Sa2c1aWc2Tk55bG1yMUZoQjhVWUIwOVot?oc=5",
+          "source": "富聯網",
+          "published_at": "2026-12-04T08:06+08:00",
           "event": "公司／產業動態",
           "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
           "horizon": "短中期",
@@ -675,20 +639,8 @@
       "symbol": "2597",
       "name": "潤弘",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
-        {
-          "title": "2597 潤弘- 新訊號:潤弘,今天尾盤進場了- 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWbVltYTl1UHJ0RDlQOGlUclVSVWJXbGtwbl9LcEJQcU9QeUdtOE9oTmk5SWFtakowUjFCZ2hJNkJjN0JISXBHLVo4REo1R2pBVkRmSkd4TTI?oc=5",
-          "source": "CMoney",
-          "published_at": "2026-12-01T18:21+08:00",
-          "event": "公司／產業動態",
-          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
-          "horizon": "短中期",
-          "possible_impact": "營運、需求與市場預期",
-          "market_reaction": "當日價格反應相對有限（+0.8%）。 目前處於突破後追蹤階段。",
-          "vcp_relation": "VCP 2/5"
-        },
         {
           "title": "潤弘(2597) 個股概覽 | 個股 - 股市",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PRE02ZUR4UTFuREZ2T1hXbU5rWlFqMG8zSjc0QmE0b0ZHUTJ4NjZtTDFxY2hSWklHUXBwdEdnS1hvSDljLUZHbjVRTW1WVmF1Ukg4?oc=5",
@@ -707,7 +659,7 @@
       "symbol": "6782",
       "name": "視陽",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
         {
           "title": "視陽(6782) 個股概覽 | 個股 - 股市",
@@ -727,7 +679,7 @@
       "symbol": "6199",
       "name": "天品",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
         {
           "title": "《其他股》注意股：天品 近5日漲0.87%",
@@ -759,7 +711,7 @@
       "symbol": "3293",
       "name": "鈊象",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
         {
           "title": "台達電為何股價腰斬？鈊象卻抗跌，崇越如何看？本益比給答案！-阿格力",
@@ -776,7 +728,7 @@
         {
           "title": "鈊象 選逾三個月",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtbnNycWxHNjJDZGZsT0k3RW1GOVJTREdMOXhtZ1NXNjV6Mnd0Q2I4blpWdHZkaWxNd2ZrSEY3akNjdG40ZXhkT3pleUlPWlhZ0gFWQVVfeXFMTkN3aVRIVHJxQmQyRmJiM01UZzB4VTFvZkpEdmJMWEVoOG5WandfeGoxRWszWi11X0FKb1owOTVFV3B2N3o3OUZvMWYxOEtYOWc0MVV5bXc?oc=5",
-          "source": "udn",
+          "source": "UDN",
           "published_at": "2026-11-30T00:46+08:00",
           "event": "公司／產業動態",
           "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
@@ -791,32 +743,20 @@
       "symbol": "2254",
       "name": "巨鎧精密",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": []
     },
     "5490": {
       "symbol": "5490",
       "name": "同亨",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
         {
           "title": "營收：同亨(5490)11月營收2億2200萬元，月增率50.69%，年增率56.97%",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcTZDUGVqUEs4b1pTeFB1aUk5ZGRlSkJnd056X3N5VHY1NjJtaDZHbnlYN3pXRm8wMzNxc25COWppOHZjaHpFUW13MVpCRDdnVy1fSzBRN1hyNzNTdUFtUjg3YUpqOWxsZlh5TVlxdDVyX1h5YnpkLWZKZVdfaUYxczhZNlZTQTF3?oc=5",
           "source": "富聯網",
           "published_at": "2026-12-03T07:04+08:00",
-          "event": "財務／營運",
-          "why": "可能改變市場對營運成長與獲利能力的預期。",
-          "horizon": "中期",
-          "possible_impact": "營收、毛利率、EPS、公司財測",
-          "market_reaction": "當日價格反應偏強（+3.5%）。 目前處於突破後追蹤階段。",
-          "vcp_relation": "VCP 1/5"
-        },
-        {
-          "title": "同亨11月營收2.22億元年增56.97% 1—11月達16.58億元",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3TEtlXzVhaFBlak81TktMZEV5ZktfSkVtR1BjcE9jRlN4RkFOakl3NEFvdm45Z08wZWFsWFpZZEQxTXFycHplNjM2eGk2ems?oc=5",
-          "source": "鉅亨網",
-          "published_at": "2026-12-02T21:13+08:00",
           "event": "財務／營運",
           "why": "可能改變市場對營運成長與獲利能力的預期。",
           "horizon": "中期",
@@ -835,6 +775,18 @@
           "possible_impact": "營運、需求與市場預期",
           "market_reaction": "當日價格反應偏強（+3.5%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
+        },
+        {
+          "title": "【10:53 即時新聞】同亨(5490)盤中走強逾5% 聚焦短線反彈動能",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OaVYxbkt0Y2ZGdjl2dFUtN0dqMzZZbnpDMGJpcWFFRUQzd3ZTcEg4TEsyQjJpYXhwbmNxVUZRYkdjZnBSZERyTGdFU0U2YXpSS3J5RHAwNnY?oc=5",
+          "source": "CMoney",
+          "published_at": "2026-12-02T10:54+08:00",
+          "event": "公司／產業動態",
+          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
+          "horizon": "短中期",
+          "possible_impact": "營運、需求與市場預期",
+          "market_reaction": "當日價格反應偏強（+3.5%）。 目前處於突破後追蹤階段。",
+          "vcp_relation": "VCP 1/5"
         }
       ]
     },
@@ -842,7 +794,7 @@
       "symbol": "6140",
       "name": "訊達",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
         {
           "title": "訊達（6140）前三季獲利營收雙增－熱門話題｜股市爆料同學會",
@@ -886,7 +838,7 @@
       "symbol": "6134",
       "name": "萬旭",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
         {
           "title": "【12:57 即時新聞】萬旭(6134)亮燈漲停，儲能與高速線材題材受關注",
@@ -911,18 +863,6 @@
           "possible_impact": "營運、需求與市場預期",
           "market_reaction": "當日價格反應偏強（+7.2%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
-        },
-        {
-          "title": "討論牆 | 萬旭(6134) 6月營收創同期新高、儲能占比逼近五成，下一步是手機直連衛星？",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLZ0diU3FVSHhGcFNFMzF0V0ZHUUZzTjFpckc4cmRCRjc0a19zNUMzeU1nMVByemZTZDMxSEExNVhxeThkRFcxV2I5R1pydzdTZVNTVkx0UG01M2cwelhLbTBLM1g?oc=5",
-          "source": "LINE TODAY",
-          "published_at": "2026-11-29T14:55+08:00",
-          "event": "財務／營運",
-          "why": "可能改變市場對營運成長與獲利能力的預期。",
-          "horizon": "中期",
-          "possible_impact": "營收、毛利率、EPS、公司財測",
-          "market_reaction": "當日價格反應偏強（+7.2%）。 目前處於突破後追蹤階段。",
-          "vcp_relation": "VCP 1/5"
         }
       ]
     },
@@ -930,37 +870,37 @@
       "symbol": "4533",
       "name": "協易機",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
         {
-          "title": "協易機（4533）前三季營收獲利雙增－熱門話題｜股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kRVFZTVZRQjl6NWpsQkFMdjlNQWJ4SHJPYmdUT3ZPbEhCSFB6c0V4alZjcC1MdmZFN0g1NldOa081WEFSQzN1aUhjRG9ianNYdXlPM2JybHBMOUZhTlE?oc=5",
-          "source": "CMoney",
-          "published_at": "2026-12-03T04:27+08:00",
-          "event": "財務／營運",
-          "why": "可能改變市場對營運成長與獲利能力的預期。",
-          "horizon": "中期",
-          "possible_impact": "營收、毛利率、EPS、公司財測",
+          "title": "《電機股》注意股：協易機 近5日漲36.83%",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUnQwTXdZRzNhRF9LaDkxQkdQMlZiZ255bnRUVE9oOFNfZlpmekprcDdZakM5OHRiaTZFMXQ4bHNUNjRtMWFzRmEzWE1KSjdKRkZMTVJjc1c3ZWFHOHpOV1Z2MUJvaDZrd3JGQ05pQ1dmRjBGY3JfSWhKMDlpZnBhcEowcHBXeURr?oc=5",
+          "source": "富聯網",
+          "published_at": "2026-12-04T08:06+08:00",
+          "event": "公司／產業動態",
+          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
+          "horizon": "短中期",
+          "possible_impact": "營運、需求與市場預期",
           "market_reaction": "當日價格反應偏強（+3.0%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         },
         {
-          "title": "協易機（4533）SpaceX供應鏈接棒－熱門話題｜股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE14TjhjUUVvZkZpbVU1UlVIRHNPZWg5cUhIby04bmFVTzRVM1FnSW1ZOUlwYmJqN1NBd0R0TlJRMDRXck9xYk9LOHlHSnQtY2hYYVpCVTBzWUN4VmJwQ01nUXE3UklQeWM3YXYtWnJMVTZEMGphOTRCLVB3?oc=5",
-          "source": "CMoney",
-          "published_at": "2026-12-03T05:29+08:00",
-          "event": "訂單／需求",
-          "why": "訂單與需求變化通常會影響未來營收能見度與產能利用。",
-          "horizon": "中期",
-          "possible_impact": "營收、訂單能見度、產能利用率",
+          "title": "工具機族群強勢突圍！協易機、東台、瀧澤科齊亮燈 智慧製造再掀熱潮 12-02 16:12",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8yb2ppLW5XV0h4bkR3cGY5YndOZnJVWVlqMms5MnUxV294MVBXQ3BOejhFTDhSd212SXlYWlVndDRaYUhDVktYYzY5UW4?oc=5",
+          "source": "聚財網",
+          "published_at": "2026-12-02T16:33+08:00",
+          "event": "公司／產業動態",
+          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
+          "horizon": "短中期",
+          "possible_impact": "營運、需求與市場預期",
           "market_reaction": "當日價格反應偏強（+3.0%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         },
         {
-          "title": "討論牆 | 協易機（4533）跨入AI伺服器與低軌衛星題材 股價強勢上攻",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE43bGg4Y3BvbUJXMmlERVJFQWFad0xYb3BxMGdfWDRianFxcHQ2OWx0TW1jMVNDZ0hmY1VmX2dGZ0x3U2RTLVc2WWdoMTh4NnFQQlZWTjhWaEtNUWVJdVFrc1c2MVg?oc=5",
-          "source": "LINE TODAY",
-          "published_at": "2026-12-02T23:35+08:00",
+          "title": "協易機（4533）跨入AI伺服器與低軌衛星題材 股價強勢上攻",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xX25QSlcwdHBrZ21HTHpJcGlGTVdScmgwNGR4V3c3VTRCWG5VNThTQ2p0Skh4SWMzeTBmaVhLQ1FBUnNzMU5WUzV0enRTSEx3QWtWdGs0SkJacnotX1RGTGlGVkRzMVVsdWpQRjRndw?oc=5",
+          "source": "理財周刊",
+          "published_at": "2026-12-02T12:05+08:00",
           "event": "公司／產業動態",
           "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
           "horizon": "短中期",
@@ -974,7 +914,7 @@
       "symbol": "1477",
       "name": "聚陽",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
         {
           "title": "聚陽訂單能見度至明年Q1，ASP續向上提升 - 台股 - 新聞",
@@ -1018,7 +958,7 @@
       "symbol": "3715",
       "name": "定穎投控",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
         {
           "title": "3715 定穎投控 - 11月23日低點105元，起漲8天這二天波段漲幅約70%，8... - 股市爆料同學會",
@@ -1033,10 +973,10 @@
           "vcp_relation": "VCP 1/5"
         },
         {
-          "title": "3715 定穎投控 - 就你殺尾盤笑死 這車太重了 - 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE12R3V0N0JGUTV1RzBvbTJxQzh1T1N0VE1zVHcwaEljQlE2NnUzTWNfU2RiTV9ad3ZOZXI3SXd2alV1UW1kS2IzX1Z0dzFCd3BoZ29UQ2NDNlg?oc=5",
-          "source": "CMoney",
-          "published_at": "2026-12-03T13:05+08:00",
+          "title": "12/2台股交易回顧｜定穎(3715)漲勢驚人-林恩如",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UU1hSbGI2Ukl4STBQRGhMYmxNS1hHLTBxMlZoempxUngxVVVhMEh2X1RyU0htMWZid1N6S255Z2F0UE5hR2Z4bDRhU3BLUnkxZUNtUXp4UWJRTkptTUE1dUM2M1UxVnlTeUIzMFJPV1FKTm00dTV0Smh0X2VhSjA?oc=5",
+          "source": "CMoney投資網誌",
+          "published_at": "2026-12-02T18:29+08:00",
           "event": "公司／產業動態",
           "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
           "horizon": "短中期",
@@ -1045,10 +985,10 @@
           "vcp_relation": "VCP 1/5"
         },
         {
-          "title": "3715 定穎投控- 有些錢可以慢慢賺，唯獨本金不能隨便賭- 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xeEZmbW0ybnA5Um9TYWJKVDFjOGxaZGpIczZ1Zkt5VGFiTEI2aGxwemNIYWxBcGRGS1JlWlZhRFIzLU5vazFOZVlVa2prMEhTLWhYRGxJbHM?oc=5",
-          "source": "CMoney",
-          "published_at": "2026-12-03T06:33+08:00",
+          "title": "【即時新聞】定穎投控(3715)列注意股翻黑，這「4檔PCB概念股」賣壓出籠！",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONkNLb3BTY3FOc1NjNkF4c2ZMaTYyaGEtQ09OTE80Nl9ZM0c0TE5yLXViQlNPTmEybXk3YWdMbFZFRksxTFJ0bldxcFl6QXFtZ1dnQ3pzLWEzMDhTS3JGMklSbVk5UnJQMmJta0NrbjMwMW45aXJySU44RU9WUThGUjFlSnBPT3Jya01RbHljY3A?oc=5",
+          "source": "CMoney投資網誌",
+          "published_at": "2026-12-02T12:43+08:00",
           "event": "公司／產業動態",
           "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
           "horizon": "短中期",
@@ -1062,71 +1002,14 @@
       "symbol": "3227",
       "name": "原相",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
-      "items": [
-        {
-          "title": "原相股息殖利率逾5% 大戶連三週加碼",
-          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQVHlLNkR0R215aXVkZW15LU9KZjBJRTNRUnIwR0Q3alk3cjJla1NtaDU0RVlqdUpRODljdXAwU1NXTXl4bUVCQ3cxMW1YaFc4Sy1YR0xFWmQ4MUZmaHAyRU5hQkRBY0lTdzNwaGdfcUNpWS1XdjlnYTF1WGxqM0pzU2ZfaWNLWGNMX3BNYTAyUG1LWGE2cGlER3dPSXhtRVY2UGlXcjJ0NFh4RGpQQm9fZ0ZXbnpTbXJpbXRlNmkxTnlaMDVBV2xwaHQwTVlqT3J0elpEb0U5TGs5QkJXX2ptWXNCVFBrcFVXcjEyY0VaM1hTdWM2WXBXc3V4bDNjRFRsV2MwaEFuWER1S3c?oc=5",
-          "source": "台灣好新聞",
-          "published_at": "2026-12-02T15:34+08:00",
-          "event": "公司／產業動態",
-          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
-          "horizon": "短中期",
-          "possible_impact": "營運、需求與市場預期",
-          "market_reaction": "當日價格反應偏強（+2.1%）。 目前處於突破後追蹤階段。",
-          "vcp_relation": "VCP 1/5"
-        },
-        {
-          "title": "原相 法人回補助攻",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41RVEtcmgydFFMQ2xnRkFSQWZfeGxaUDJPUHRRc1o0WWI5MHNaRjBEUWVXSHl6eEsxU3hGLXNUNjR6QlpyZVdnRGYyVkxZN0xhTExhZnJlS0t0d25KU3A5RTJyUGdzS2xMeFFv?oc=5",
-          "source": "中時新聞網",
-          "published_at": "2026-11-29T04:10+08:00",
-          "event": "政策／法規",
-          "why": "政策與法規可能改變需求、成本或供應鏈配置。",
-          "horizon": "中期",
-          "possible_impact": "需求、成本、供應鏈、資本支出",
-          "market_reaction": "當日價格反應偏強（+2.1%）。 目前處於突破後追蹤階段。",
-          "vcp_relation": "VCP 1/5"
-        }
-      ]
-    },
-    "2501": {
-      "symbol": "2501",
-      "name": "國建",
-      "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
-      "items": [
-        {
-          "title": "國建表現亮眼，明年七大建案將成為焦點",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1KNFUzX2dlUVR2Y3dTdVFHNWpMVlpLNW8xdkRaTGtmUUhKX3d0bXQzT2ROaDlvUE5OZ0JVVkNXbi04eVI5THVWeDVR0gFPQVVfeXFMTXhFR05xamhzb0tsTDJMRVRZUVdCUE1SWmpkbTJ3T3lxbEFtOHdZVUgyN0NpMTRrT0FiN25TMlZULWh6dU1Vei1BZlB1X0pmbw?oc=5",
-          "source": "591新聞",
-          "published_at": "2026-11-28T01:19+08:00",
-          "event": "公司／產業動態",
-          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
-          "horizon": "短中期",
-          "possible_impact": "營運、需求與市場預期",
-          "market_reaction": "當日價格反應相對有限（+1.6%）。 目前處於突破後追蹤階段。",
-          "vcp_relation": "VCP 1/5"
-        },
-        {
-          "title": "【12:25 即時新聞】國建(2501)盤中穩步走強，市場聚焦完工建案交屋動能",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVWJNS29DLUFNSFJvdUVXYWNzakdfdElDS0xYWnNPQ3RKeGhwQ3pabjVGenNSYXdMWmItcUNiV0pUWFUxMjBlYnBPb1dBLVdabWFmY2VqRjAzODFvX2trVEhpVDJZclUyc3Rtc210UjBLWFIwV180Y1hiTl94WUdQVkhGWlExVjlMYk9LbTRn?oc=5",
-          "source": "CMoney投資網誌",
-          "published_at": "2026-11-27T12:26+08:00",
-          "event": "公司／產業動態",
-          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
-          "horizon": "短中期",
-          "possible_impact": "營運、需求與市場預期",
-          "market_reaction": "當日價格反應相對有限（+1.6%）。 目前處於突破後追蹤階段。",
-          "vcp_relation": "VCP 1/5"
-        }
-      ]
+      "updated_at": "2026-12-04T09:26+08:00",
+      "items": []
     },
     "3004": {
       "symbol": "3004",
       "name": "豐達科",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
         {
           "title": "個股：航太需求旺盛，豐達科(3004)11月營收5.46億元、年增45.28%",
@@ -1170,13 +1053,25 @@
       "symbol": "5457",
       "name": "宣德",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
         {
-          "title": "5457 宣德 - 宣德自結10月合併虧損5400萬元，每股稅後-0.29元 - 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBaVjRGX2ZhYmNadjU1THNMQU90OXo3bzBBOUplVEZoakZGUFdwa2lGdzFRYXU1ZElmMjdmRDhRaUZmNXhEcHlNMkU1S1dGdHctV3BRZndQQjU?oc=5",
+          "title": "宣德（5457）獲利差股價照噴－熱門話題｜股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBWVFlaW16YjBmajRyNDZZNi1scWJGaWRMNUFLT1ZSQ0o0VTdWaEpyVzQ5eHJobFJKUEhwSE9iNUJPejJlQkhLYW1SYU8xTDM2ZmNpVkNwbWQtTnM1TG9hSXBwR2x3UUluSnlFNXFuNjlaenhaSGVkcg?oc=5",
           "source": "CMoney",
-          "published_at": "2026-11-30T19:22+08:00",
+          "published_at": "2026-12-02T16:00+08:00",
+          "event": "財務／營運",
+          "why": "可能改變市場對營運成長與獲利能力的預期。",
+          "horizon": "中期",
+          "possible_impact": "營收、毛利率、EPS、公司財測",
+          "market_reaction": "當日價格反應相對有限（-1.2%）。 目前處於突破後追蹤階段。",
+          "vcp_relation": "VCP 1/5"
+        },
+        {
+          "title": "5457 宣德 - 主力秀肌肉，跌5.2%直拉到漲停鎖住，太誇張了！ - 股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HLU9kVWJ2ZlR2TTd5VllEMzVSeE5HSmN1Z0RGY3MyU0hralpyR2hyOGNxYUdFd1VFeVlleGhydGNDXzNKY0hWODI2XzBRQmdrUXlFSVRqRHI?oc=5",
+          "source": "CMoney",
+          "published_at": "2026-12-02T12:10+08:00",
           "event": "公司／產業動態",
           "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
           "horizon": "短中期",
@@ -1185,22 +1080,10 @@
           "vcp_relation": "VCP 1/5"
         },
         {
-          "title": "宣德 (5457) 本公司有價證券近期多次達公布注意交易資訊標準，故公告相關訊 息，以利投資人區別暸解",
-          "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOWHRtVTBoeXBtaTl2OVZ2enROTDB6UGlST1E5a0p5SXF2RnVTU1MyQUpZRGlMbmhBcE1XSVJqVmI1dG81QWdTTjlUTjhIN2FCR1lVczJ4ZUNmRVFZQnJXN2pzdFc3UGV0VkQ4S2lfQ0RmOGVyandFX2kwQW9vOHpsdkQ5eGxia2MzX0lOeldyc0lEX2UyT2RkaS1nQUZZOGdrbF9lbUo1N0xmZ2Z6eDB4ZjNUTkNQOHVqWGhwdjJlWVV2UzFCRjBHWWFaVk5RSGlqZXZidkdaUVF4em9oQ3VlVEFiQjY3N1ZqMzJPRDljODEyODNWMFpITXlIeWxQSS1kaHpiNFFkOHd1YlVtamMtZFdzRDdCQXE5OXEyd0VLVlBQVVdCWmo1amp3NTdHdGE0WGgzZV9B?oc=5",
-          "source": "GeneOnline",
-          "published_at": "2026-11-30T18:35+08:00",
-          "event": "策略／投資",
-          "why": "策略合作或投資可能改變公司的市場布局與資源配置。",
-          "horizon": "中長期",
-          "possible_impact": "營收來源、成本、資本支出、策略布局",
-          "market_reaction": "當日價格反應相對有限（-1.2%）。 目前處於突破後追蹤階段。",
-          "vcp_relation": "VCP 1/5"
-        },
-        {
-          "title": "SpaceX太空資料中心點火 貿聯、宣德、萬泰科週漲逾25％",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9yQ0k3NnhvcW9UaGpqNkFpTXlfTzVYek1SVV9XSzd4MXVra3psclpTdjdGV2p4bUxJSEVBZ0czcmdLQkowVDVjWlQ1QWppWTU5WXBybG4wVEdMTXVpMnFr0gFkQVVfeXFMUEtFUzlLajFIV1o4Qmk2em5qZUhtdExCbnFSWDREWnUwc3AyN3VjMUI0UE1Qb2lrTkNXRlVLLUlJT2RYUEtvWkhlaDNsQUpaSGRfZDVtRF9iZjNXeGtqMFdGMGt1RA?oc=5",
-          "source": "自由財經",
-          "published_at": "2026-11-29T10:50+08:00",
+          "title": "盤中速報 - 宣德(5457)股價拉至漲停，漲停價32.7元，成交10,007張",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5mUkZFNnJuN0dpZl95cy1lTmNmQ0ZXZmhTUmZRTU1fV09HaE83RU55RDkwOTlOeWdJcldSTlB2VHlJNXNXemFoNTNXdjAwNGNHSzRBSU8tMGhFWk8wOVhOWDl1N0JwQQ?oc=5",
+          "source": "TradingView",
+          "published_at": "2026-12-02T12:08+08:00",
           "event": "公司／產業動態",
           "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
           "horizon": "短中期",
@@ -1214,7 +1097,7 @@
       "symbol": "8415",
       "name": "大國鋼",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
         {
           "title": "大國鋼（8415）創史高後走勢怎麼看－熱門話題｜股市爆料同學會",
@@ -1258,7 +1141,7 @@
       "symbol": "2548",
       "name": "華固",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
         {
           "title": "《營建股》華固 挑戰前波反壓",
@@ -1278,8 +1161,20 @@
       "symbol": "6443",
       "name": "元晶",
       "market": "TW",
-      "updated_at": "2026-12-04T06:03+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
+        {
+          "title": "元晶(6443) 個股概覽 | 個股 - 股市",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHbVM3UDZoSXpSLVB4VENkNUstcmJHYjNZREVMU1ZHNXgwVFI0aURIZjZsSHNSUV96UDZXS1BNMHBMNDYycWV1UEFSR05iTWRsWmJV?oc=5",
+          "source": "CMoney",
+          "published_at": "2026-12-04T01:04+08:00",
+          "event": "公司／產業動態",
+          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
+          "horizon": "短中期",
+          "possible_impact": "營運、需求與市場預期",
+          "market_reaction": "當日價格反應相對有限（+1.0%）。 目前處於突破後追蹤階段。",
+          "vcp_relation": "VCP 1/5"
+        },
         {
           "title": "6443 元晶- 《元晶》盤中發出起漲訊號、盤後又入選「昨日強勢股」 - 股市爆料同學會",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81MThCa1BqaDhjSkN4cHBYUE9keVRYME1uMnAydUxXbVRidzJ3T2QwQ1MwS3dsUEFTYXNROFBuOVk2aDNwM1Rzd3RpYXN1QzRnZHQ4cllYUGY?oc=5",
@@ -1293,38 +1188,49 @@
           "vcp_relation": "VCP 1/5"
         },
         {
-          "title": "【即時新聞】元晶(6443)爆量5.3萬張攻漲停，遭列注意股還能追？",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNUJCVDJXcm9PbU1CWWtlbVF2X1ZRNlcwTE1XS0Z3SVl5SnV6cmdHTVh3RHNPMUdtUGxwX2k2TE9ya2JxUmRNZ1BQUk9Ha1dUQWxkTDhRM2pYbERkR2pPa2YxSWtUZGE3M0NrWlRheUotbTZfeGpGZW9xRW5oVUxnenhmRTZqcjRnMnRMdWhIMHo?oc=5",
-          "source": "CMoney投資網誌",
-          "published_at": "2026-12-03T10:53+08:00",
-          "event": "公司／產業動態",
-          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
+          "title": "元晶（6443）停工恐牽動交割－熱門話題｜股市爆料同學會",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xd0F0YVRlZkJaZERrTEJ4aHMxYVlHOFFSSjhCbFB3R01KTlYwTmVEbmR0SlYwNFpfTVFvTWd6ZnBMVG81eUFGME56QXFiOW9QckNseTVtVGYwM3Rha0E?oc=5",
+          "source": "CMoney",
+          "published_at": "2026-12-02T09:02+08:00",
+          "event": "營運風險",
+          "why": "營運中斷或法律事件可能影響產能、成本或交付時程。",
           "horizon": "短中期",
-          "possible_impact": "營運、需求與市場預期",
-          "market_reaction": "當日價格反應相對有限（+1.0%）。 目前處於突破後追蹤階段。",
-          "vcp_relation": "VCP 1/5"
-        },
-        {
-          "title": "低軌衛星全面升空！這「PCB大廠」與元晶亮燈齊奪量價雙增王 華通＋兆赫一同搶進榜",
-          "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxNZzkzZlVaSWJKV2c5VTFOdWRUTXJ1aXlDVVUzd1o5T2lxZWtZM3N0cDROOHBRODBOR0JwNHZiQ3c5amhReDZ1U0UxRVRkUUVwalRPeTdzQThkM2JSazM0elFVMlhzRkJ2dWRmNUpDXzZxUEJVR2doV1J4LXhqNG1kVU85cEJXSzEyV2liZ2lKM2JMb1p0WG5wdVdMekxWZmd3Z0tBLXpESHdSbWlmcHFjUlJ1Z19DVzk3dEJ4Z000OTc3MnJHY3dCQk5GMzMtYXlxWDZnWEJ2SlVuTWQwWU9HeFVUWnJVS0ZEM2Q1eU8yd1FzNlZIQlhhMkRaRnh1VENBSTZYZHVTWXAzMWgyandWdzB4dnRIYUpEVmFkdHJZT1lEa3IwQWpnbHFXSWV4ODBrS2RDV3NlN1l4QmE2Y3BER3d5Rk9FOUxZenZOdUFTNGlMei12Y3ZtWlpORGZMNkd2R3otcHQxTDc1dC1UQmNrZjBsdHlvUW0wLVZOTm1CR1EtOXgzdlRKbl9lMER0SjFy?oc=5",
-          "source": "Yahoo股市",
-          "published_at": "2026-12-03T07:55+08:00",
-          "event": "公司／產業動態",
-          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
-          "horizon": "短中期",
-          "possible_impact": "營運、需求與市場預期",
+          "possible_impact": "產能、成本、交期、一次性損益",
           "market_reaction": "當日價格反應相對有限（+1.0%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ],
-      "fetch_error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E5%85%83%E6%99%B6%22+%E5%8F%B0%E8%82%A1+OR+6443&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+      ]
     },
     "6670": {
       "symbol": "6670",
       "name": "復盛應用",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
+        {
+          "title": "復盛應用 2026-12-01 法說會",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb19sbC1OeFBBdzI4X2p2OVU0ek9ROVZOSkt3bDgzRzk2NWk1azhfR2g1eGV3LWFGZmlUZVNIX3Y3V2J0R3RlMzFGdWp4a2JoNUVfNFJNamdWeEtKZlFER0plNkVMaXdNM2lBc1J5M09UelFieGJ6a2FtdnJLNTdRMk9URkY?oc=5",
+          "source": "BigGo 財經",
+          "published_at": "2026-12-01T17:39+08:00",
+          "event": "財務／營運",
+          "why": "可能改變市場對營運成長與獲利能力的預期。",
+          "horizon": "中期",
+          "possible_impact": "營收、毛利率、EPS、公司財測",
+          "market_reaction": "當日價格反應相對有限（+0.9%）。 目前處於突破後追蹤階段。",
+          "vcp_relation": "VCP 1/5"
+        },
+        {
+          "title": "高球產品組合轉變，復盛應用拓新動能",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MX0lrc3dwbDViTHdGdTV5TDNNU19wSkVqUkZ4a1JIeHFiVURtZmlyVlRKMXpObV9rZF9zUUpIX0Ixdk1oRmNRNW5MTlZQZmZZY0huTmZVMWE?oc=5",
+          "source": "CMoney",
+          "published_at": "2026-12-02T11:35+08:00",
+          "event": "公司／產業動態",
+          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
+          "horizon": "短中期",
+          "possible_impact": "營運、需求與市場預期",
+          "market_reaction": "當日價格反應相對有限（+0.9%）。 目前處於突破後追蹤階段。",
+          "vcp_relation": "VCP 1/5"
+        },
         {
           "title": "高球產品組合轉變，復盛應用拓新動能- 新聞",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOakZqTzhuOTRzSDRGb1NuN1VKUG14bEQwazB0akt4TlFrWWtKclR5b2F2UkJjZ1pXN25pY2RCQTVCTXU4ZVI3dlFrSDdVZ21rR3lsOGozdVNFNGZjN3MxTV9mWFd6Qk14ZnNSNGxaZXVPRnY3RDlzNjJHWTVrajRwaVh6aDFkVjhFdDRxVXBMaTNpdw?oc=5",
@@ -1343,15 +1249,52 @@
       "symbol": "4571",
       "name": "鈞興-KY",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
-      "items": []
+      "updated_at": "2026-12-04T09:26+08:00",
+      "items": [
+        {
+          "title": "【12:46 即時新聞】鈞興-KY(4571)盤中走強，主力與法人買盤同步關注",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNkNEcDBwTmtzcU9QYTUtaGNnS3ZoeGwwWjFPRUkyVVVUS2tsRkJiZXVkMFl1ajVpRDl1aXQ0Ti1jRGx2VF9VUEVfcUc0eEhVcVk0MGFHMFZRd0hwVUtwZVR6NUM2cXlLbUJGWXlrTXZyNzNyZzJIUlV0SE0xdklpcWgtRFRwbXN5UTYxdFZB?oc=5",
+          "source": "CMoney投資網誌",
+          "published_at": "2026-12-02T12:48+08:00",
+          "event": "公司／產業動態",
+          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
+          "horizon": "短中期",
+          "possible_impact": "營運、需求與市場預期",
+          "market_reaction": "當日價格反應相對有限（+0.6%）。 目前處於突破後追蹤階段。",
+          "vcp_relation": "VCP 1/5"
+        },
+        {
+          "title": "鈞興-KY Q4不看淡；明年Q1送樣機器人齒輪- 新聞",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcHdVUFhpLWNNTW1ZY3lweW43ek02dHllZ0ltN1d0dWxhYnVEc1d2UjczZjJhYjAwQTJlYVRfWkFrcVRNSW16dXVqbmd3ZGlHalU4RkUzTjItZnYyNWpfUmhKUFVIeGRTNjg4bmxVekJqUGt1VVk1SUNuR0toOEoyVXVRTkNlYnZuR2FTeXdkM2daZw?oc=5",
+          "source": "MoneyDJ",
+          "published_at": "2026-12-01T10:57+08:00",
+          "event": "公司／產業動態",
+          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
+          "horizon": "短中期",
+          "possible_impact": "營運、需求與市場預期",
+          "market_reaction": "當日價格反應相對有限（+0.6%）。 目前處於突破後追蹤階段。",
+          "vcp_relation": "VCP 1/5"
+        }
+      ]
     },
     "6925": {
       "symbol": "6925",
       "name": "意藍",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
+        {
+          "title": "《數雲端》注意股：意藍 近5日漲25.11%",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMkRmRmRyekh6VWVhRDdrYUpEVUdHMHZ3NjRKRDR2TEN5UU9BdmF5Z2NZT2Y0RW1VNUROcFpoelB1VFpNSXh6a281Q2tHaldUcXl1bUIycFZSSkt2RWdRMHY5VGU2SWdkeDFTN0IzVUVYWkpMalBJRGo3ZFJqQ1A0YmdBMUFsLU9D?oc=5",
+          "source": "富聯網",
+          "published_at": "2026-12-04T08:15+08:00",
+          "event": "公司／產業動態",
+          "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
+          "horizon": "短中期",
+          "possible_impact": "營運、需求與市場預期",
+          "market_reaction": "當日價格反應相對有限（+0.3%）。 目前處於突破後追蹤階段。",
+          "vcp_relation": "VCP 2/5"
+        },
         {
           "title": "6925 意藍- 【2026/12/03】台股周轉率前２５ - 股市爆料同學會",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnWjlVUERFQ1ZnQU15UE4tRjhLVFhwR3JiS0REZVVMR210aE9hcVNLejkzb1NnR2p4OXZNTlluRm1TbGZlZk5LV3dVdWhuTHFTbFl4aHdadHI?oc=5",
@@ -1375,18 +1318,6 @@
           "possible_impact": "營運、需求與市場預期",
           "market_reaction": "當日價格反應相對有限（+0.3%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
-        },
-        {
-          "title": "意藍衝訂閱制，拓展新客戶- 新聞",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdjdMMVFwRjY5RmdfWXpRZTJwVjN1QklBRnNqYWFCWUtSVlAwVXdTSWlwLWc1dENqWkNXc3NwV09xdWlBV1BDa2ZXVTFWbDRkaUF4el95VWF6X1hoR2tRSkVKQ1h6VjFrbldiMHpVMllPaXZoTllDNGVFdE96dEZSSDZMMk1jdy1meFJVRzdhbnF6dw?oc=5",
-          "source": "MoneyDJ",
-          "published_at": "2026-12-03T09:30+08:00",
-          "event": "訂單／需求",
-          "why": "訂單與需求變化通常會影響未來營收能見度與產能利用。",
-          "horizon": "中期",
-          "possible_impact": "營收、訂單能見度、產能利用率",
-          "market_reaction": "當日價格反應相對有限（+0.3%）。 目前處於突破後追蹤階段。",
-          "vcp_relation": "VCP 2/5"
         }
       ]
     },
@@ -1394,13 +1325,13 @@
       "symbol": "7717",
       "name": "萊德光電-KY",
       "market": "TW",
-      "updated_at": "2026-12-04T07:01+08:00",
+      "updated_at": "2026-12-04T09:26+08:00",
       "items": [
         {
-          "title": "《通網股》注意股：萊德光電-KY 近5日漲49.57%",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU3MxTWVNQncwMVpvS1J6RjY5UDZVWGt5SUU5cE1wTjdrV2taWXhNc2RySWxob1haZ1N0X3FGQVZWaHA2SHRYT1hvakVERVZPVHRsZDlGa2EtbVZJUXhISDM1akpPTnZEWFhPWnNWWHZLbzVSdU1xTjdQbXM4clgzTXJHbHpqdEFT?oc=5",
+          "title": "《通網股》注意股：萊德光電-KY 近5日漲38.34%",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUk4zLUZEVzJpZk5MMEZidzMwM0RabjZQd1JfcXAxRFVXeVNuMVlHc0RsOVk3WTFDWHBjMzBVLXRIUkNaMWpXclJicmRyZ1lSMkJEMkVFdktHTGlVMnowRjA0MWNRV2RyVG1jMFJrMkpIT0F1YUpzSV9yWWtTNkN1WUh1Wk9hbEhP?oc=5",
           "source": "富聯網",
-          "published_at": "2026-12-03T08:06+08:00",
+          "published_at": "2026-12-04T08:15+08:00",
           "event": "公司／產業動態",
           "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
           "horizon": "短中期",
@@ -1409,10 +1340,10 @@
           "vcp_relation": "VCP 1/5"
         },
         {
-          "title": "7717 萊德光電-KY - 今日上櫃外資買超第九名！！ 資料來源：https://jel... - 股市爆料同學會",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oN0Q0MXZfeU5RdUZhRTdoMzdYZUVaS2dHOVYtV2RPbjlMZlVWM2lPNlBIdmdQYm9uUWVYcEVxZUhaaHR2TTB1NGR1ZDRNQUxkX1NaVXFXNlo?oc=5",
-          "source": "CMoney",
-          "published_at": "2026-12-02T16:23+08:00",
+          "title": "《通網股》注意股：萊德光電-KY 近5日漲49.57%",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU3MxTWVNQncwMVpvS1J6RjY5UDZVWGt5SUU5cE1wTjdrV2taWXhNc2RySWxob1haZ1N0X3FGQVZWaHA2SHRYT1hvakVERVZPVHRsZDlGa2EtbVZJUXhISDM1akpPTnZEWFhPWnNWWHZLbzVSdU1xTjdQbXM4clgzTXJHbHpqdEFT?oc=5",
+          "source": "富聯網",
+          "published_at": "2026-12-03T08:06+08:00",
           "event": "公司／產業動態",
           "why": "這則消息可能改變市場對公司營運或產業需求的預期。",
           "horizon": "短中期",
