@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>訊號成績單｜VCPulse</title>
+<link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png?v=2443">
+<link rel="apple-touch-icon" sizes="180x180" href="./favicon-180.png?v=2443">
+<style>
+:root{--bg:#f7f6f5;--card:#fffefe;--ink:#212020;--muted:#777674;--line:#e8e7e5;--soft:#f3f2f0;
+--sage:#c0d7d1;--mustard:#edce7c;--camel:#bb9f73;--terra:#d28963;--rust:#b66749;--up:#b66749;--down:#5f8f83}
+body.us{--up:#5f8f83;--down:#b66749}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif;background:var(--bg);color:var(--ink);-webkit-text-size-adjust:100%}
+.wrap{max-width:1100px;margin:auto;padding:18px 14px 60px}
+a{color:var(--rust)}
+header{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+h1{margin:0;font-size:26px;letter-spacing:-.5px}h1 span{color:var(--rust)}
+.sub{color:var(--muted);font-size:12px;margin-top:4px}
+.back{font-size:13px;font-weight:700;text-decoration:none;padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:#fff}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 14px}
+.seg{display:inline-flex;background:var(--soft);border-radius:12px;padding:3px}
+.seg button{border:0;background:none;padding:7px 12px;border-radius:9px;font:inherit;font-size:13px;font-weight:700;color:var(--muted);cursor:pointer}
+.seg button.on{background:#fff;color:var(--ink);box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:14px}
+.card h2{margin:0 0 4px;font-size:16px}.card .hint{font-size:12px;color:var(--muted);margin-bottom:12px;line-height:1.5}
+.sigs{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.sig{border:1px solid var(--line);border-radius:14px;padding:13px;background:#fff}
+.sig-t{font-weight:900;font-size:14px;display:flex;justify-content:space-between;gap:6px}
+.sig-t small{font-weight:700;color:var(--muted);font-size:11px}
+.big{font-size:28px;font-weight:900;margin:8px 0 2px}
+.kv{display:grid;grid-template-columns:1fr auto;gap:4px 8px;font-size:12px;color:var(--muted);margin-top:8px}
+.kv b{color:var(--ink);text-align:right}
+.up{color:var(--up)!important}.down{color:var(--down)!important}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:9px 6px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{font-size:11px;color:var(--muted);font-weight:700}
+th:first-child,td:first-child{text-align:left;white-space:normal}
+.grp td{background:var(--soft);font-weight:900;font-size:12px;text-align:left}
+.tbl{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.few{color:var(--muted);font-weight:400;font-size:11px}
+.chip{display:inline-block;padding:2px 7px;border-radius:999px;font-size:10px;font-weight:800;margin:2px 3px 0 0;background:var(--soft);color:#5a5755}
+.chip.sage{background:#e3eeeb;color:#3f6b60}.chip.mus{background:#fbf0d1;color:#7a5a12}.chip.rust{background:#f5e2db;color:#8f4a2f}
+.list{display:grid;gap:8px}
+.rec{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 10px;border:1px solid var(--line);border-radius:13px;padding:11px 12px;background:#fff}
+.rec-n{font-weight:900;font-size:14px}.rec-n small{color:var(--muted);font-weight:700;margin-left:4px}
+.rec-m{font-size:11px;color:var(--muted);margin-top:2px}
+.rec-r{text-align:right;font-size:12px;color:var(--muted)}.rec-r b{display:block;font-size:17px}
+.prog{height:4px;background:var(--soft);border-radius:4px;margin-top:6px;overflow:hidden}.prog i{display:block;height:100%;background:var(--sage)}
+.empty{padding:26px 8px;text-align:center;color:var(--muted);font-size:13px;line-height:1.7}
+.more{display:block;margin:10px auto 0;padding:9px 16px;border-radius:12px;border:1px solid var(--line);background:#fff;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.note{font-size:11px;color:var(--muted);line-height:1.7}
+#gate{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;color:var(--muted);line-height:1.8}
+@media (max-width:600px){h1{font-size:22px}.big{font-size:24px}th,td{padding:8px 4px;font-size:12px}}
+</style>
+</head>
+<body>
+<div id="gate">正在確認登入狀態…</div>
+<div class="wrap" id="app" hidden>
+  <header>
+    <div>
+      <h1>訊號<span>成績單</span></h1>
+      <div class="sub" id="updated">—</div>
+    </div>
+    <a class="back" href="./">← 回雷達</a>
+  </header>
+
+  <div class="bar">
+    <div class="seg" id="mktSeg"><button data-v="ALL" class="on">全部</button><button data-v="TW">台股</button><button data-v="US">美股</button></div>
+    <div class="seg" id="hSeg"><button data-v="5">5 日</button><button data-v="10">10 日</button><button data-v="20" class="on">20 日</button></div>
+  </div>
+
+  <section class="card">
+    <h2>各訊號表現</h2>
+    <div class="hint">只算已經走滿所選天數的訊號。報酬用訊號日收盤價為基準；「超額」＝扣掉同期大盤漲跌。</div>
+    <div class="sigs" id="sigCards"></div>
+  </section>
+
+  <section class="card">
+    <h2>標註有沒有用？</h2>
+    <div class="hint">同一種訊號，依當時的標註分兩組比較。差距大、而且兩組樣本都夠多，才代表這個標註真的有分辨力。</div>
+    <div class="seg" id="sigSeg" style="margin-bottom:10px"></div>
+    <div class="tbl"><table id="tagTbl"></table></div>
+  </section>
+
+  <section class="card">
+    <h2>最近的訊號</h2>
+    <div class="hint">追蹤中的訊號會每天更新，走滿 20 個交易日後定案。</div>
+    <div class="list" id="recList"></div>
+    <button class="more" id="moreBtn" hidden>顯示更多</button>
+  </section>
+
+  <p class="note">
+    說明：① 這是前瞻紀錄，只記錄雷達當天真的發出的訊號，事後不修改，所以沒有歷史回測的倖存者偏差；但樣本少的時候波動很大，<b>少於 20 筆的數字請只當參考</b>。②「停損觸發」＝20 日內收盤跌破訊號當天的停損價。③ 沒有計入手續費、稅與滑價。④ 歷史表現不代表未來，也不是投資建議。
+  </p>
+</div>
+
+<script>
+const S={data:null,mkt:"ALL",h:20,sig:"breakout",shown:30};
+const LBL={breakout:"🟢 突破 Pivot",squeeze_fire:"💥 Squeeze 釋放",hot:"🔥 高關注"};
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const pct=(v,d=1)=>v==null||!isFinite(v)?"—":(v>0?"+":"")+v.toFixed(d)+"%";
+const cls=v=>v==null?"":v>0?"up":v<0?"down":"";
+const avg=a=>a.length?a.reduce((x,y)=>x+y,0)/a.length:null;
+const median=a=>{if(!a.length)return null;const s=[...a].sort((x,y)=>x-y),m=s.length>>1;return s.length%2?s[m]:(s[m-1]+s[m])/2};
+
+const TAGS=[
+  ["量能確認",r=>r.tags.vol_ratio==null?null:r.tags.vol_ratio>=1.5,"量比 ≥ 1.5","量比 < 1.5"],
+  ["RS 相對強度",r=>r.tags.rs==null?null:r.tags.rs>=80,"RS ≥ 80","RS < 80"],
+  ["趨勢模板",r=>r.tags.tt==null?null:r.tags.tt>=7,"7/7 全過","未全過"],
+  ["停損距離",r=>r.tags.stop_dist_pct==null?null:r.tags.stop_dist_pct<=6,"≤ 6%（緊）","> 6%（寬）"],
+  ["結構品質",r=>r.tags.quality_good,"💎 品質佳","一般"],
+  ["大盤環境",r=>r.tags.market_above_ma50==null?null:!!r.tags.market_above_ma50,"站上 50 日線","跌破 50 日線"],
+];
+
+function pool(){return (S.data?.records||[]).filter(r=>S.mkt==="ALL"||r.market===S.mkt)}
+function stats(rs){
+  const k="r"+S.h,x="x"+S.h,done=rs.filter(r=>r.outcome&&r.outcome[k]!=null);
+  const v=done.map(r=>r.outcome[k]),xs=done.map(r=>r.outcome[x]).filter(n=>n!=null);
+  const fin=rs.filter(r=>r.outcome?.done&&r.tags.stop_dist_pct);
+  return {n:done.length,all:rs.length,avg:avg(v),med:median(v),win:v.length?v.filter(n=>n>0).length/v.length*100:null,
+    xavg:avg(xs),stop:fin.length?fin.filter(r=>r.outcome.stop_hit_day).length/fin.length*100:null,stopN:fin.length};
+}
+function few(n){return n<20?` <span class="few">(${n} 筆)</span>`:` <span class="few">${n} 筆</span>`}
+
+function renderSigs(){
+  const p=pool();
+  document.getElementById("sigCards").innerHTML=Object.keys(LBL).map(sig=>{
+    const st=stats(p.filter(r=>r.signal===sig));
+    return `<div class="sig"><div class="sig-t">${LBL[sig]}<small>${st.n}／${st.all} 筆已滿 ${S.h} 日</small></div>
+      <div class="big ${cls(st.avg)}">${pct(st.avg)}</div><div class="note">平均 ${S.h} 日報酬</div>
+      <div class="kv"><span>中位數</span><b class="${cls(st.med)}">${pct(st.med)}</b>
+      <span>勝率（報酬 &gt; 0）</span><b>${st.win==null?"—":st.win.toFixed(0)+"%"}</b>
+      <span>平均超額（扣大盤）</span><b class="${cls(st.xavg)}">${pct(st.xavg)}</b>
+      <span>停損觸發率</span><b>${st.stop==null?"—":st.stop.toFixed(0)+"%"}${st.stopN?`<span class="few"> /${st.stopN}</span>`:""}</b></div>
+      ${st.n&&st.n<20?'<div class="note" style="margin-top:8px">⚠️ 樣本還少，先別下結論</div>':""}</div>`}).join("");
+}
+
+function renderTags(){
+  document.getElementById("sigSeg").innerHTML=Object.keys(LBL).map(s=>`<button data-v="${s}" class="${s===S.sig?"on":""}">${LBL[s]}</button>`).join("");
+  const rs=pool().filter(r=>r.signal===S.sig);
+  let h=`<tr><th>分組</th><th>筆數</th><th>平均報酬</th><th>勝率</th><th>平均超額</th></tr>`;
+  for(const [name,fn,a,b] of TAGS){
+    h+=`<tr class="grp"><td colspan="5">${name}</td></tr>`;
+    for(const [lab,want] of [[a,true],[b,false]]){
+      const st=stats(rs.filter(r=>fn(r)===want));
+      h+=`<tr><td>${lab}</td><td>${st.n}${st.n&&st.n<20?' <span class="few">少</span>':""}</td><td class="${cls(st.avg)}">${pct(st.avg)}</td><td>${st.win==null?"—":st.win.toFixed(0)+"%"}</td><td class="${cls(st.xavg)}">${pct(st.xavg)}</td></tr>`;
+    }
+  }
+  document.getElementById("tagTbl").innerHTML=h;
+}
+
+function chips(r){
+  const t=r.tags,c=[];
+  if(t.vol_ratio!=null)c.push(`<span class="chip ${t.vol_ratio>=1.5?"sage":""}">量比 ${t.vol_ratio.toFixed(1)}</span>`);
+  if(t.rs!=null)c.push(`<span class="chip ${t.rs>=80?"sage":""}">RS ${t.rs}</span>`);
+  if(t.tt!=null)c.push(`<span class="chip ${t.tt>=7?"sage":""}">模板 ${t.tt}/7</span>`);
+  if(t.stop_dist_pct!=null)c.push(`<span class="chip mus">停損 -${t.stop_dist_pct.toFixed(1)}%</span>`);
+  if(t.quality_good)c.push(`<span class="chip sage">💎</span>`);
+  if(t.market_above_ma50===false)c.push(`<span class="chip rust">大盤弱</span>`);
+  return c.join("");
+}
+function renderList(){
+  const rs=pool();
+  const el=document.getElementById("recList");
+  if(!rs.length){el.innerHTML=`<div class="empty">還沒有紀錄。<br>訊號日誌會在收盤掃描後自動記錄，第一批報酬大約 5 個交易日後出現。</div>`;document.getElementById("moreBtn").hidden=true;return}
+  el.innerHTML=rs.slice(0,S.shown).map(r=>{
+    const o=r.outcome||{},k=o["r"+S.h],cur=k!=null?k:o.last_ret,lab=k!=null?`${S.h} 日`:(o.days?`第 ${o.days} 日`:"追蹤中");
+    const up=r.market==="TW"?"var(--rust)":"#5f8f83",dn=r.market==="TW"?"#5f8f83":"var(--rust)";
+    const col=cur==null?"":`style="color:${cur>0?up:cur<0?dn:"inherit"}"`;
+    return `<div class="rec"><div><div class="rec-n">${esc(r.name||r.symbol)}<small>${esc(r.symbol)} · ${r.market}</small></div>
+      <div class="rec-m">${r.date} · ${LBL[r.signal]||r.signal}${o.stop_hit_day?` · <span style="color:var(--rust)">第 ${o.stop_hit_day} 日觸停損</span>`:""}</div>
+      <div>${chips(r)}</div></div>
+      <div class="rec-r"><b ${col}>${pct(cur)}</b>${lab}<div class="prog"><i style="width:${Math.min(100,(o.days||0)/20*100)}%"></i></div></div></div>`}).join("");
+  document.getElementById("moreBtn").hidden=rs.length<=S.shown;
+}
+function render(){document.body.classList.toggle("us",S.mkt==="US");renderSigs();renderTags();renderList()}
+function seg(id,key,num){document.getElementById(id).addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+  S[key]=num?+b.dataset.v:b.dataset.v;S.shown=30;[...b.parentNode.children].forEach(x=>x.classList.toggle("on",x===b));render()})}
+seg("mktSeg","mkt");seg("hSeg","h",true);seg("sigSeg","sig");
+document.getElementById("moreBtn").onclick=()=>{S.shown+=30;renderList()};
+
+async function load(){
+  try{
+    const r=await fetch("./data/signal_journal.json?t="+Date.now(),{cache:"no-store"});
+    S.data=r.ok?await r.json():{records:[]};
+  }catch{S.data={records:[]}}
+  document.getElementById("updated").textContent=S.data.updated_at?`更新：${S.data.updated_at}（台北）· 共 ${S.data.records.length} 筆訊號`:"尚未產生資料";
+  render();
+}
+window.addEventListener("vcp-signed-in",load,{once:true});
+</script>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/12.2.1/firebase-app.js";
+import { getAuth, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/12.2.1/firebase-auth.js";
+import { getFirestore, doc, getDoc } from "https://www.gstatic.com/firebasejs/12.2.1/firebase-firestore.js";
+const app = initializeApp({
+  apiKey: "AIzaSyCkKmBhqHwFWAup0Va6IrcpWsX9defViGc",
+  authDomain: "vcpulse-d7ced.firebaseapp.com",
+  projectId: "vcpulse-d7ced",
+  storageBucket: "vcpulse-d7ced.firebasestorage.app",
+  messagingSenderId: "512577541196",
+  appId: "1:512577541196:web:cc16aede91c2502dc090e9"
+});
+const auth = getAuth(app), db = getFirestore(app);
+const gate = document.getElementById("gate"), appEl = document.getElementById("app");
+onAuthStateChanged(auth, async user => {
+  if (!user) { gate.innerHTML = '請先回 <a href="./">VCPulse 首頁</a> 登入後再開啟這一頁。'; return; }
+  try {
+    const snap = await getDoc(doc(db, "authorizedUsers", user.uid));
+    if (snap.exists() && snap.data()?.enabled === true) {
+      gate.hidden = true; gate.style.display = "none"; appEl.hidden = false;
+      window.dispatchEvent(new Event("vcp-signed-in"));
+    } else {
+      gate.innerHTML = '此帳號尚未取得 VCPulse 使用權限。<br><a href="./">回首頁</a>';
+    }
+  } catch (e) {
+    gate.textContent = "無法確認使用權限：" + (e.message || e.code || "未知錯誤");
+  }
+});
+</script>
+</body>
+</html>

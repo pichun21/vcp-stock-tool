@@ -1,0 +1,63 @@
+name: Signal Journal
+
+# 訊號日誌：記錄雷達每天實際發出的訊號，並補上 5／10／20 日後報酬。
+# 不使用 GitHub 自己的 schedule；由 External Tick Router 在收盤掃描後呼叫，
+# 也可以手動按「Run workflow」。重跑不會重複記錄。
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: signal-journal
+  cancel-in-progress: false
+
+jobs:
+  journal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install yfinance pandas
+
+      - name: Record and update
+        run: python signal_journal.py
+
+      - name: Commit journal
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/signal_journal.json
+          if git diff --cached --quiet; then
+            echo "No change."
+            exit 0
+          fi
+          git commit -m "chore: update signal journal"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            if ! git rebase origin/main; then
+              echo "Rebase conflict; aborting to protect main."
+              git rebase --abort || true
+              exit 1
+            fi
+            if git push origin HEAD:main; then
+              echo "Push succeeded on attempt $attempt."
+              exit 0
+            fi
+            echo "Push raced with another update; retrying ($attempt/3)..."
+            sleep $((attempt * 3))
+          done
+          echo "Push failed after 3 attempts."
+          exit 1

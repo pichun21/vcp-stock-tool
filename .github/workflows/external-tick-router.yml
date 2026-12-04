@@ -97,10 +97,16 @@ jobs:
                   tasks.append(("news-impact-tw-v1.yml", {"mode": "full"}, "新聞收盤完整整理"))
               if hm == "19:15":
                   tasks.append(("vcp-screen.yml", {"run_type": "benchmark_TW"}, "台股大盤補更新"))
+              # 訊號日誌：台股收盤掃描後（重跑不會重複記錄）
+              if hm == "19:40":
+                  tasks.append(("signal-journal.yml", {}, "訊號日誌（台股收盤後）"))
 
           # 美股正式收盤：台北 週二～週六 07:10
           if tw_tue_sat and hm == "07:10":
               tasks.append(("vcp-screen.yml", {"run_type": "official_US"}, "美股正式收盤"))
+          # 訊號日誌：美股收盤掃描後
+          if tw_tue_sat and hm == "08:00":
+              tasks.append(("signal-journal.yml", {}, "訊號日誌（美股收盤後）"))
 
           # 美股盤中：美東 週一～週五 09:30～15:30 每小時（夏令／冬令自動切換）
           if ny_weekday and n.minute == 30 and 9 <= n.hour <= 15:
