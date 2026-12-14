@@ -2,15 +2,15 @@
   "version": "market-pulse-v0.6.3-beta",
   "status": "ok",
   "experimental": true,
-  "generated_at": "2026-12-14T07:15:59.986303+08:00",
+  "generated_at": "2026-12-14T18:45:33.536619+08:00",
   "target_date": "2026-12-14",
   "data_cutoff": "07:00 Asia/Taipei",
-  "score": 90.4,
+  "score": 89.0,
   "state": "偏多",
   "emoji": "🟢",
-  "predicted_tw_close_ret": 1.974,
+  "predicted_tw_close_ret": 1.844,
   "consistency": "高",
-  "reason": "台指夜盤偏多、費半偏多、Nasdaq偏多",
+  "reason": "台指夜盤偏多、費半偏多、Brent偏空",
   "signals": {
     "tx_night": {
       "value": 2.13,
@@ -42,16 +42,16 @@
       "source": "Yahoo Finance (history-aligned cutoff)"
     },
     "brent": {
-      "value": -2.0408113672853,
-      "date": "2026-12-13",
-      "close": 83.04000091552734,
+      "value": -5.999116925927616,
+      "date": "2026-12-11",
+      "close": 84.7699966430664,
       "unit": "percent",
       "source": "Yahoo Finance (history-aligned cutoff)"
     },
     "usdtwd": {
-      "value": 0.022400952571643984,
-      "date": "2026-12-13",
-      "close": 33.04399871826172,
+      "value": 0.11393574236835402,
+      "date": "2026-12-11",
+      "close": 33.036598205566406,
       "unit": "percent",
       "source": "Yahoo Finance (history-aligned cutoff)"
     }
@@ -65,8 +65,8 @@
     "nasdaq": 0.0933,
     "sox": 0.433,
     "us10y": 0.0035,
-    "brent": -0.0644,
-    "usdtwd": -0.0017,
+    "brent": -0.1856,
+    "usdtwd": -0.0105,
     "tx_tech_divergence": -0.0712,
     "oil_yield_shock": 0.0124
   },
