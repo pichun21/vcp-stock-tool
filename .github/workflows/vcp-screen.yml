@@ -113,6 +113,13 @@ jobs:
             python scanner.py --market "${{ steps.target.outputs.market }}" --snapshot "${{ steps.target.outputs.snapshot }}"
           fi
 
+      # 均線雷達「今日突破」盤後版（正式收盤價），給看盤小螢幕收盤後讀取
+      - name: Build MA break list (official close)
+        if: ${{ steps.target.outputs.snapshot == 'official' && steps.target.outputs.market == 'TW' }}
+        continue-on-error: true
+        run: |
+          if [ -f data/ma_closes_TW.json ]; then python tools/ma_breaks_tw.py --official --output data/ma_breaks_TW_close.json; fi
+
       - name: Update Market Breadth + Market Structure (official TW only)
         if: ${{ (steps.target.outputs.snapshot == 'official' && steps.target.outputs.market == 'TW') || (github.event_name == 'workflow_dispatch' && inputs.run_type == 'both') }}
         run: |
@@ -131,6 +138,7 @@ jobs:
           git add screening.json tdcc_whales.json data/market_breadth_latest.json data/market_breadth_history.csv data/market_structure_latest.json
           # 均線雷達用的歷史收盤檔（只有正式收盤掃描才會產生；不存在時略過，避免 git add 因找不到檔案而失敗）
           for f in data/ma_closes_*.json; do [ -f "$f" ] && git add "$f"; done
+          if [ -f data/ma_breaks_TW_close.json ]; then git add data/ma_breaks_TW_close.json; fi
           if git diff --cached --quiet; then
             echo "No change."
           else

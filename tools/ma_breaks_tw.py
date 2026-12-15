@@ -2,7 +2,9 @@
 計算規則與網站 ma-radar.js 的 calc()（MA 模式）完全相同：
   突破＝昨收在均線下方（含等於）、現價在均線上方（K 棒今天穿過去）
 預設均線 MA20／MA60／MA240、近 20 日平均成交值 ≥ 3000 萬（同網站預設）。
-給看盤小螢幕等外部裝置直接讀取，網站本身不使用這個檔。"""
+給看盤小螢幕等外部裝置直接讀取，網站本身不使用這個檔。
+--official：盤後模式，只用正式收盤價（最後一根＝今天收盤、前一根＝昨收），不讀盤中行情；
+            由晚上的正式收盤掃描產生 data/ma_breaks_TW_close.json。"""
 import argparse, json, datetime
 
 def prev_weekday(ds):
@@ -23,6 +25,7 @@ def main():
     ap.add_argument('--output', default='data/ma_breaks_TW.json')
     ap.add_argument('--periods', default='20,60,240')
     ap.add_argument('--min-av', type=float, default=3000)
+    ap.add_argument('--official', action='store_true')
     a = ap.parse_args()
     periods = [int(x) for x in a.periods.split(',')]
 
@@ -30,6 +33,8 @@ def main():
     cdate = closes.get('data_date', '')
     qmap, qtime = {}, ''
     try:
+        if a.official:
+            raise RuntimeError('official mode: no intraday quotes')
         q = json.load(open(a.quotes, encoding='utf-8'))
         qdate = (q.get('data_dates') or [''])[-1]
         qtime = q.get('latest_quote_time') or ''
@@ -41,6 +46,8 @@ def main():
     except Exception:
         pass
     try:  # 雷達行情檔補缺
+        if a.official:
+            raise RuntimeError('official mode')
         r = json.load(open(a.radar, encoding='utf-8'))
         for sym, v in (r.get('quotes') or {}).items():
             if v and (sym not in qmap or qmap[sym].get('price') is None):
@@ -85,7 +92,9 @@ def main():
             out.append({'c': sym, 'n': it.get('name', ''), 'p': price, 'pct': round((price / prev - 1) * 100, 2) if prev else 0,
                         'ma': broke, 'ind': it.get('ind', '')})
     out.sort(key=lambda x: -x['pct'])
-    res = {'version': 1, 'market': 'TW', 'rule': 'MA break: prev close <= MA and price > MA (same as ma-radar.js)',
+    if a.official:
+        qtime = '收盤'
+    res = {'version': 1, 'market': 'TW', 'mode': 'official' if a.official else 'intraday', 'rule': 'MA break: prev close <= MA and price > MA (same as ma-radar.js)',
            'periods': periods, 'min_av': a.min_av, 'quote_time': qtime[:5], 'closes_date': cdate,
            'generated_at': datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).strftime('%Y-%m-%d %H:%M:%S'), 'count': len(out), 'list': out}
     json.dump(res, open(a.output, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
