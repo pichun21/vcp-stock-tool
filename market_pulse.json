@@ -2,73 +2,73 @@
   "version": "market-pulse-v0.6.3-beta",
   "status": "ok",
   "experimental": true,
-  "generated_at": "2026-12-22T11:56:39.888076+08:00",
-  "target_date": "2026-12-22",
+  "generated_at": "2026-12-23T07:16:12.271827+08:00",
+  "target_date": "2026-12-23",
   "data_cutoff": "07:00 Asia/Taipei",
-  "score": 47.7,
-  "state": "中性",
-  "emoji": "🟡",
-  "predicted_tw_close_ret": -0.083,
-  "consistency": "中",
-  "reason": "費半偏空、台指夜盤偏空、Brent偏空",
+  "score": 27.2,
+  "state": "偏空",
+  "emoji": "🔴",
+  "predicted_tw_close_ret": -0.87,
+  "consistency": "高",
+  "reason": "台指夜盤偏空、費半偏空、台股相對科技股偏多",
   "signals": {
     "tx_night": {
-      "value": -0.03,
-      "date": "2026-12-22",
+      "value": -0.86,
+      "date": "2026-12-23",
       "contract": "202701.0",
-      "last": 39880.0,
-      "volume": 24099.0,
+      "last": 38592.0,
+      "volume": 32342.0,
       "source": "TAIFEX official after-hours"
     },
     "nasdaq": {
-      "value": 0.5187342635984082,
-      "date": "2026-12-21",
-      "close": 25017.283203125,
+      "value": -1.0844457740809887,
+      "date": "2026-12-22",
+      "close": 24745.98046875,
       "unit": "percent",
       "source": "Yahoo Finance (history-aligned cutoff)"
     },
     "sox": {
-      "value": -0.6748202618699239,
-      "date": "2026-12-21",
-      "close": 10125.6162109375,
+      "value": -4.572414787481671,
+      "date": "2026-12-22",
+      "close": 9662.634765625,
       "unit": "percent",
       "source": "Yahoo Finance (history-aligned cutoff)"
     },
     "us10y": {
-      "value": 3.099966049194336,
-      "date": "2026-12-21",
-      "close": 5.009999752044678,
+      "value": 0.09999275207519531,
+      "date": "2026-12-22",
+      "close": 5.011000156402588,
       "unit": "bp",
       "source": "Yahoo Finance (history-aligned cutoff)"
     },
     "brent": {
-      "value": -2.099532837289897,
-      "date": "2026-12-21",
-      "close": 88.12999725341797,
+      "value": 0.8387618707770272,
+      "date": "2026-12-22",
+      "close": 91.37000274658203,
       "unit": "percent",
       "source": "Yahoo Finance (history-aligned cutoff)"
     },
     "usdtwd": {
-      "value": 0.014809815461624964,
-      "date": "2026-12-21",
-      "close": 33.10380172729492,
+      "value": -0.06283732714693624,
+      "date": "2026-12-22",
+      "close": 33.08300018310547,
       "unit": "percent",
       "source": "Yahoo Finance (history-aligned cutoff)"
     }
   },
   "derived": {
-    "tx_tech_divergence": 0.048,
-    "oil_yield_shock": 0.0
+    "tx_tech_divergence": 1.9684,
+    "oil_yield_shock": 0.0839
   },
   "contributions": {
-    "tx_night": -0.0802,
-    "nasdaq": 0.0409,
-    "sox": -0.0883,
-    "us10y": -0.002,
-    "brent": -0.0662,
-    "usdtwd": -0.0009,
-    "tx_tech_divergence": 0.0119,
-    "oil_yield_shock": 0.0124
+    "tx_night": -0.6796,
+    "nasdaq": -0.107,
+    "sox": -0.5016,
+    "us10y": 0.0001,
+    "brent": 0.0237,
+    "usdtwd": 0.0065,
+    "tx_tech_divergence": 0.2864,
+    "oil_yield_shock": 0.0121
   },
   "model_trained_through": "2026-09-14",
   "errors": []
