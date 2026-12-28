@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 19:16",
+  "generated_at": "2026-12-28 22:02",
   "timezone": "Asia/Taipei",
   "new_feature_version": 2,
   "dual_snapshot_version": 1,
@@ -35,7 +35,7 @@
     "TW": {
       "data_date": "2026-12-28",
       "count": 70,
-      "scanned_at": "2026-12-28 17:42",
+      "scanned_at": "2026-12-28 22:02",
       "snapshot_type": "intraday"
     },
     "US": {
@@ -211872,7 +211872,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 1.247,
+      "atr20_to_60": 1.2355,
       "contractions": [
         1.2315,
         12.6238,
@@ -211905,8 +211905,8 @@
       "squeeze_fire_dir": "bull",
       "squeeze_fire_prev_level": "medium",
       "squeeze_fire_prev_bars": 17,
-      "sqz_w_level": "weak",
-      "sqz_w_run": 2,
+      "sqz_w_level": "",
+      "sqz_w_run": 0,
       "sqz_w_fire_weeks": null,
       "sqz_w_fire": false,
       "sqz_w_fire_dir": null,
@@ -213932,7 +213932,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 1.0692,
+      "atr20_to_60": 1.0717,
       "contractions": [
         15.4453,
         22.6087,
@@ -213977,7 +213977,7 @@
       "breakout_days": 0,
       "breakout_date": "2026-12-28",
       "breakout_return_pct": 0.76,
-      "breakout_high_pct": 1.3,
+      "breakout_high_pct": 1.63,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -218283,6 +218283,5 @@
       "is_new": false,
       "new_reason": ""
     }
-  ],
-  "benchmark_refreshed_at": "2026-12-28 19:16"
+  ]
 }
