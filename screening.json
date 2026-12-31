@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 11:33",
+  "generated_at": "2026-12-31 11:44",
   "timezone": "Asia/Taipei",
   "new_feature_version": 2,
   "dual_snapshot_version": 1,
@@ -7,7 +7,7 @@
     "US": {
       "data_date": "2026-12-30",
       "count": 200,
-      "scanned_at": "2026-12-31 07:14",
+      "scanned_at": "2026-12-31 11:44",
       "snapshot_type": "official"
     },
     "TW": {
@@ -21,7 +21,7 @@
     "US": {
       "data_date": "2026-12-30",
       "count": 200,
-      "scanned_at": "2026-12-31 07:14",
+      "scanned_at": "2026-12-31 11:44",
       "snapshot_type": "official"
     },
     "TW": {
@@ -162,9 +162,9 @@
       "index": "加權指數",
       "ticker": "^TWII",
       "ma_days": 50,
-      "close": 38912.05,
-      "ma": 40702.08,
-      "dist_pct": -4.4,
+      "close": 38904.24,
+      "ma": 40701.93,
+      "dist_pct": -4.42,
       "above": false,
       "as_of": "2026-12-31"
     },
@@ -39868,7 +39868,7 @@
         "data_date": "2026-12-30",
         "name": "Allegion",
         "source": "VCPulse scanner",
-        "rs_rating": 79,
+        "rs_rating": 78,
         "tt_count": 6,
         "tt_fail": [
           5
@@ -39977,7 +39977,7 @@
         "data_date": "2026-12-30",
         "name": "Ameren",
         "source": "VCPulse scanner",
-        "rs_rating": 56,
+        "rs_rating": 55,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -40310,7 +40310,7 @@
         "data_date": "2026-12-30",
         "name": "AT&T",
         "source": "VCPulse scanner",
-        "rs_rating": 48,
+        "rs_rating": 47,
         "tt_count": 3,
         "tt_fail": [
           2,
@@ -40342,7 +40342,7 @@
         "data_date": "2026-12-30",
         "name": "Autodesk",
         "source": "VCPulse scanner",
-        "rs_rating": 42,
+        "rs_rating": 41,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -40590,7 +40590,7 @@
         "data_date": "2026-12-30",
         "name": "Boeing",
         "source": "VCPulse scanner",
-        "rs_rating": 20,
+        "rs_rating": 19,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -40658,7 +40658,7 @@
         "data_date": "2026-12-30",
         "name": "Broadcom",
         "source": "VCPulse scanner",
-        "rs_rating": 71,
+        "rs_rating": 70,
         "tt_count": 5,
         "tt_fail": [
           2,
@@ -40755,7 +40755,7 @@
         "data_date": "2026-12-30",
         "name": "Cadence Design Systems",
         "source": "VCPulse scanner",
-        "rs_rating": 25,
+        "rs_rating": 24,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -40786,7 +40786,7 @@
         "data_date": "2026-12-30",
         "name": "Capital One",
         "source": "VCPulse scanner",
-        "rs_rating": 23,
+        "rs_rating": 22,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -40858,24 +40858,6 @@
         "tt_fail": [
           2,
           4
-        ]
-      },
-      "CAT": {
-        "price": 574.12,
-        "prev_close": 584.0,
-        "data_date": "2026-12-30",
-        "name": "Caterpillar Inc.",
-        "source": "VCPulse scanner",
-        "rs_rating": 16,
-        "tt_count": 0,
-        "tt_fail": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7
         ]
       },
       "CBOE": {
@@ -41029,7 +41011,7 @@
         "data_date": "2026-12-30",
         "name": "Chevron Corporation",
         "source": "VCPulse scanner",
-        "rs_rating": 73,
+        "rs_rating": 72,
         "tt_count": 6,
         "tt_fail": [
           5
@@ -41117,6 +41099,16 @@
           5,
           6
         ]
+      },
+      "CTAS": {
+        "price": 228.95,
+        "prev_close": 231.82,
+        "data_date": "2026-12-30",
+        "name": "Cintas",
+        "source": "VCPulse scanner",
+        "rs_rating": 81,
+        "tt_count": 7,
+        "tt_fail": []
       },
       "CSCO": {
         "price": 137.38,
@@ -41212,7 +41204,7 @@
         "data_date": "2026-12-30",
         "name": "Coca-Cola Company (The)",
         "source": "VCPulse scanner",
-        "rs_rating": 76,
+        "rs_rating": 75,
         "tt_count": 6,
         "tt_fail": [
           5
@@ -41325,7 +41317,7 @@
         "data_date": "2026-12-30",
         "name": "Consolidated Edison",
         "source": "VCPulse scanner",
-        "rs_rating": 66,
+        "rs_rating": 65,
         "tt_count": 5,
         "tt_fail": [
           5,
@@ -42068,7 +42060,7 @@
         "data_date": "2026-12-30",
         "name": "Equinix",
         "source": "VCPulse scanner",
-        "rs_rating": 69,
+        "rs_rating": 68,
         "tt_count": 5,
         "tt_fail": [
           2,
@@ -43494,7 +43486,7 @@
         "data_date": "2026-12-30",
         "name": "KKR & Co.",
         "source": "VCPulse scanner",
-        "rs_rating": 39,
+        "rs_rating": 38,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -43852,7 +43844,7 @@
         "data_date": "2026-12-30",
         "name": "Martin Marietta Materials",
         "source": "VCPulse scanner",
-        "rs_rating": 54,
+        "rs_rating": 53,
         "tt_count": 3,
         "tt_fail": [
           2,
@@ -43882,7 +43874,7 @@
         "data_date": "2026-12-30",
         "name": "Masco",
         "source": "VCPulse scanner",
-        "rs_rating": 70,
+        "rs_rating": 69,
         "tt_count": 6,
         "tt_fail": [
           5
@@ -43922,7 +43914,7 @@
         "data_date": "2026-12-30",
         "name": "McDonald's",
         "source": "VCPulse scanner",
-        "rs_rating": 63,
+        "rs_rating": 62,
         "tt_count": 4,
         "tt_fail": [
           2,
@@ -44241,7 +44233,7 @@
         "data_date": "2026-12-30",
         "name": "News Corp (Class A)",
         "source": "VCPulse scanner",
-        "rs_rating": 46,
+        "rs_rating": 45,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -44377,7 +44369,7 @@
         "data_date": "2026-12-30",
         "name": "Norwegian Cruise Line Holdings",
         "source": "VCPulse scanner",
-        "rs_rating": 52,
+        "rs_rating": 51,
         "tt_count": 2,
         "tt_fail": [
           2,
@@ -44506,7 +44498,7 @@
         "data_date": "2026-12-30",
         "name": "Old Dominion",
         "source": "VCPulse scanner",
-        "rs_rating": 40,
+        "rs_rating": 39,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -44615,7 +44607,7 @@
         "data_date": "2026-12-30",
         "name": "Packaging Corporation of America",
         "source": "VCPulse scanner",
-        "rs_rating": 55,
+        "rs_rating": 54,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -44704,7 +44696,7 @@
         "data_date": "2026-12-30",
         "name": "PepsiCo",
         "source": "VCPulse scanner",
-        "rs_rating": 50,
+        "rs_rating": 49,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -45029,7 +45021,7 @@
         "data_date": "2026-12-30",
         "name": "Raymond James Financial",
         "source": "VCPulse scanner",
-        "rs_rating": 44,
+        "rs_rating": 43,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -45077,7 +45069,7 @@
         "data_date": "2026-12-30",
         "name": "Regency Centers",
         "source": "VCPulse scanner",
-        "rs_rating": 47,
+        "rs_rating": 46,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -45340,7 +45332,7 @@
         "data_date": "2026-12-30",
         "name": "Schlumberger",
         "source": "VCPulse scanner",
-        "rs_rating": 53,
+        "rs_rating": 52,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -45499,7 +45491,7 @@
         "data_date": "2026-12-30",
         "name": "Snap-on",
         "source": "VCPulse scanner",
-        "rs_rating": 41,
+        "rs_rating": 40,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -45832,7 +45824,7 @@
         "data_date": "2026-12-30",
         "name": "Tesla, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 49,
+        "rs_rating": 48,
         "tt_count": 4,
         "tt_fail": [
           2,
@@ -45903,7 +45895,7 @@
         "data_date": "2026-12-30",
         "name": "TJX Companies",
         "source": "VCPulse scanner",
-        "rs_rating": 43,
+        "rs_rating": 42,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -46357,7 +46349,7 @@
         "data_date": "2026-12-30",
         "name": "Vivmark Residential",
         "source": "VCPulse scanner",
-        "rs_rating": 61,
+        "rs_rating": 60,
         "tt_count": 5,
         "tt_fail": [
           4,
@@ -46664,7 +46656,7 @@
         "data_date": "2026-12-30",
         "name": "Yum! Brands",
         "source": "VCPulse scanner",
-        "rs_rating": 68,
+        "rs_rating": 67,
         "tt_count": 5,
         "tt_fail": [
           2,
@@ -47352,7 +47344,7 @@
         "data_date": "2026-12-30",
         "name": "FirstCash Holdings, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 32,
+        "rs_rating": 31,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -47730,7 +47722,7 @@
         "data_date": "2026-12-30",
         "name": "Southwest Gas Holdings, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 45,
+        "rs_rating": 44,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -47775,7 +47767,7 @@
         "data_date": "2026-12-30",
         "name": "OUTFRONT Media Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 81,
+        "rs_rating": 80,
         "tt_count": 7,
         "tt_fail": []
       },
@@ -47790,7 +47782,7 @@
         "tt_fail": []
       },
       "VLY": {
-        "price": 12.045,
+        "price": 12.05,
         "prev_close": 12.23,
         "data_date": "2026-12-30",
         "name": "Valley National Bancorp",
@@ -47959,7 +47951,7 @@
         "data_date": "2026-12-30",
         "name": "Vse Corp",
         "source": "VCPulse scanner",
-        "rs_rating": 60,
+        "rs_rating": 59,
         "tt_count": 5,
         "tt_fail": [
           3,
@@ -47972,7 +47964,7 @@
         "data_date": "2026-12-30",
         "name": "Novanta Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 57,
+        "rs_rating": 56,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -48164,7 +48156,7 @@
         "data_date": "2026-12-30",
         "name": "Glacier Bancorp, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 26,
+        "rs_rating": 25,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -49067,7 +49059,7 @@
         "data_date": "2026-12-30",
         "name": "Axos Financial, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 31,
+        "rs_rating": 30,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -49118,7 +49110,7 @@
         "data_date": "2026-12-30",
         "name": "Tanger Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 59,
+        "rs_rating": 58,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -49174,7 +49166,7 @@
         "data_date": "2026-12-30",
         "name": "OPENLANE, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 64,
+        "rs_rating": 63,
         "tt_count": 5,
         "tt_fail": [
           1,
@@ -50686,7 +50678,7 @@
         "data_date": "2026-12-30",
         "name": "Kadant Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 38,
+        "rs_rating": 37,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -51014,7 +51006,7 @@
         "data_date": "2026-12-30",
         "name": "Immunovant, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 74,
+        "rs_rating": 73,
         "tt_count": 5,
         "tt_fail": [
           1,
@@ -51103,7 +51095,7 @@
         "data_date": "2026-12-30",
         "name": "Edgewise Therapeutics, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 77,
+        "rs_rating": 76,
         "tt_count": 5,
         "tt_fail": [
           1,
@@ -51785,7 +51777,7 @@
         "data_date": "2026-12-30",
         "name": "Lionsgate Studios Corp.",
         "source": "VCPulse scanner",
-        "rs_rating": 78,
+        "rs_rating": 77,
         "tt_count": 6,
         "tt_fail": [
           5
@@ -51964,12 +51956,12 @@
         ]
       },
       "SFNC": {
-        "price": 17.375,
+        "price": 17.38,
         "prev_close": 17.76,
         "data_date": "2026-12-30",
         "name": "Simmons First National Corp",
         "source": "VCPulse scanner",
-        "rs_rating": 22,
+        "rs_rating": 21,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -52092,7 +52084,7 @@
         ]
       },
       "PATK": {
-        "price": 78.245,
+        "price": 78.25,
         "prev_close": 80.77,
         "data_date": "2026-12-30",
         "name": "Patrick Industries Inc",
@@ -52749,7 +52741,7 @@
         "tt_fail": []
       },
       "NEOG": {
-        "price": 10.145,
+        "price": 10.15,
         "prev_close": 10.42,
         "data_date": "2026-12-30",
         "name": "Neogen Corp",
@@ -52768,7 +52760,7 @@
         "data_date": "2026-12-30",
         "name": "Acushnet Holdings Corp.",
         "source": "VCPulse scanner",
-        "rs_rating": 34,
+        "rs_rating": 33,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -53072,7 +53064,7 @@
         "data_date": "2026-12-30",
         "name": "Imax Corp",
         "source": "VCPulse scanner",
-        "rs_rating": 67,
+        "rs_rating": 66,
         "tt_count": 6,
         "tt_fail": [
           5
@@ -53287,7 +53279,7 @@
         "data_date": "2026-12-30",
         "name": "Calix, Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 35,
+        "rs_rating": 34,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -53500,7 +53492,7 @@
         "data_date": "2026-12-30",
         "name": "Ducommun Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 58,
+        "rs_rating": 57,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -53770,7 +53762,7 @@
         "data_date": "2026-12-30",
         "name": "Five9, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 75,
+        "rs_rating": 74,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -53828,7 +53820,7 @@
         "tt_fail": []
       },
       "CLMT": {
-        "price": 29.005,
+        "price": 29.01,
         "prev_close": 29.25,
         "data_date": "2026-12-30",
         "name": "Calumet, Inc.",
@@ -54153,7 +54145,7 @@
         "data_date": "2026-12-30",
         "name": "Quaker Chemical Corp",
         "source": "VCPulse scanner",
-        "rs_rating": 37,
+        "rs_rating": 36,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -54278,7 +54270,7 @@
         "data_date": "2026-12-30",
         "name": "Enterprise Financial Services Corp",
         "source": "VCPulse scanner",
-        "rs_rating": 30,
+        "rs_rating": 29,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -54530,7 +54522,7 @@
         "data_date": "2026-12-30",
         "name": "World Kinect Corp",
         "source": "VCPulse scanner",
-        "rs_rating": 80,
+        "rs_rating": 79,
         "tt_count": 6,
         "tt_fail": [
           5
@@ -54629,7 +54621,7 @@
         "data_date": "2026-12-30",
         "name": "Cohu Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 33,
+        "rs_rating": 32,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -54714,7 +54706,7 @@
         "data_date": "2026-12-30",
         "name": "Recursion Pharmaceuticals, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 18,
+        "rs_rating": 17,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -55436,7 +55428,7 @@
         "data_date": "2026-12-30",
         "name": "Sally Beauty Holdings, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 65,
+        "rs_rating": 64,
         "tt_count": 6,
         "tt_fail": [
           5
@@ -55901,7 +55893,7 @@
         "data_date": "2026-12-30",
         "name": "National Vision Holdings, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 36,
+        "rs_rating": 35,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -56622,7 +56614,7 @@
         "data_date": "2026-12-30",
         "name": "Mannkind Corp",
         "source": "VCPulse scanner",
-        "rs_rating": 72,
+        "rs_rating": 71,
         "tt_count": 6,
         "tt_fail": [
           7
@@ -57173,7 +57165,7 @@
         "data_date": "2026-12-30",
         "name": "Innovative Industrial Properties Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 24,
+        "rs_rating": 23,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -57254,7 +57246,7 @@
         "data_date": "2026-12-30",
         "name": "NCR Voyix Corp",
         "source": "VCPulse scanner",
-        "rs_rating": 62,
+        "rs_rating": 61,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -57396,7 +57388,7 @@
         "data_date": "2026-12-30",
         "name": "Allient Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 51,
+        "rs_rating": 50,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -58001,7 +57993,7 @@
         "data_date": "2026-12-30",
         "name": "United States Lime & Minerals Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 29,
+        "rs_rating": 28,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -58346,7 +58338,7 @@
         "data_date": "2026-12-30",
         "name": "Napco Security Technologies, Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 21,
+        "rs_rating": 20,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -59430,7 +59422,7 @@
         "data_date": "2026-12-30",
         "name": "Yelp Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 17,
+        "rs_rating": 16,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -60000,7 +59992,7 @@
         ]
       },
       "LINC": {
-        "price": 27.265,
+        "price": 27.27,
         "prev_close": 27.95,
         "data_date": "2026-12-30",
         "name": "Lincoln Educational Services Corp",
@@ -61094,7 +61086,7 @@
         "data_date": "2026-12-30",
         "name": "Under Armour, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 28,
+        "rs_rating": 27,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -63047,7 +63039,7 @@
         "data_date": "2026-12-30",
         "name": "Koppers Holdings Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 19,
+        "rs_rating": 18,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -64212,7 +64204,7 @@
         ]
       },
       "COFS": {
-        "price": 30.305,
+        "price": 30.31,
         "prev_close": 30.92,
         "data_date": "2026-12-30",
         "name": "Choiceone Financial Services Inc",
@@ -64428,7 +64420,7 @@
         "data_date": "2026-12-30",
         "name": "4D Molecular Therapeutics, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 27,
+        "rs_rating": 26,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -65049,7 +65041,7 @@
         "source": "VCPulse scanner"
       },
       "GEVO": {
-        "price": 1.715,
+        "price": 1.72,
         "prev_close": 1.71,
         "data_date": "2026-12-30",
         "name": "Gevo, Inc.",
@@ -65340,7 +65332,7 @@
         ]
       },
       "LXRX": {
-        "price": 1.585,
+        "price": 1.59,
         "prev_close": 1.72,
         "data_date": "2026-12-30",
         "name": "Lexicon Pharmaceuticals, Inc.",
@@ -65996,7 +65988,7 @@
         ]
       },
       "CZFS": {
-        "price": 71.725,
+        "price": 71.73,
         "prev_close": 72.44,
         "data_date": "2026-12-30",
         "name": "Citizens Financial Services Inc",
@@ -69303,7 +69295,7 @@
         ]
       },
       "BTBT": {
-        "price": 0.5242,
+        "price": 0.524,
         "prev_close": 0.573,
         "data_date": "2026-12-30",
         "name": "Bit Digital, Inc",
@@ -69855,7 +69847,7 @@
         ]
       },
       "REI": {
-        "price": 0.9304,
+        "price": 0.93,
         "prev_close": 0.94,
         "data_date": "2026-12-30",
         "name": "Ring Energy, Inc.",
@@ -70115,7 +70107,7 @@
         "source": "VCPulse scanner"
       },
       "ALLO": {
-        "price": 0.7055,
+        "price": 0.71,
         "prev_close": 0.71,
         "data_date": "2026-12-30",
         "name": "Allogene Therapeutics, Inc.",
@@ -70330,7 +70322,7 @@
         ]
       },
       "SWRD": {
-        "price": 2.435,
+        "price": 2.44,
         "prev_close": 2.65,
         "data_date": "2026-12-30",
         "name": "Stewards, Inc.",
@@ -71621,7 +71613,7 @@
         ]
       },
       "PALI": {
-        "price": 0.8969,
+        "price": 0.9,
         "prev_close": 0.93,
         "data_date": "2026-12-30",
         "name": "Palisade Bio, Inc.",
@@ -71655,7 +71647,7 @@
         ]
       },
       "CNDT": {
-        "price": 0.8595,
+        "price": 0.86,
         "prev_close": 0.93,
         "data_date": "2026-12-30",
         "name": "CONDUENT Inc",
@@ -71689,7 +71681,7 @@
         ]
       },
       "HTZ": {
-        "price": 0.9147,
+        "price": 0.915,
         "prev_close": 0.932,
         "data_date": "2026-12-30",
         "name": "Hertz Global Holdings, Inc",
@@ -71969,7 +71961,7 @@
         ]
       },
       "ABR": {
-        "price": 0.7787,
+        "price": 0.78,
         "prev_close": 0.79,
         "data_date": "2026-12-30",
         "name": "Arbor Realty Trust Inc",
@@ -72121,7 +72113,7 @@
         ]
       },
       "LCTX": {
-        "price": 0.7276,
+        "price": 0.73,
         "prev_close": 0.74,
         "data_date": "2026-12-30",
         "name": "Lineage Cell Therapeutics, Inc.",
@@ -72187,7 +72179,7 @@
         ]
       },
       "TE": {
-        "price": 0.5541,
+        "price": 0.554,
         "prev_close": 0.608,
         "data_date": "2026-12-30",
         "name": "T1 Energy Inc.",
@@ -72497,7 +72489,7 @@
         ]
       },
       "RR": {
-        "price": 0.6533,
+        "price": 0.653,
         "prev_close": 0.686,
         "data_date": "2026-12-30",
         "name": "Richtech Robotics Inc.",
@@ -72565,7 +72557,7 @@
         "tt_fail": []
       },
       "ORMP": {
-        "price": 3.365,
+        "price": 3.37,
         "prev_close": 3.42,
         "data_date": "2026-12-30",
         "name": "Oramed Pharmaceuticals Inc.",
@@ -72687,7 +72679,7 @@
         ]
       },
       "BLND": {
-        "price": 0.5817,
+        "price": 0.582,
         "prev_close": 0.6,
         "data_date": "2026-12-30",
         "name": "Blend Labs, Inc.",
@@ -72865,7 +72857,7 @@
         ]
       },
       "SOC": {
-        "price": 0.7559,
+        "price": 0.756,
         "prev_close": 0.688,
         "data_date": "2026-12-30",
         "name": "Sable Offshore Corp.",
@@ -72882,7 +72874,7 @@
         ]
       },
       "GPRO": {
-        "price": 0.7534,
+        "price": 0.753,
         "prev_close": 0.779,
         "data_date": "2026-12-30",
         "name": "GoPro, Inc.",
@@ -73310,7 +73302,7 @@
         ]
       },
       "ABAT": {
-        "price": 0.7758,
+        "price": 0.776,
         "prev_close": 0.772,
         "data_date": "2026-12-30",
         "name": "AMERICAN BATTERY TECHNOLOGY Co",
@@ -74195,7 +74187,7 @@
         ]
       },
       "CABA": {
-        "price": 0.3897,
+        "price": 0.39,
         "prev_close": 0.398,
         "data_date": "2026-12-30",
         "name": "Cabaletta Bio, Inc.",
@@ -74542,7 +74534,7 @@
         "tt_fail": []
       },
       "IHRT": {
-        "price": 0.4457,
+        "price": 0.446,
         "prev_close": 0.439,
         "data_date": "2026-12-30",
         "name": "iHeartMedia, Inc.",
@@ -74558,7 +74550,7 @@
         ]
       },
       "ZURA": {
-        "price": 0.9095,
+        "price": 0.91,
         "prev_close": 0.928,
         "data_date": "2026-12-30",
         "name": "Zura Bio Ltd",
@@ -74875,7 +74867,7 @@
         ]
       },
       "ZENA": {
-        "price": 0.3084,
+        "price": 0.308,
         "prev_close": 0.318,
         "data_date": "2026-12-30",
         "name": "ZenaTech, Inc.",
@@ -75010,7 +75002,7 @@
         ]
       },
       "PDSB": {
-        "price": 0.4145,
+        "price": 0.415,
         "prev_close": 0.422,
         "data_date": "2026-12-30",
         "name": "PDS Biotechnology Corp",
@@ -75043,7 +75035,7 @@
         ]
       },
       "MNTK": {
-        "price": 0.6713,
+        "price": 0.671,
         "prev_close": 0.703,
         "data_date": "2026-12-30",
         "name": "Montauk Renewables, Inc.",
@@ -151678,7 +151670,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 20226549.0,
+      "avg_value_20d": 20226786.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 90,
@@ -151771,7 +151763,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 21163485.0,
+      "avg_value_20d": 21173185.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 79,
@@ -151864,7 +151856,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 744201751.0,
+      "avg_value_20d": 744218896.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 62,
@@ -151902,7 +151894,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.8926,
+      "atr20_to_60": 0.8927,
       "contractions": [
         7.383,
         5.5653,
@@ -151958,7 +151950,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 24694097.0,
+      "avg_value_20d": 24897853.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 91,
@@ -151994,7 +151986,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 1.0085,
+      "atr20_to_60": 1.009,
       "contractions": [
         17.7585,
         2.8845,
@@ -152039,7 +152031,7 @@
       "breakout_days": 0,
       "breakout_date": "2026-12-30",
       "breakout_return_pct": 0.0,
-      "breakout_high_pct": 1.22,
+      "breakout_high_pct": 1.27,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -152049,7 +152041,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 32908109.0,
+      "avg_value_20d": 32941441.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 80,
@@ -152139,7 +152131,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 352561435.0,
+      "avg_value_20d": 352561517.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 77,
@@ -152175,7 +152167,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.7002,
+      "atr20_to_60": 0.7015,
       "contractions": [
         0.7569,
         0.7377,
@@ -152220,7 +152212,7 @@
       "breakout_days": 2,
       "breakout_date": "2026-12-28",
       "breakout_return_pct": 0.1,
-      "breakout_high_pct": 0.14,
+      "breakout_high_pct": 0.15,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -152230,7 +152222,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 234248741.0,
+      "avg_value_20d": 234248465.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 89,
@@ -152266,7 +152258,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.944,
+      "atr20_to_60": 0.9442,
       "contractions": [
         10.8781,
         7.1453,
@@ -152311,7 +152303,7 @@
       "breakout_days": 0,
       "breakout_date": "2026-12-30",
       "breakout_return_pct": 0.16,
-      "breakout_high_pct": 0.25,
+      "breakout_high_pct": 0.26,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -152322,7 +152314,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 414549808.0,
+      "avg_value_20d": 414635562.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 63,
@@ -152418,7 +152410,7 @@
         "Squeeze 剛爆發（前 4 日一般壓縮）"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 112755907.0,
+      "avg_value_20d": 112756957.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 60,
@@ -152515,10 +152507,10 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 1071900487.0,
+      "avg_value_20d": 1071902090.0,
       "industry": "",
       "split_adjusted": false,
-      "rs_rating": 63,
+      "rs_rating": 62,
       "rs_universe": 1569,
       "tt_count": 4,
       "tt_fail": [
@@ -152555,7 +152547,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.8157,
+      "atr20_to_60": 0.8229,
       "contractions": [
         16.2512,
         6.4478,
@@ -152600,7 +152592,7 @@
       "breakout_days": 1,
       "breakout_date": "2026-12-29",
       "breakout_return_pct": 0.49,
-      "breakout_high_pct": 2.02,
+      "breakout_high_pct": 2.03,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -152609,7 +152601,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 52669045.0,
+      "avg_value_20d": 52668923.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 77,
@@ -152700,7 +152692,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 399707108.0,
+      "avg_value_20d": 400049824.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 74,
@@ -152792,7 +152784,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 65627828.0,
+      "avg_value_20d": 65627053.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 65,
@@ -152889,7 +152881,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 2279318219.0,
+      "avg_value_20d": 2279448978.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 99,
@@ -152925,7 +152917,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.8364,
+      "atr20_to_60": 0.8371,
       "contractions": [
         1.3753,
         7.2281,
@@ -152970,7 +152962,7 @@
       "breakout_days": 2,
       "breakout_date": "2026-12-28",
       "breakout_return_pct": 0.62,
-      "breakout_high_pct": 2.09,
+      "breakout_high_pct": 2.15,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -152979,7 +152971,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 72370325.0,
+      "avg_value_20d": 72443219.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 95,
@@ -153071,7 +153063,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 217550456.0,
+      "avg_value_20d": 217766431.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 92,
@@ -153162,7 +153154,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 14243980.0,
+      "avg_value_20d": 14245245.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 85,
@@ -153253,7 +153245,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 574020443.0,
+      "avg_value_20d": 574092659.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 78,
@@ -153348,7 +153340,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 45953522.0,
+      "avg_value_20d": 46132991.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 97,
@@ -153440,7 +153432,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 38409574.0,
+      "avg_value_20d": 38409512.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 90,
@@ -153568,7 +153560,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.8129,
+      "atr20_to_60": 0.8131,
       "contractions": [
         23.1658,
         16.7691,
@@ -153613,7 +153605,7 @@
       "breakout_days": 1,
       "breakout_date": "2026-12-29",
       "breakout_return_pct": 2.29,
-      "breakout_high_pct": 3.85,
+      "breakout_high_pct": 3.86,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -153623,7 +153615,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 3431970293.0,
+      "avg_value_20d": 3434036395.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 87,
@@ -153659,7 +153651,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 1.1387,
+      "atr20_to_60": 1.1382,
       "contractions": [
         10.352,
         8.7234,
@@ -153713,7 +153705,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 14056475.0,
+      "avg_value_20d": 14076318.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 96,
@@ -153806,7 +153798,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 258473612.0,
+      "avg_value_20d": 258474280.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 88,
@@ -153898,7 +153890,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 10536299.0,
+      "avg_value_20d": 10536403.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 88,
@@ -153988,7 +153980,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 25957270.0,
+      "avg_value_20d": 26159186.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 88,
@@ -154080,7 +154072,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 229048597.0,
+      "avg_value_20d": 229052228.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 92,
@@ -154116,7 +154108,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.897,
+      "atr20_to_60": 0.8968,
       "contractions": [
         13.3885,
         18.3413,
@@ -154170,7 +154162,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 84972353.0,
+      "avg_value_20d": 84973098.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 91,
@@ -154206,7 +154198,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.8408,
+      "atr20_to_60": 0.8421,
       "contractions": [
         19.7653,
         12.4488,
@@ -154251,7 +154243,7 @@
       "breakout_days": 2,
       "breakout_date": "2026-12-28",
       "breakout_return_pct": 6.3,
-      "breakout_high_pct": 8.18,
+      "breakout_high_pct": 8.2,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -154260,7 +154252,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 10669047.0,
+      "avg_value_20d": 10670209.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 91,
@@ -154353,7 +154345,7 @@
         "突破後距 Pivot 超過 8%"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 788117953.0,
+      "avg_value_20d": 788367570.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 98,
@@ -154446,7 +154438,7 @@
         "突破後距 Pivot 超過 8%"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 45631874.0,
+      "avg_value_20d": 45774169.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 96,
@@ -154537,7 +154529,7 @@
         "Squeeze 剛爆發（前 14 日一般壓縮）"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 670421342.0,
+      "avg_value_20d": 671800418.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 87,
@@ -154627,7 +154619,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 783677756.0,
+      "avg_value_20d": 785455888.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 68,
@@ -154667,7 +154659,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.8117,
+      "atr20_to_60": 0.8121,
       "contractions": [
         7.9908,
         4.7225,
@@ -154712,7 +154704,7 @@
       "breakout_days": 1,
       "breakout_date": "2026-12-29",
       "breakout_return_pct": 0.15,
-      "breakout_high_pct": 0.62,
+      "breakout_high_pct": 0.65,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -154721,10 +154713,101 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 73845602.0,
+      "avg_value_20d": 74909633.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 77,
+      "rs_universe": 1569,
+      "tt_count": 7,
+      "tt_fail": [],
+      "is_new": false,
+      "new_reason": ""
+    },
+    {
+      "market": "US",
+      "symbol": "CTAS",
+      "name": "Cintas",
+      "exchange": "",
+      "score": 2,
+      "stop_price": 213.87,
+      "breakout_vol_ratio": 0.47,
+      "score_components": {
+        "trend": true,
+        "two_contractions": true,
+        "contracting": false,
+        "volume_dry": false,
+        "pivot_condition": false
+      },
+      "structure_quality_good": false,
+      "structure_quality_label": "",
+      "structure_quality_components": {
+        "trend": true,
+        "two_contractions": true,
+        "regression_contracting": false,
+        "volume_dry": false,
+        "atr20_to_60_le_1": true,
+        "pivot_valid": true,
+        "current_clear_trigger": false
+      },
+      "atr20_to_60": 0.9846,
+      "contractions": [
+        2.9123,
+        3.7799,
+        4.458,
+        3.3435
+      ],
+      "contraction_bars": [
+        2,
+        5,
+        4,
+        4
+      ],
+      "time_shrinking": false,
+      "last_tight": false,
+      "contracts": "-3% → -4% → -4% → -3%",
+      "pivot": 228.58,
+      "last": 228.95,
+      "distance": 0.16,
+      "change_pct": -1.24,
+      "volume_dry": false,
+      "type": "postbreakout",
+      "state": "🔵 突破後 D+2",
+      "squeeze_level": "weak",
+      "squeeze_state": "🩷 一般壓縮",
+      "momentum": "↘ 多方減弱",
+      "momentum_dir": "bull_down",
+      "squeeze_run_days": 31,
+      "squeeze_fire_days": null,
+      "squeeze_fire": false,
+      "squeeze_fire_dir": null,
+      "squeeze_fire_prev_level": "",
+      "squeeze_fire_prev_bars": 0,
+      "sqz_w_level": "",
+      "sqz_w_run": 0,
+      "sqz_w_fire_weeks": null,
+      "sqz_w_fire": false,
+      "sqz_w_fire_dir": null,
+      "sqz_w_prev_level": "",
+      "sqz_w_prev_bars": 0,
+      "sqz_w_partial": true,
+      "combo": false,
+      "breakout_days": 2,
+      "breakout_date": "2026-12-28",
+      "breakout_return_pct": 0.16,
+      "breakout_high_pct": 1.49,
+      "holding_pivot": true,
+      "pulse_signal": "wait",
+      "pulse_label": "⏳ 等待",
+      "pulse_points": 2.5,
+      "pulse_reasons": [
+        "突破後仍守 Pivot",
+        "一般壓縮"
+      ],
+      "data_date": "2026-12-30",
+      "avg_value_20d": 476322687.0,
+      "industry": "",
+      "split_adjusted": false,
+      "rs_rating": 81,
       "rs_universe": 1569,
       "tt_count": 7,
       "tt_fail": [],
@@ -154812,7 +154895,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 556815173.0,
+      "avg_value_20d": 556814751.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 80,
@@ -154906,7 +154989,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 2635822059.0,
+      "avg_value_20d": 2636375198.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 95,
@@ -154996,7 +155079,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 19251273.0,
+      "avg_value_20d": 19251289.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 83,
@@ -155086,7 +155169,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 16434990.0,
+      "avg_value_20d": 16435001.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 97,
@@ -155177,7 +155260,7 @@
         "週線 Squeeze 爆發"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 25904384.0,
+      "avg_value_20d": 25993926.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 82,
@@ -155194,7 +155277,7 @@
       "exchange": "",
       "score": 2,
       "stop_price": 352.21,
-      "breakout_vol_ratio": 0.9,
+      "breakout_vol_ratio": 1.04,
       "score_components": {
         "trend": true,
         "two_contractions": true,
@@ -155213,7 +155296,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.8604,
+      "atr20_to_60": 0.8605,
       "contractions": [
         9.2694,
         5.4579,
@@ -155268,7 +155351,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 389665204.0,
+      "avg_value_20d": 392732506.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 68,
@@ -155360,7 +155443,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 21033779.0,
+      "avg_value_20d": 21033784.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 4,
@@ -155459,7 +155542,7 @@
         "Squeeze 剛爆發（前 25 日中度壓縮）"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 44037345.0,
+      "avg_value_20d": 44055277.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 95,
@@ -155549,7 +155632,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 14594679.0,
+      "avg_value_20d": 14594658.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 45,
@@ -155647,7 +155730,7 @@
         "週線 Squeeze 爆發"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 487667119.0,
+      "avg_value_20d": 487666717.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 76,
@@ -155685,7 +155768,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.8432,
+      "atr20_to_60": 0.8437,
       "contractions": [
         2.2348,
         0.9976,
@@ -155730,7 +155813,7 @@
       "breakout_days": 1,
       "breakout_date": "2026-12-29",
       "breakout_return_pct": 0.67,
-      "breakout_high_pct": 0.87,
+      "breakout_high_pct": 0.88,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -155740,7 +155823,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 233274628.0,
+      "avg_value_20d": 233274764.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 86,
@@ -155830,7 +155913,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 369170566.0,
+      "avg_value_20d": 370051923.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 86,
@@ -155921,7 +156004,7 @@
         "Squeeze 剛爆發（前 15 日一般壓縮）"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 38874490.0,
+      "avg_value_20d": 38874856.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 94,
@@ -155957,7 +156040,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.9611,
+      "atr20_to_60": 0.9612,
       "contractions": [
         5.9393,
         2.6519,
@@ -156012,7 +156095,7 @@
         "Squeeze 剛爆發（前 5 日一般壓縮）"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 534733940.0,
+      "avg_value_20d": 534967301.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 88,
@@ -156102,7 +156185,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 363127560.0,
+      "avg_value_20d": 363130591.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 89,
@@ -156192,7 +156275,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 12415846.0,
+      "avg_value_20d": 12416029.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 92,
@@ -156228,7 +156311,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 1.1531,
+      "atr20_to_60": 1.1533,
       "contractions": [
         6.3188,
         13.2591,
@@ -156273,7 +156356,7 @@
       "breakout_days": 0,
       "breakout_date": "2026-12-30",
       "breakout_return_pct": 1.1,
-      "breakout_high_pct": 2.08,
+      "breakout_high_pct": 2.11,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -156284,7 +156367,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 30566285.0,
+      "avg_value_20d": 30566304.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 94,
@@ -156375,7 +156458,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 281483337.0,
+      "avg_value_20d": 281483176.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 84,
@@ -156466,7 +156549,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 11606053.0,
+      "avg_value_20d": 11608358.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 92,
@@ -156560,7 +156643,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 65749579.0,
+      "avg_value_20d": 65750653.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 16,
@@ -156656,7 +156739,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 12747598.0,
+      "avg_value_20d": 12748524.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 99,
@@ -156692,7 +156775,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.9628,
+      "atr20_to_60": 0.963,
       "contractions": [
         14.5479,
         12.965,
@@ -156737,7 +156820,7 @@
       "breakout_days": 2,
       "breakout_date": "2026-12-28",
       "breakout_return_pct": 1.81,
-      "breakout_high_pct": 3.6,
+      "breakout_high_pct": 3.62,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -156747,7 +156830,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 89663450.0,
+      "avg_value_20d": 89663831.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 95,
@@ -156783,7 +156866,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.9862,
+      "atr20_to_60": 0.9868,
       "contractions": [
         1.9185,
         4.1526,
@@ -156839,7 +156922,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 59674464.0,
+      "avg_value_20d": 59809630.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 89,
@@ -156875,7 +156958,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.757,
+      "atr20_to_60": 0.7572,
       "contractions": [
         43.8071,
         8.1112,
@@ -156920,7 +157003,7 @@
       "breakout_days": 0,
       "breakout_date": "2026-12-30",
       "breakout_return_pct": 2.36,
-      "breakout_high_pct": 5.57,
+      "breakout_high_pct": 5.6,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -156931,7 +157014,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 79330599.0,
+      "avg_value_20d": 79332841.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 71,
@@ -157029,7 +157112,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 24876223.0,
+      "avg_value_20d": 24876277.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 84,
@@ -157120,7 +157203,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 25290923.0,
+      "avg_value_20d": 25290861.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 75,
@@ -157214,7 +157297,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 3649800383.0,
+      "avg_value_20d": 3653439776.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 97,
@@ -157250,7 +157333,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 1.3213,
+      "atr20_to_60": 1.3216,
       "contractions": [
         9.7669,
         5.3803,
@@ -157295,7 +157378,7 @@
       "breakout_days": 1,
       "breakout_date": "2026-12-29",
       "breakout_return_pct": 5.77,
-      "breakout_high_pct": 7.79,
+      "breakout_high_pct": 7.83,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -157305,7 +157388,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 91348189.0,
+      "avg_value_20d": 91352252.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 97,
@@ -157396,7 +157479,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 54768953.0,
+      "avg_value_20d": 54769045.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 96,
@@ -157486,7 +157569,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 77163233.0,
+      "avg_value_20d": 77175754.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 92,
@@ -157522,7 +157605,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 1.3135,
+      "atr20_to_60": 1.3137,
       "contractions": [
         13.3909,
         19.0517,
@@ -157576,7 +157659,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 16158169.0,
+      "avg_value_20d": 16159830.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 99,
@@ -157666,7 +157749,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 40374382.0,
+      "avg_value_20d": 40374818.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 92,
@@ -157758,7 +157841,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 128092520.0,
+      "avg_value_20d": 128096547.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 94,
@@ -157850,7 +157933,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 16933589.0,
+      "avg_value_20d": 16934582.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 98,
@@ -157943,7 +158026,7 @@
         "突破後距 Pivot 超過 8%"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 186608308.0,
+      "avg_value_20d": 186610426.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 98,
@@ -158036,7 +158119,7 @@
         "突破後距 Pivot 超過 8%"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 48582609.0,
+      "avg_value_20d": 48586808.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 99,
@@ -158072,7 +158155,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.7993,
+      "atr20_to_60": 0.7998,
       "contractions": [
         18.3751,
         7.3149,
@@ -158126,7 +158209,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 12347275.0,
+      "avg_value_20d": 12347284.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 65,
@@ -158219,7 +158302,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 16454206.0,
+      "avg_value_20d": 16454228.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 18,
@@ -158315,7 +158398,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 575643800.0,
+      "avg_value_20d": 575645616.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 87,
@@ -158407,7 +158490,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 35836510.0,
+      "avg_value_20d": 35836678.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 61,
@@ -158449,7 +158532,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 1.1663,
+      "atr20_to_60": 1.1665,
       "contractions": [
         11.403,
         15.7389,
@@ -158494,7 +158577,7 @@
       "breakout_days": 1,
       "breakout_date": "2026-12-29",
       "breakout_return_pct": 3.11,
-      "breakout_high_pct": 5.08,
+      "breakout_high_pct": 5.1,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -158504,7 +158587,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 3813058629.0,
+      "avg_value_20d": 3813499976.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 91,
@@ -158596,7 +158679,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 35145856.0,
+      "avg_value_20d": 35161830.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 6,
@@ -158693,7 +158776,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 628092267.0,
+      "avg_value_20d": 628496744.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 77,
@@ -158787,7 +158870,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 1179937279.0,
+      "avg_value_20d": 1180095859.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 96,
@@ -158881,7 +158964,7 @@
         "突破後距 Pivot 超過 8%"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 33494952.0,
+      "avg_value_20d": 33519847.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 98,
@@ -158976,7 +159059,7 @@
         "突破後距 Pivot 超過 8%"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 21295923.0,
+      "avg_value_20d": 21296701.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 75,
@@ -159073,7 +159156,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 304290730.0,
+      "avg_value_20d": 304425878.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 95,
@@ -159165,7 +159248,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 287395595.0,
+      "avg_value_20d": 288035953.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 85,
@@ -159201,7 +159284,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.7166,
+      "atr20_to_60": 0.7175,
       "contractions": [
         31.7383,
         8.1853,
@@ -159256,7 +159339,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 269406103.0,
+      "avg_value_20d": 269406185.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 87,
@@ -159348,7 +159431,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 38371785.0,
+      "avg_value_20d": 38372192.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 90,
@@ -159384,7 +159467,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.7893,
+      "atr20_to_60": 0.789,
       "contractions": [
         22.2733,
         3.7368,
@@ -159440,7 +159523,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 20450607.0,
+      "avg_value_20d": 20450637.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 66,
@@ -159535,7 +159618,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 34048942.0,
+      "avg_value_20d": 34048855.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 95,
@@ -159626,7 +159709,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 13298175.0,
+      "avg_value_20d": 13298158.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 97,
@@ -159718,7 +159801,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 44895031.0,
+      "avg_value_20d": 44901386.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 93,
@@ -159754,7 +159837,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.9942,
+      "atr20_to_60": 0.9946,
       "contractions": [
         21.4269,
         19.3387,
@@ -159810,7 +159893,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 19961218.0,
+      "avg_value_20d": 19969836.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 79,
@@ -159904,7 +159987,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 14331762.0,
+      "avg_value_20d": 14331810.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 95,
@@ -159996,7 +160079,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 87071571.0,
+      "avg_value_20d": 87072612.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 96,
@@ -160032,7 +160115,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.449,
+      "atr20_to_60": 0.4491,
       "contractions": [
         5.914,
         2.0211,
@@ -160087,7 +160170,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 313538122.0,
+      "avg_value_20d": 313538109.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 85,
@@ -160123,7 +160206,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8318,
+      "atr20_to_60": 0.8321,
       "contractions": [
         5.3078,
         12.9829,
@@ -160178,7 +160261,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 381386389.0,
+      "avg_value_20d": 381386800.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 67,
@@ -160274,7 +160357,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 207533971.0,
+      "avg_value_20d": 207663364.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 71,
@@ -160369,7 +160452,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 123974348.0,
+      "avg_value_20d": 123974525.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 96,
@@ -160405,7 +160488,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8192,
+      "atr20_to_60": 0.8193,
       "contractions": [
         10.1402,
         4.646,
@@ -160461,7 +160544,7 @@
         "週線 Squeeze 爆發"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 1022300057.0,
+      "avg_value_20d": 1022307084.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 71,
@@ -160517,9 +160600,9 @@
       "last_tight": true,
       "contracts": "-21% → -14% → -6% → -2%",
       "pivot": 27.32,
-      "last": 27.26,
-      "distance": -0.2,
-      "change_pct": -2.45,
+      "last": 27.27,
+      "distance": -0.18,
+      "change_pct": -2.43,
       "volume_dry": true,
       "type": "near",
       "state": "🟡 接近 Pivot",
@@ -160555,7 +160638,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 15341066.0,
+      "avg_value_20d": 15356249.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 42,
@@ -160653,7 +160736,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 35079674.0,
+      "avg_value_20d": 35079716.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 98,
@@ -160746,7 +160829,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 19814051.0,
+      "avg_value_20d": 19814237.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 98,
@@ -160838,7 +160921,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 57006971.0,
+      "avg_value_20d": 57006978.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 93,
@@ -160933,7 +161016,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 48867351.0,
+      "avg_value_20d": 48925191.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 91,
@@ -161025,7 +161108,7 @@
         "週線 Squeeze 爆發"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 401285912.0,
+      "avg_value_20d": 401386978.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 63,
@@ -161120,7 +161203,7 @@
         "強力壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 26482223.0,
+      "avg_value_20d": 26482231.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 73,
@@ -161156,7 +161239,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.0771,
+      "atr20_to_60": 0.0775,
       "contractions": [
         15.5431,
         15.2381,
@@ -161211,108 +161294,13 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 99145859.0,
+      "avg_value_20d": 99145841.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 96,
       "rs_universe": 1569,
       "tt_count": 7,
       "tt_fail": [],
-      "is_new": false,
-      "new_reason": ""
-    },
-    {
-      "market": "US",
-      "symbol": "TXNM",
-      "name": "Txnm Energy Inc",
-      "exchange": "",
-      "score": 4,
-      "stop_price": 58.93,
-      "breakout_vol_ratio": null,
-      "score_components": {
-        "trend": true,
-        "two_contractions": true,
-        "contracting": false,
-        "volume_dry": true,
-        "pivot_condition": true
-      },
-      "structure_quality_good": false,
-      "structure_quality_label": "",
-      "structure_quality_components": {
-        "trend": true,
-        "two_contractions": true,
-        "regression_contracting": false,
-        "volume_dry": true,
-        "atr20_to_60_le_1": true,
-        "pivot_valid": true,
-        "current_clear_trigger": true
-      },
-      "atr20_to_60": 0.9211,
-      "contractions": [
-        0.7832,
-        1.0222,
-        0.2543,
-        0.8745
-      ],
-      "contraction_bars": [
-        1,
-        6,
-        4,
-        4
-      ],
-      "time_shrinking": false,
-      "last_tight": false,
-      "contracts": "-1% → -1% → -0% → -1%",
-      "pivot": 59.46,
-      "last": 59.18,
-      "distance": -0.47,
-      "change_pct": 0.0,
-      "volume_dry": true,
-      "type": "near",
-      "state": "🟡 接近 Pivot",
-      "squeeze_level": "medium",
-      "squeeze_state": "🟠 中度壓縮",
-      "momentum": "↓ 空方增強",
-      "momentum_dir": "bear_down",
-      "squeeze_run_days": 15,
-      "squeeze_fire_days": null,
-      "squeeze_fire": false,
-      "squeeze_fire_dir": null,
-      "squeeze_fire_prev_level": "",
-      "squeeze_fire_prev_bars": 0,
-      "sqz_w_level": "weak",
-      "sqz_w_run": 1,
-      "sqz_w_fire_weeks": null,
-      "sqz_w_fire": false,
-      "sqz_w_fire_dir": null,
-      "sqz_w_prev_level": "",
-      "sqz_w_prev_bars": 0,
-      "sqz_w_partial": true,
-      "combo": true,
-      "breakout_days": null,
-      "breakout_date": null,
-      "breakout_return_pct": null,
-      "breakout_high_pct": null,
-      "holding_pivot": false,
-      "pulse_signal": "wait",
-      "pulse_label": "⏳ 等待",
-      "pulse_points": 4,
-      "pulse_reasons": [
-        "VCP 4/5",
-        "接近 Pivot",
-        "中度壓縮"
-      ],
-      "data_date": "2026-12-30",
-      "avg_value_20d": 54284422.0,
-      "industry": "",
-      "split_adjusted": false,
-      "rs_rating": 52,
-      "rs_universe": 1569,
-      "tt_count": 5,
-      "tt_fail": [
-        2,
-        6
-      ],
       "is_new": false,
       "new_reason": ""
     },
@@ -161342,7 +161330,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8693,
+      "atr20_to_60": 0.8698,
       "contractions": [
         4.5461,
         7.2184,
@@ -161397,7 +161385,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 1184641235.0,
+      "avg_value_20d": 1185158771.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 82,
@@ -161488,7 +161476,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 14378583.0,
+      "avg_value_20d": 14378813.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 97,
@@ -161580,7 +161568,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 386436529.0,
+      "avg_value_20d": 386470389.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 73,
@@ -161671,7 +161659,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 171345947.0,
+      "avg_value_20d": 171347648.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 98,
@@ -161707,7 +161695,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.966,
+      "atr20_to_60": 0.9658,
       "contractions": [
         6.7748,
         8.3558,
@@ -161762,7 +161750,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 44248484.0,
+      "avg_value_20d": 44250044.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 99,
@@ -161855,7 +161843,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 18949339.0,
+      "avg_value_20d": 18949343.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 82,
@@ -161947,7 +161935,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 309302709.0,
+      "avg_value_20d": 309488424.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 85,
@@ -162039,7 +162027,7 @@
         "Squeeze 剛爆發（前 21 日中度壓縮）"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 286839478.0,
+      "avg_value_20d": 286842146.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 93,
@@ -162130,7 +162118,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 9610341822.0,
+      "avg_value_20d": 9623830060.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 72,
@@ -162166,7 +162154,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.6897,
+      "atr20_to_60": 0.69,
       "contractions": [
         7.8581,
         16.2658,
@@ -162221,7 +162209,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 43122488.0,
+      "avg_value_20d": 43122709.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 97,
@@ -162312,7 +162300,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 666150686.0,
+      "avg_value_20d": 666152015.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 69,
@@ -162403,7 +162391,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 283864329.0,
+      "avg_value_20d": 283927203.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 81,
@@ -162494,7 +162482,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 2419351328.0,
+      "avg_value_20d": 2419366172.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 84,
@@ -162530,7 +162518,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.9614,
+      "atr20_to_60": 0.962,
       "contractions": [
         11.5928,
         8.1846,
@@ -162586,7 +162574,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 177337832.0,
+      "avg_value_20d": 177338239.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 87,
@@ -162622,7 +162610,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8218,
+      "atr20_to_60": 0.8219,
       "contractions": [
         7.0111,
         5.5244,
@@ -162677,7 +162665,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 792307760.0,
+      "avg_value_20d": 792310010.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 66,
@@ -162770,7 +162758,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 209088219.0,
+      "avg_value_20d": 209089486.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 39,
@@ -162813,7 +162801,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.9584,
+      "atr20_to_60": 0.9585,
       "contractions": [
         6.9563,
         4.1884,
@@ -162870,7 +162858,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 37049241.0,
+      "avg_value_20d": 37055979.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 94,
@@ -162906,7 +162894,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.7987,
+      "atr20_to_60": 0.7991,
       "contractions": [
         3.8679,
         1.431,
@@ -162962,7 +162950,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 225462263.0,
+      "avg_value_20d": 225461633.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 88,
@@ -162998,7 +162986,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8673,
+      "atr20_to_60": 0.8674,
       "contractions": [
         3.2133,
         3.6891,
@@ -163053,7 +163041,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 1787466094.0,
+      "avg_value_20d": 1787889189.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 82,
@@ -163089,7 +163077,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.7625,
+      "atr20_to_60": 0.7642,
       "contractions": [
         6.3616,
         7.6044,
@@ -163145,7 +163133,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 319202057.0,
+      "avg_value_20d": 319275292.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 83,
@@ -163238,7 +163226,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 13276475.0,
+      "avg_value_20d": 13294979.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 18,
@@ -163336,7 +163324,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 141711477.0,
+      "avg_value_20d": 141712107.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 98,
@@ -163431,7 +163419,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 300798754.0,
+      "avg_value_20d": 300853929.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 91,
@@ -163524,7 +163512,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 504116807.0,
+      "avg_value_20d": 504118171.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 60,
@@ -163620,7 +163608,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 525373045.0,
+      "avg_value_20d": 525373104.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 61,
@@ -163716,7 +163704,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 35193009.0,
+      "avg_value_20d": 35193024.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 85,
@@ -163752,7 +163740,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8096,
+      "atr20_to_60": 0.8099,
       "contractions": [
         4.4266,
         2.9881,
@@ -163808,7 +163796,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 1476617685.0,
+      "avg_value_20d": 1477307539.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 77,
@@ -163846,7 +163834,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8461,
+      "atr20_to_60": 0.8471,
       "contractions": [
         20.9135,
         23.5443,
@@ -163904,10 +163892,10 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 12569000.0,
+      "avg_value_20d": 12569008.0,
       "industry": "",
       "split_adjusted": false,
-      "rs_rating": 72,
+      "rs_rating": 71,
       "rs_universe": 1569,
       "tt_count": 6,
       "tt_fail": [
@@ -163997,7 +163985,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 147046496.0,
+      "avg_value_20d": 147203053.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 89,
@@ -164088,7 +164076,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 193738203.0,
+      "avg_value_20d": 193867994.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 81,
@@ -164179,7 +164167,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 358906741.0,
+      "avg_value_20d": 359300077.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 53,
@@ -164276,7 +164264,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 213409495.0,
+      "avg_value_20d": 213409005.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 74,
@@ -164312,7 +164300,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8044,
+      "atr20_to_60": 0.8076,
       "contractions": [
         2.2098,
         2.1465,
@@ -164368,7 +164356,7 @@
         "Squeeze 剛爆發（前 30 日中度壓縮）"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 43094355.0,
+      "avg_value_20d": 43094317.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 64,
@@ -164462,7 +164450,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 423476049.0,
+      "avg_value_20d": 423475943.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 79,
@@ -164498,7 +164486,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8846,
+      "atr20_to_60": 0.8851,
       "contractions": [
         1.3357,
         7.4462,
@@ -164553,7 +164541,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 282552510.0,
+      "avg_value_20d": 282552858.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 64,
@@ -164646,7 +164634,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 490805175.0,
+      "avg_value_20d": 490805316.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 76,
@@ -164737,7 +164725,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 239966632.0,
+      "avg_value_20d": 244021172.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 62,
@@ -164776,7 +164764,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8469,
+      "atr20_to_60": 0.847,
       "contractions": [
         4.1183,
         2.9811,
@@ -164831,7 +164819,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 287076492.0,
+      "avg_value_20d": 287079981.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 75,
@@ -164925,7 +164913,7 @@
         "週線 Squeeze 爆發"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 733086502.0,
+      "avg_value_20d": 733145593.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 72,
@@ -165020,7 +165008,7 @@
         "週線 Squeeze 爆發"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 15966330.0,
+      "avg_value_20d": 15966307.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 80,
@@ -165056,7 +165044,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.7925,
+      "atr20_to_60": 0.7928,
       "contractions": [
         18.469,
         3.7904,
@@ -165113,7 +165101,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 31072894.0,
+      "avg_value_20d": 31073048.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 88,
@@ -165205,7 +165193,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 20432106.0,
+      "avg_value_20d": 20433251.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 59,
@@ -165245,7 +165233,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 1.037,
+      "atr20_to_60": 1.0372,
       "contractions": [
         28.3209,
         29.4063,
@@ -165301,7 +165289,7 @@
         "週線 Squeeze 爆發"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 31119502.0,
+      "avg_value_20d": 31119500.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 92,
@@ -165393,7 +165381,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 40360853.0,
+      "avg_value_20d": 40360842.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 43,
@@ -165489,7 +165477,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 30790462.0,
+      "avg_value_20d": 30790327.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 80,
@@ -165582,7 +165570,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 30067503.0,
+      "avg_value_20d": 30067473.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 85,
@@ -165674,7 +165662,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 32622164.0,
+      "avg_value_20d": 32621939.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 43,
@@ -165772,7 +165760,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 346277503.0,
+      "avg_value_20d": 346276876.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 79,
@@ -165808,7 +165796,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8189,
+      "atr20_to_60": 0.8195,
       "contractions": [
         2.914,
         6.5845,
@@ -165864,7 +165852,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 417051363.0,
+      "avg_value_20d": 417052399.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 67,
@@ -165958,7 +165946,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 14664993.0,
+      "avg_value_20d": 14665031.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 92,
@@ -166050,7 +166038,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 12765526.0,
+      "avg_value_20d": 12765471.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 91,
@@ -166142,7 +166130,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 10876012.0,
+      "avg_value_20d": 10902144.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 70,
@@ -166236,7 +166224,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 244970726.0,
+      "avg_value_20d": 244970664.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 79,
@@ -166327,7 +166315,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 461290963.0,
+      "avg_value_20d": 461292352.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 81,
@@ -166368,7 +166356,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8898,
+      "atr20_to_60": 0.8899,
       "contractions": [
         4.5491,
         4.7111,
@@ -166424,7 +166412,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 319716003.0,
+      "avg_value_20d": 319861862.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 68,
@@ -166518,7 +166506,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 170781791.0,
+      "avg_value_20d": 170877579.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 67,
@@ -166612,7 +166600,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 241617622.0,
+      "avg_value_20d": 241617947.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 76,
@@ -166706,7 +166694,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 27526537.0,
+      "avg_value_20d": 27526526.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 90,
@@ -166798,7 +166786,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 41296891.0,
+      "avg_value_20d": 41296650.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 79,
@@ -166834,7 +166822,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8651,
+      "atr20_to_60": 0.8667,
       "contractions": [
         2.3404,
         6.7755,
@@ -166890,7 +166878,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 13847947.0,
+      "avg_value_20d": 13847904.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 92,
@@ -166926,7 +166914,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8674,
+      "atr20_to_60": 0.8682,
       "contractions": [
         4.191,
         1.7815,
@@ -166982,10 +166970,10 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 305307329.0,
+      "avg_value_20d": 305320336.0,
       "industry": "",
       "split_adjusted": false,
-      "rs_rating": 68,
+      "rs_rating": 67,
       "rs_universe": 1569,
       "tt_count": 5,
       "tt_fail": [
@@ -167021,7 +167009,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8335,
+      "atr20_to_60": 0.8347,
       "contractions": [
         10.8905,
         10.0787,
@@ -167076,7 +167064,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 57110594.0,
+      "avg_value_20d": 57110558.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 73,
@@ -167172,7 +167160,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 368885253.0,
+      "avg_value_20d": 368885295.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 78,
@@ -167208,7 +167196,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.95,
+      "atr20_to_60": 0.9501,
       "contractions": [
         2.6894,
         2.4538,
@@ -167264,7 +167252,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 331137682.0,
+      "avg_value_20d": 331293915.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 86,
@@ -167356,7 +167344,7 @@
         "週線 Squeeze 爆發"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 503555530.0,
+      "avg_value_20d": 504364686.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 74,
@@ -167394,7 +167382,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.9581,
+      "atr20_to_60": 0.9582,
       "contractions": [
         10.1601,
         5.2576,
@@ -167449,7 +167437,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 501713033.0,
+      "avg_value_20d": 502568753.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 73,
@@ -167543,7 +167531,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 525471755.0,
+      "avg_value_20d": 525691123.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 93,
@@ -167635,7 +167623,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 32789292.0,
+      "avg_value_20d": 32788958.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 61,
@@ -167675,7 +167663,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8687,
+      "atr20_to_60": 0.8688,
       "contractions": [
         3.3548,
         12.9225,
@@ -167730,7 +167718,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 515521592.0,
+      "avg_value_20d": 515519800.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 80,
@@ -167822,7 +167810,7 @@
         "週線 Squeeze 爆發"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 565508954.0,
+      "avg_value_20d": 565509820.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 73,
@@ -167915,7 +167903,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 8966093099.0,
+      "avg_value_20d": 9004062821.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 61,
@@ -168006,7 +167994,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 29529314.0,
+      "avg_value_20d": 29529355.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 87,
@@ -168044,7 +168032,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.9269,
+      "atr20_to_60": 0.9273,
       "contractions": [
         8.3137,
         4.6172,
@@ -168099,7 +168087,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 52374105.0,
+      "avg_value_20d": 52374142.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 85,
@@ -168191,7 +168179,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 70193904.0,
+      "avg_value_20d": 70193941.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 96,
@@ -168282,7 +168270,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 27686715.0,
+      "avg_value_20d": 27686685.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 80,
@@ -168373,7 +168361,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 30093253.0,
+      "avg_value_20d": 30154392.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 84,
@@ -168465,7 +168453,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 20317580.0,
+      "avg_value_20d": 20317555.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 89,
@@ -168556,7 +168544,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 70243920.0,
+      "avg_value_20d": 70250759.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 90,
@@ -168592,7 +168580,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.7811,
+      "atr20_to_60": 0.7816,
       "contractions": [
         13.3748,
         14.1555,
@@ -168646,111 +168634,13 @@
         "VCP 4/5"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 79839963.0,
+      "avg_value_20d": 79839988.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 72,
       "rs_universe": 1569,
       "tt_count": null,
       "tt_fail": [],
-      "is_new": true,
-      "new_reason": "今日達到 VCP 4/5 入選門檻"
-    },
-    {
-      "market": "US",
-      "symbol": "CAT",
-      "name": "Caterpillar Inc.",
-      "exchange": "",
-      "score": 4,
-      "stop_price": 528.0,
-      "breakout_vol_ratio": null,
-      "score_components": {
-        "trend": false,
-        "two_contractions": true,
-        "contracting": true,
-        "volume_dry": true,
-        "pivot_condition": true
-      },
-      "structure_quality_good": false,
-      "structure_quality_label": "",
-      "structure_quality_components": {
-        "trend": false,
-        "two_contractions": true,
-        "regression_contracting": true,
-        "volume_dry": true,
-        "atr20_to_60_le_1": true,
-        "pivot_valid": true,
-        "current_clear_trigger": false
-      },
-      "atr20_to_60": 0.6672,
-      "contractions": [
-        20.4345,
-        22.392,
-        15.6671,
-        11.3419
-      ],
-      "contraction_bars": [
-        13,
-        6,
-        6,
-        8
-      ],
-      "time_shrinking": false,
-      "last_tight": false,
-      "contracts": "-20% → -22% → -16% → -11%",
-      "pivot": 605.28,
-      "last": 574.12,
-      "distance": -5.15,
-      "change_pct": -1.69,
-      "volume_dry": true,
-      "type": "forming",
-      "state": "⚪ VCP 成形中",
-      "squeeze_level": "none",
-      "squeeze_state": "⚪ 無壓縮",
-      "momentum": "↘ 多方減弱",
-      "momentum_dir": "bull_down",
-      "squeeze_run_days": 0,
-      "squeeze_fire_days": null,
-      "squeeze_fire": false,
-      "squeeze_fire_dir": null,
-      "squeeze_fire_prev_level": "",
-      "squeeze_fire_prev_bars": 0,
-      "sqz_w_level": "",
-      "sqz_w_run": 0,
-      "sqz_w_fire_weeks": null,
-      "sqz_w_fire": false,
-      "sqz_w_fire_dir": null,
-      "sqz_w_prev_level": "",
-      "sqz_w_prev_bars": 0,
-      "sqz_w_partial": true,
-      "combo": false,
-      "breakout_days": null,
-      "breakout_date": null,
-      "breakout_return_pct": null,
-      "breakout_high_pct": null,
-      "holding_pivot": false,
-      "pulse_signal": "wait",
-      "pulse_label": "⏳ 等待",
-      "pulse_points": 1,
-      "pulse_reasons": [
-        "VCP 4/5"
-      ],
-      "data_date": "2026-12-30",
-      "avg_value_20d": 1584348682.0,
-      "industry": "",
-      "split_adjusted": false,
-      "rs_rating": 16,
-      "rs_universe": 1569,
-      "tt_count": 0,
-      "tt_fail": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
       "is_new": true,
       "new_reason": "今日達到 VCP 4/5 入選門檻"
     },
@@ -168834,7 +168724,7 @@
         "VCP 4/5"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 38042112.0,
+      "avg_value_20d": 38042754.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 80,
@@ -168926,7 +168816,7 @@
         "週線 Squeeze 爆發"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 189466112.0,
+      "avg_value_20d": 189468710.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 75,
@@ -168962,7 +168852,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.7398,
+      "atr20_to_60": 0.7396,
       "contractions": [
         10.3314,
         4.1887,
@@ -169017,7 +168907,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 120586545.0,
+      "avg_value_20d": 120686204.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 81,
@@ -169109,10 +168999,10 @@
         "空方減弱"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 72336920.0,
+      "avg_value_20d": 72337287.0,
       "industry": "",
       "split_adjusted": false,
-      "rs_rating": 32,
+      "rs_rating": 31,
       "rs_universe": 1569,
       "tt_count": 0,
       "tt_fail": [
@@ -169208,7 +169098,7 @@
         "週線 Squeeze 爆發"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 281302850.0,
+      "avg_value_20d": 281365354.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 60,
@@ -169247,7 +169137,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.8001,
+      "atr20_to_60": 0.8086,
       "contractions": [
         2.8301,
         4.2361,
@@ -169302,7 +169192,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 54778328.0,
+      "avg_value_20d": 54778337.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 87,
@@ -169393,7 +169283,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 25011986.0,
+      "avg_value_20d": 25011991.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 88,
@@ -169431,7 +169321,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 1.0327,
+      "atr20_to_60": 1.0329,
       "contractions": [
         5.6415,
         9.5769,
@@ -169485,7 +169375,7 @@
         "VCP 4/5"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 50493277.0,
+      "avg_value_20d": 50493314.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 90,
@@ -169577,7 +169467,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 23808311.0,
+      "avg_value_20d": 23808543.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 94,
@@ -169667,7 +169557,7 @@
         "VCP 4/5"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 25980105.0,
+      "avg_value_20d": 25980029.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 90,
@@ -169759,7 +169649,7 @@
         "週線 Squeeze 爆發"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 15970554.0,
+      "avg_value_20d": 15970712.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 94,
@@ -169850,7 +169740,7 @@
         "Squeeze 剛爆發（前 3 日一般壓縮）"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 30648848.0,
+      "avg_value_20d": 30648825.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 84,
@@ -169943,7 +169833,7 @@
         "VCP 4/5"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 13455433.0,
+      "avg_value_20d": 13455442.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 92,
@@ -170034,7 +169924,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 19615948.0,
+      "avg_value_20d": 19618143.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 19,
@@ -170077,7 +169967,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.8614,
+      "atr20_to_60": 0.8638,
       "contractions": [
         5.172,
         7.6181,
@@ -170131,7 +170021,7 @@
         "VCP 4/5"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 44357814.0,
+      "avg_value_20d": 44357799.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 69,
@@ -170142,6 +170032,101 @@
       ],
       "is_new": true,
       "new_reason": "今日達到 VCP 4/5 入選門檻"
+    },
+    {
+      "market": "US",
+      "symbol": "TMDX",
+      "name": "TransMedics Group, Inc.",
+      "exchange": "",
+      "score": 4,
+      "stop_price": 85.0,
+      "breakout_vol_ratio": null,
+      "score_components": {
+        "trend": true,
+        "two_contractions": true,
+        "contracting": false,
+        "volume_dry": true,
+        "pivot_condition": true
+      },
+      "structure_quality_good": false,
+      "structure_quality_label": "",
+      "structure_quality_components": {
+        "trend": true,
+        "two_contractions": true,
+        "regression_contracting": false,
+        "volume_dry": true,
+        "atr20_to_60_le_1": true,
+        "pivot_valid": true,
+        "current_clear_trigger": false
+      },
+      "atr20_to_60": 0.9196,
+      "contractions": [
+        10.7074,
+        16.6109,
+        11.5939,
+        12.8291
+      ],
+      "contraction_bars": [
+        7,
+        13,
+        2,
+        4
+      ],
+      "time_shrinking": false,
+      "last_tight": false,
+      "contracts": "-11% → -17% → -12% → -13%",
+      "pivot": 98.8,
+      "last": 92.49,
+      "distance": -6.39,
+      "change_pct": -4.76,
+      "volume_dry": true,
+      "type": "forming",
+      "state": "⚪ VCP 成形中",
+      "squeeze_level": "weak",
+      "squeeze_state": "🩷 一般壓縮",
+      "momentum": "↓ 空方增強",
+      "momentum_dir": "bear_down",
+      "squeeze_run_days": 18,
+      "squeeze_fire_days": null,
+      "squeeze_fire": false,
+      "squeeze_fire_dir": null,
+      "squeeze_fire_prev_level": "",
+      "squeeze_fire_prev_bars": 0,
+      "sqz_w_level": "weak",
+      "sqz_w_run": 7,
+      "sqz_w_fire_weeks": null,
+      "sqz_w_fire": false,
+      "sqz_w_fire_dir": null,
+      "sqz_w_prev_level": "",
+      "sqz_w_prev_bars": 0,
+      "sqz_w_partial": true,
+      "combo": true,
+      "breakout_days": null,
+      "breakout_date": null,
+      "breakout_return_pct": null,
+      "breakout_high_pct": null,
+      "holding_pivot": false,
+      "pulse_signal": "wait",
+      "pulse_label": "⏳ 等待",
+      "pulse_points": 1.5,
+      "pulse_reasons": [
+        "VCP 4/5",
+        "一般壓縮"
+      ],
+      "data_date": "2026-12-30",
+      "avg_value_20d": 59481619.0,
+      "industry": "",
+      "split_adjusted": false,
+      "rs_rating": 58,
+      "rs_universe": 1569,
+      "tt_count": 4,
+      "tt_fail": [
+        2,
+        3,
+        7
+      ],
+      "is_new": false,
+      "new_reason": ""
     }
   ],
   "official_results": [
@@ -179190,7 +179175,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 20226549.0,
+      "avg_value_20d": 20226786.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 90,
@@ -179283,7 +179268,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 21163485.0,
+      "avg_value_20d": 21173185.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 79,
@@ -179376,7 +179361,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 744201751.0,
+      "avg_value_20d": 744218896.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 62,
@@ -179414,7 +179399,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.8926,
+      "atr20_to_60": 0.8927,
       "contractions": [
         7.383,
         5.5653,
@@ -179470,7 +179455,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 24694097.0,
+      "avg_value_20d": 24897853.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 91,
@@ -179506,7 +179491,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 1.0085,
+      "atr20_to_60": 1.009,
       "contractions": [
         17.7585,
         2.8845,
@@ -179551,7 +179536,7 @@
       "breakout_days": 0,
       "breakout_date": "2026-12-30",
       "breakout_return_pct": 0.0,
-      "breakout_high_pct": 1.22,
+      "breakout_high_pct": 1.27,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -179561,7 +179546,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 32908109.0,
+      "avg_value_20d": 32941441.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 80,
@@ -179651,7 +179636,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 352561435.0,
+      "avg_value_20d": 352561517.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 77,
@@ -179687,7 +179672,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.7002,
+      "atr20_to_60": 0.7015,
       "contractions": [
         0.7569,
         0.7377,
@@ -179732,7 +179717,7 @@
       "breakout_days": 2,
       "breakout_date": "2026-12-28",
       "breakout_return_pct": 0.1,
-      "breakout_high_pct": 0.14,
+      "breakout_high_pct": 0.15,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -179742,7 +179727,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 234248741.0,
+      "avg_value_20d": 234248465.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 89,
@@ -179778,7 +179763,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.944,
+      "atr20_to_60": 0.9442,
       "contractions": [
         10.8781,
         7.1453,
@@ -179823,7 +179808,7 @@
       "breakout_days": 0,
       "breakout_date": "2026-12-30",
       "breakout_return_pct": 0.16,
-      "breakout_high_pct": 0.25,
+      "breakout_high_pct": 0.26,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -179834,7 +179819,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 414549808.0,
+      "avg_value_20d": 414635562.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 63,
@@ -179930,7 +179915,7 @@
         "Squeeze 剛爆發（前 4 日一般壓縮）"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 112755907.0,
+      "avg_value_20d": 112756957.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 60,
@@ -180027,10 +180012,10 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 1071900487.0,
+      "avg_value_20d": 1071902090.0,
       "industry": "",
       "split_adjusted": false,
-      "rs_rating": 63,
+      "rs_rating": 62,
       "rs_universe": 1569,
       "tt_count": 4,
       "tt_fail": [
@@ -180067,7 +180052,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.8157,
+      "atr20_to_60": 0.8229,
       "contractions": [
         16.2512,
         6.4478,
@@ -180112,7 +180097,7 @@
       "breakout_days": 1,
       "breakout_date": "2026-12-29",
       "breakout_return_pct": 0.49,
-      "breakout_high_pct": 2.02,
+      "breakout_high_pct": 2.03,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -180121,7 +180106,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 52669045.0,
+      "avg_value_20d": 52668923.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 77,
@@ -180212,7 +180197,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 399707108.0,
+      "avg_value_20d": 400049824.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 74,
@@ -180304,7 +180289,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 65627828.0,
+      "avg_value_20d": 65627053.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 65,
@@ -180401,7 +180386,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 2279318219.0,
+      "avg_value_20d": 2279448978.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 99,
@@ -180437,7 +180422,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.8364,
+      "atr20_to_60": 0.8371,
       "contractions": [
         1.3753,
         7.2281,
@@ -180482,7 +180467,7 @@
       "breakout_days": 2,
       "breakout_date": "2026-12-28",
       "breakout_return_pct": 0.62,
-      "breakout_high_pct": 2.09,
+      "breakout_high_pct": 2.15,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -180491,7 +180476,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 72370325.0,
+      "avg_value_20d": 72443219.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 95,
@@ -180583,7 +180568,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 217550456.0,
+      "avg_value_20d": 217766431.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 92,
@@ -180674,7 +180659,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 14243980.0,
+      "avg_value_20d": 14245245.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 85,
@@ -180765,7 +180750,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 574020443.0,
+      "avg_value_20d": 574092659.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 78,
@@ -180860,7 +180845,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 45953522.0,
+      "avg_value_20d": 46132991.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 97,
@@ -180952,7 +180937,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 38409574.0,
+      "avg_value_20d": 38409512.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 90,
@@ -181080,7 +181065,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.8129,
+      "atr20_to_60": 0.8131,
       "contractions": [
         23.1658,
         16.7691,
@@ -181125,7 +181110,7 @@
       "breakout_days": 1,
       "breakout_date": "2026-12-29",
       "breakout_return_pct": 2.29,
-      "breakout_high_pct": 3.85,
+      "breakout_high_pct": 3.86,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -181135,7 +181120,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 3431970293.0,
+      "avg_value_20d": 3434036395.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 87,
@@ -181171,7 +181156,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 1.1387,
+      "atr20_to_60": 1.1382,
       "contractions": [
         10.352,
         8.7234,
@@ -181225,7 +181210,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 14056475.0,
+      "avg_value_20d": 14076318.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 96,
@@ -181318,7 +181303,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 258473612.0,
+      "avg_value_20d": 258474280.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 88,
@@ -181410,7 +181395,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 10536299.0,
+      "avg_value_20d": 10536403.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 88,
@@ -181500,7 +181485,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 25957270.0,
+      "avg_value_20d": 26159186.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 88,
@@ -181592,7 +181577,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 229048597.0,
+      "avg_value_20d": 229052228.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 92,
@@ -181628,7 +181613,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.897,
+      "atr20_to_60": 0.8968,
       "contractions": [
         13.3885,
         18.3413,
@@ -181682,7 +181667,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 84972353.0,
+      "avg_value_20d": 84973098.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 91,
@@ -181718,7 +181703,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.8408,
+      "atr20_to_60": 0.8421,
       "contractions": [
         19.7653,
         12.4488,
@@ -181763,7 +181748,7 @@
       "breakout_days": 2,
       "breakout_date": "2026-12-28",
       "breakout_return_pct": 6.3,
-      "breakout_high_pct": 8.18,
+      "breakout_high_pct": 8.2,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -181772,7 +181757,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 10669047.0,
+      "avg_value_20d": 10670209.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 91,
@@ -181865,7 +181850,7 @@
         "突破後距 Pivot 超過 8%"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 788117953.0,
+      "avg_value_20d": 788367570.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 98,
@@ -181958,7 +181943,7 @@
         "突破後距 Pivot 超過 8%"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 45631874.0,
+      "avg_value_20d": 45774169.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 96,
@@ -182049,7 +182034,7 @@
         "Squeeze 剛爆發（前 14 日一般壓縮）"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 670421342.0,
+      "avg_value_20d": 671800418.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 87,
@@ -182139,7 +182124,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 783677756.0,
+      "avg_value_20d": 785455888.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 68,
@@ -182179,7 +182164,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.8117,
+      "atr20_to_60": 0.8121,
       "contractions": [
         7.9908,
         4.7225,
@@ -182224,7 +182209,7 @@
       "breakout_days": 1,
       "breakout_date": "2026-12-29",
       "breakout_return_pct": 0.15,
-      "breakout_high_pct": 0.62,
+      "breakout_high_pct": 0.65,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -182233,10 +182218,101 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 73845602.0,
+      "avg_value_20d": 74909633.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 77,
+      "rs_universe": 1569,
+      "tt_count": 7,
+      "tt_fail": [],
+      "is_new": false,
+      "new_reason": ""
+    },
+    {
+      "market": "US",
+      "symbol": "CTAS",
+      "name": "Cintas",
+      "exchange": "",
+      "score": 2,
+      "stop_price": 213.87,
+      "breakout_vol_ratio": 0.47,
+      "score_components": {
+        "trend": true,
+        "two_contractions": true,
+        "contracting": false,
+        "volume_dry": false,
+        "pivot_condition": false
+      },
+      "structure_quality_good": false,
+      "structure_quality_label": "",
+      "structure_quality_components": {
+        "trend": true,
+        "two_contractions": true,
+        "regression_contracting": false,
+        "volume_dry": false,
+        "atr20_to_60_le_1": true,
+        "pivot_valid": true,
+        "current_clear_trigger": false
+      },
+      "atr20_to_60": 0.9846,
+      "contractions": [
+        2.9123,
+        3.7799,
+        4.458,
+        3.3435
+      ],
+      "contraction_bars": [
+        2,
+        5,
+        4,
+        4
+      ],
+      "time_shrinking": false,
+      "last_tight": false,
+      "contracts": "-3% → -4% → -4% → -3%",
+      "pivot": 228.58,
+      "last": 228.95,
+      "distance": 0.16,
+      "change_pct": -1.24,
+      "volume_dry": false,
+      "type": "postbreakout",
+      "state": "🔵 突破後 D+2",
+      "squeeze_level": "weak",
+      "squeeze_state": "🩷 一般壓縮",
+      "momentum": "↘ 多方減弱",
+      "momentum_dir": "bull_down",
+      "squeeze_run_days": 31,
+      "squeeze_fire_days": null,
+      "squeeze_fire": false,
+      "squeeze_fire_dir": null,
+      "squeeze_fire_prev_level": "",
+      "squeeze_fire_prev_bars": 0,
+      "sqz_w_level": "",
+      "sqz_w_run": 0,
+      "sqz_w_fire_weeks": null,
+      "sqz_w_fire": false,
+      "sqz_w_fire_dir": null,
+      "sqz_w_prev_level": "",
+      "sqz_w_prev_bars": 0,
+      "sqz_w_partial": true,
+      "combo": false,
+      "breakout_days": 2,
+      "breakout_date": "2026-12-28",
+      "breakout_return_pct": 0.16,
+      "breakout_high_pct": 1.49,
+      "holding_pivot": true,
+      "pulse_signal": "wait",
+      "pulse_label": "⏳ 等待",
+      "pulse_points": 2.5,
+      "pulse_reasons": [
+        "突破後仍守 Pivot",
+        "一般壓縮"
+      ],
+      "data_date": "2026-12-30",
+      "avg_value_20d": 476322687.0,
+      "industry": "",
+      "split_adjusted": false,
+      "rs_rating": 81,
       "rs_universe": 1569,
       "tt_count": 7,
       "tt_fail": [],
@@ -182324,7 +182400,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 556815173.0,
+      "avg_value_20d": 556814751.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 80,
@@ -182418,7 +182494,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 2635822059.0,
+      "avg_value_20d": 2636375198.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 95,
@@ -182508,7 +182584,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 19251273.0,
+      "avg_value_20d": 19251289.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 83,
@@ -182598,7 +182674,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 16434990.0,
+      "avg_value_20d": 16435001.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 97,
@@ -182689,7 +182765,7 @@
         "週線 Squeeze 爆發"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 25904384.0,
+      "avg_value_20d": 25993926.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 82,
@@ -182706,7 +182782,7 @@
       "exchange": "",
       "score": 2,
       "stop_price": 352.21,
-      "breakout_vol_ratio": 0.9,
+      "breakout_vol_ratio": 1.04,
       "score_components": {
         "trend": true,
         "two_contractions": true,
@@ -182725,7 +182801,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.8604,
+      "atr20_to_60": 0.8605,
       "contractions": [
         9.2694,
         5.4579,
@@ -182780,7 +182856,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 389665204.0,
+      "avg_value_20d": 392732506.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 68,
@@ -182872,7 +182948,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 21033779.0,
+      "avg_value_20d": 21033784.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 4,
@@ -182971,7 +183047,7 @@
         "Squeeze 剛爆發（前 25 日中度壓縮）"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 44037345.0,
+      "avg_value_20d": 44055277.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 95,
@@ -183061,7 +183137,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 14594679.0,
+      "avg_value_20d": 14594658.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 45,
@@ -183159,7 +183235,7 @@
         "週線 Squeeze 爆發"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 487667119.0,
+      "avg_value_20d": 487666717.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 76,
@@ -183197,7 +183273,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.8432,
+      "atr20_to_60": 0.8437,
       "contractions": [
         2.2348,
         0.9976,
@@ -183242,7 +183318,7 @@
       "breakout_days": 1,
       "breakout_date": "2026-12-29",
       "breakout_return_pct": 0.67,
-      "breakout_high_pct": 0.87,
+      "breakout_high_pct": 0.88,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -183252,7 +183328,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 233274628.0,
+      "avg_value_20d": 233274764.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 86,
@@ -183342,7 +183418,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 369170566.0,
+      "avg_value_20d": 370051923.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 86,
@@ -183433,7 +183509,7 @@
         "Squeeze 剛爆發（前 15 日一般壓縮）"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 38874490.0,
+      "avg_value_20d": 38874856.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 94,
@@ -183469,7 +183545,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.9611,
+      "atr20_to_60": 0.9612,
       "contractions": [
         5.9393,
         2.6519,
@@ -183524,7 +183600,7 @@
         "Squeeze 剛爆發（前 5 日一般壓縮）"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 534733940.0,
+      "avg_value_20d": 534967301.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 88,
@@ -183614,7 +183690,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 363127560.0,
+      "avg_value_20d": 363130591.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 89,
@@ -183704,7 +183780,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 12415846.0,
+      "avg_value_20d": 12416029.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 92,
@@ -183740,7 +183816,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 1.1531,
+      "atr20_to_60": 1.1533,
       "contractions": [
         6.3188,
         13.2591,
@@ -183785,7 +183861,7 @@
       "breakout_days": 0,
       "breakout_date": "2026-12-30",
       "breakout_return_pct": 1.1,
-      "breakout_high_pct": 2.08,
+      "breakout_high_pct": 2.11,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -183796,7 +183872,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 30566285.0,
+      "avg_value_20d": 30566304.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 94,
@@ -183887,7 +183963,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 281483337.0,
+      "avg_value_20d": 281483176.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 84,
@@ -183978,7 +184054,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 11606053.0,
+      "avg_value_20d": 11608358.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 92,
@@ -184072,7 +184148,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 65749579.0,
+      "avg_value_20d": 65750653.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 16,
@@ -184168,7 +184244,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 12747598.0,
+      "avg_value_20d": 12748524.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 99,
@@ -184204,7 +184280,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.9628,
+      "atr20_to_60": 0.963,
       "contractions": [
         14.5479,
         12.965,
@@ -184249,7 +184325,7 @@
       "breakout_days": 2,
       "breakout_date": "2026-12-28",
       "breakout_return_pct": 1.81,
-      "breakout_high_pct": 3.6,
+      "breakout_high_pct": 3.62,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -184259,7 +184335,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 89663450.0,
+      "avg_value_20d": 89663831.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 95,
@@ -184295,7 +184371,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.9862,
+      "atr20_to_60": 0.9868,
       "contractions": [
         1.9185,
         4.1526,
@@ -184351,7 +184427,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 59674464.0,
+      "avg_value_20d": 59809630.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 89,
@@ -184387,7 +184463,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.757,
+      "atr20_to_60": 0.7572,
       "contractions": [
         43.8071,
         8.1112,
@@ -184432,7 +184508,7 @@
       "breakout_days": 0,
       "breakout_date": "2026-12-30",
       "breakout_return_pct": 2.36,
-      "breakout_high_pct": 5.57,
+      "breakout_high_pct": 5.6,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -184443,7 +184519,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 79330599.0,
+      "avg_value_20d": 79332841.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 71,
@@ -184541,7 +184617,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 24876223.0,
+      "avg_value_20d": 24876277.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 84,
@@ -184632,7 +184708,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 25290923.0,
+      "avg_value_20d": 25290861.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 75,
@@ -184726,7 +184802,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 3649800383.0,
+      "avg_value_20d": 3653439776.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 97,
@@ -184762,7 +184838,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 1.3213,
+      "atr20_to_60": 1.3216,
       "contractions": [
         9.7669,
         5.3803,
@@ -184807,7 +184883,7 @@
       "breakout_days": 1,
       "breakout_date": "2026-12-29",
       "breakout_return_pct": 5.77,
-      "breakout_high_pct": 7.79,
+      "breakout_high_pct": 7.83,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -184817,7 +184893,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 91348189.0,
+      "avg_value_20d": 91352252.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 97,
@@ -184908,7 +184984,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 54768953.0,
+      "avg_value_20d": 54769045.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 96,
@@ -184998,7 +185074,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 77163233.0,
+      "avg_value_20d": 77175754.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 92,
@@ -185034,7 +185110,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 1.3135,
+      "atr20_to_60": 1.3137,
       "contractions": [
         13.3909,
         19.0517,
@@ -185088,7 +185164,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 16158169.0,
+      "avg_value_20d": 16159830.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 99,
@@ -185178,7 +185254,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 40374382.0,
+      "avg_value_20d": 40374818.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 92,
@@ -185270,7 +185346,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 128092520.0,
+      "avg_value_20d": 128096547.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 94,
@@ -185362,7 +185438,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 16933589.0,
+      "avg_value_20d": 16934582.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 98,
@@ -185455,7 +185531,7 @@
         "突破後距 Pivot 超過 8%"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 186608308.0,
+      "avg_value_20d": 186610426.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 98,
@@ -185548,7 +185624,7 @@
         "突破後距 Pivot 超過 8%"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 48582609.0,
+      "avg_value_20d": 48586808.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 99,
@@ -185584,7 +185660,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.7993,
+      "atr20_to_60": 0.7998,
       "contractions": [
         18.3751,
         7.3149,
@@ -185638,7 +185714,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 12347275.0,
+      "avg_value_20d": 12347284.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 65,
@@ -185731,7 +185807,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 16454206.0,
+      "avg_value_20d": 16454228.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 18,
@@ -185827,7 +185903,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 575643800.0,
+      "avg_value_20d": 575645616.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 87,
@@ -185919,7 +185995,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 35836510.0,
+      "avg_value_20d": 35836678.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 61,
@@ -185961,7 +186037,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 1.1663,
+      "atr20_to_60": 1.1665,
       "contractions": [
         11.403,
         15.7389,
@@ -186006,7 +186082,7 @@
       "breakout_days": 1,
       "breakout_date": "2026-12-29",
       "breakout_return_pct": 3.11,
-      "breakout_high_pct": 5.08,
+      "breakout_high_pct": 5.1,
       "holding_pivot": true,
       "pulse_signal": "wait",
       "pulse_label": "⏳ 等待",
@@ -186016,7 +186092,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 3813058629.0,
+      "avg_value_20d": 3813499976.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 91,
@@ -186108,7 +186184,7 @@
         "突破後仍守 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 35145856.0,
+      "avg_value_20d": 35161830.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 6,
@@ -186205,7 +186281,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 628092267.0,
+      "avg_value_20d": 628496744.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 77,
@@ -186299,7 +186375,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 1179937279.0,
+      "avg_value_20d": 1180095859.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 96,
@@ -186393,7 +186469,7 @@
         "突破後距 Pivot 超過 8%"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 33494952.0,
+      "avg_value_20d": 33519847.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 98,
@@ -186488,7 +186564,7 @@
         "突破後距 Pivot 超過 8%"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 21295923.0,
+      "avg_value_20d": 21296701.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 75,
@@ -186585,7 +186661,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 304290730.0,
+      "avg_value_20d": 304425878.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 95,
@@ -186677,7 +186753,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 287395595.0,
+      "avg_value_20d": 288035953.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 85,
@@ -186713,7 +186789,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.7166,
+      "atr20_to_60": 0.7175,
       "contractions": [
         31.7383,
         8.1853,
@@ -186768,7 +186844,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 269406103.0,
+      "avg_value_20d": 269406185.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 87,
@@ -186860,7 +186936,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 38371785.0,
+      "avg_value_20d": 38372192.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 90,
@@ -186896,7 +186972,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.7893,
+      "atr20_to_60": 0.789,
       "contractions": [
         22.2733,
         3.7368,
@@ -186952,7 +187028,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 20450607.0,
+      "avg_value_20d": 20450637.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 66,
@@ -187047,7 +187123,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 34048942.0,
+      "avg_value_20d": 34048855.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 95,
@@ -187138,7 +187214,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 13298175.0,
+      "avg_value_20d": 13298158.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 97,
@@ -187230,7 +187306,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 44895031.0,
+      "avg_value_20d": 44901386.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 93,
@@ -187266,7 +187342,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.9942,
+      "atr20_to_60": 0.9946,
       "contractions": [
         21.4269,
         19.3387,
@@ -187322,7 +187398,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 19961218.0,
+      "avg_value_20d": 19969836.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 79,
@@ -187416,7 +187492,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 14331762.0,
+      "avg_value_20d": 14331810.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 95,
@@ -187508,7 +187584,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 87071571.0,
+      "avg_value_20d": 87072612.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 96,
@@ -187544,7 +187620,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.449,
+      "atr20_to_60": 0.4491,
       "contractions": [
         5.914,
         2.0211,
@@ -187599,7 +187675,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 313538122.0,
+      "avg_value_20d": 313538109.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 85,
@@ -187635,7 +187711,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8318,
+      "atr20_to_60": 0.8321,
       "contractions": [
         5.3078,
         12.9829,
@@ -187690,7 +187766,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 381386389.0,
+      "avg_value_20d": 381386800.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 67,
@@ -187786,7 +187862,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 207533971.0,
+      "avg_value_20d": 207663364.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 71,
@@ -187881,7 +187957,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 123974348.0,
+      "avg_value_20d": 123974525.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 96,
@@ -187917,7 +187993,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8192,
+      "atr20_to_60": 0.8193,
       "contractions": [
         10.1402,
         4.646,
@@ -187973,7 +188049,7 @@
         "週線 Squeeze 爆發"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 1022300057.0,
+      "avg_value_20d": 1022307084.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 71,
@@ -188029,9 +188105,9 @@
       "last_tight": true,
       "contracts": "-21% → -14% → -6% → -2%",
       "pivot": 27.32,
-      "last": 27.26,
-      "distance": -0.2,
-      "change_pct": -2.45,
+      "last": 27.27,
+      "distance": -0.18,
+      "change_pct": -2.43,
       "volume_dry": true,
       "type": "near",
       "state": "🟡 接近 Pivot",
@@ -188067,7 +188143,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 15341066.0,
+      "avg_value_20d": 15356249.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 42,
@@ -188165,7 +188241,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 35079674.0,
+      "avg_value_20d": 35079716.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 98,
@@ -188258,7 +188334,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 19814051.0,
+      "avg_value_20d": 19814237.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 98,
@@ -188350,7 +188426,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 57006971.0,
+      "avg_value_20d": 57006978.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 93,
@@ -188445,7 +188521,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 48867351.0,
+      "avg_value_20d": 48925191.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 91,
@@ -188537,7 +188613,7 @@
         "週線 Squeeze 爆發"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 401285912.0,
+      "avg_value_20d": 401386978.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 63,
@@ -188632,7 +188708,7 @@
         "強力壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 26482223.0,
+      "avg_value_20d": 26482231.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 73,
@@ -188668,7 +188744,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.0771,
+      "atr20_to_60": 0.0775,
       "contractions": [
         15.5431,
         15.2381,
@@ -188723,108 +188799,13 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 99145859.0,
+      "avg_value_20d": 99145841.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 96,
       "rs_universe": 1569,
       "tt_count": 7,
       "tt_fail": [],
-      "is_new": false,
-      "new_reason": ""
-    },
-    {
-      "market": "US",
-      "symbol": "TXNM",
-      "name": "Txnm Energy Inc",
-      "exchange": "",
-      "score": 4,
-      "stop_price": 58.93,
-      "breakout_vol_ratio": null,
-      "score_components": {
-        "trend": true,
-        "two_contractions": true,
-        "contracting": false,
-        "volume_dry": true,
-        "pivot_condition": true
-      },
-      "structure_quality_good": false,
-      "structure_quality_label": "",
-      "structure_quality_components": {
-        "trend": true,
-        "two_contractions": true,
-        "regression_contracting": false,
-        "volume_dry": true,
-        "atr20_to_60_le_1": true,
-        "pivot_valid": true,
-        "current_clear_trigger": true
-      },
-      "atr20_to_60": 0.9211,
-      "contractions": [
-        0.7832,
-        1.0222,
-        0.2543,
-        0.8745
-      ],
-      "contraction_bars": [
-        1,
-        6,
-        4,
-        4
-      ],
-      "time_shrinking": false,
-      "last_tight": false,
-      "contracts": "-1% → -1% → -0% → -1%",
-      "pivot": 59.46,
-      "last": 59.18,
-      "distance": -0.47,
-      "change_pct": 0.0,
-      "volume_dry": true,
-      "type": "near",
-      "state": "🟡 接近 Pivot",
-      "squeeze_level": "medium",
-      "squeeze_state": "🟠 中度壓縮",
-      "momentum": "↓ 空方增強",
-      "momentum_dir": "bear_down",
-      "squeeze_run_days": 15,
-      "squeeze_fire_days": null,
-      "squeeze_fire": false,
-      "squeeze_fire_dir": null,
-      "squeeze_fire_prev_level": "",
-      "squeeze_fire_prev_bars": 0,
-      "sqz_w_level": "weak",
-      "sqz_w_run": 1,
-      "sqz_w_fire_weeks": null,
-      "sqz_w_fire": false,
-      "sqz_w_fire_dir": null,
-      "sqz_w_prev_level": "",
-      "sqz_w_prev_bars": 0,
-      "sqz_w_partial": true,
-      "combo": true,
-      "breakout_days": null,
-      "breakout_date": null,
-      "breakout_return_pct": null,
-      "breakout_high_pct": null,
-      "holding_pivot": false,
-      "pulse_signal": "wait",
-      "pulse_label": "⏳ 等待",
-      "pulse_points": 4,
-      "pulse_reasons": [
-        "VCP 4/5",
-        "接近 Pivot",
-        "中度壓縮"
-      ],
-      "data_date": "2026-12-30",
-      "avg_value_20d": 54284422.0,
-      "industry": "",
-      "split_adjusted": false,
-      "rs_rating": 52,
-      "rs_universe": 1569,
-      "tt_count": 5,
-      "tt_fail": [
-        2,
-        6
-      ],
       "is_new": false,
       "new_reason": ""
     },
@@ -188854,7 +188835,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8693,
+      "atr20_to_60": 0.8698,
       "contractions": [
         4.5461,
         7.2184,
@@ -188909,7 +188890,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 1184641235.0,
+      "avg_value_20d": 1185158771.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 82,
@@ -189000,7 +188981,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 14378583.0,
+      "avg_value_20d": 14378813.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 97,
@@ -189092,7 +189073,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 386436529.0,
+      "avg_value_20d": 386470389.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 73,
@@ -189183,7 +189164,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 171345947.0,
+      "avg_value_20d": 171347648.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 98,
@@ -189219,7 +189200,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.966,
+      "atr20_to_60": 0.9658,
       "contractions": [
         6.7748,
         8.3558,
@@ -189274,7 +189255,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 44248484.0,
+      "avg_value_20d": 44250044.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 99,
@@ -189367,7 +189348,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 18949339.0,
+      "avg_value_20d": 18949343.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 82,
@@ -189459,7 +189440,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 309302709.0,
+      "avg_value_20d": 309488424.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 85,
@@ -189551,7 +189532,7 @@
         "Squeeze 剛爆發（前 21 日中度壓縮）"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 286839478.0,
+      "avg_value_20d": 286842146.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 93,
@@ -189642,7 +189623,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 9610341822.0,
+      "avg_value_20d": 9623830060.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 72,
@@ -189678,7 +189659,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.6897,
+      "atr20_to_60": 0.69,
       "contractions": [
         7.8581,
         16.2658,
@@ -189733,7 +189714,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 43122488.0,
+      "avg_value_20d": 43122709.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 97,
@@ -189824,7 +189805,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 666150686.0,
+      "avg_value_20d": 666152015.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 69,
@@ -189915,7 +189896,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 283864329.0,
+      "avg_value_20d": 283927203.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 81,
@@ -190006,7 +189987,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 2419351328.0,
+      "avg_value_20d": 2419366172.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 84,
@@ -190042,7 +190023,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.9614,
+      "atr20_to_60": 0.962,
       "contractions": [
         11.5928,
         8.1846,
@@ -190098,7 +190079,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 177337832.0,
+      "avg_value_20d": 177338239.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 87,
@@ -190134,7 +190115,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8218,
+      "atr20_to_60": 0.8219,
       "contractions": [
         7.0111,
         5.5244,
@@ -190189,7 +190170,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 792307760.0,
+      "avg_value_20d": 792310010.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 66,
@@ -190282,7 +190263,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 209088219.0,
+      "avg_value_20d": 209089486.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 39,
@@ -190325,7 +190306,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.9584,
+      "atr20_to_60": 0.9585,
       "contractions": [
         6.9563,
         4.1884,
@@ -190382,7 +190363,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 37049241.0,
+      "avg_value_20d": 37055979.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 94,
@@ -190418,7 +190399,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.7987,
+      "atr20_to_60": 0.7991,
       "contractions": [
         3.8679,
         1.431,
@@ -190474,7 +190455,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 225462263.0,
+      "avg_value_20d": 225461633.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 88,
@@ -190510,7 +190491,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8673,
+      "atr20_to_60": 0.8674,
       "contractions": [
         3.2133,
         3.6891,
@@ -190565,7 +190546,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 1787466094.0,
+      "avg_value_20d": 1787889189.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 82,
@@ -190601,7 +190582,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.7625,
+      "atr20_to_60": 0.7642,
       "contractions": [
         6.3616,
         7.6044,
@@ -190657,7 +190638,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 319202057.0,
+      "avg_value_20d": 319275292.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 83,
@@ -190750,7 +190731,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 13276475.0,
+      "avg_value_20d": 13294979.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 18,
@@ -190848,7 +190829,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 141711477.0,
+      "avg_value_20d": 141712107.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 98,
@@ -190943,7 +190924,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 300798754.0,
+      "avg_value_20d": 300853929.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 91,
@@ -191036,7 +191017,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 504116807.0,
+      "avg_value_20d": 504118171.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 60,
@@ -191132,7 +191113,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 525373045.0,
+      "avg_value_20d": 525373104.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 61,
@@ -191228,7 +191209,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 35193009.0,
+      "avg_value_20d": 35193024.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 85,
@@ -191264,7 +191245,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8096,
+      "atr20_to_60": 0.8099,
       "contractions": [
         4.4266,
         2.9881,
@@ -191320,7 +191301,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 1476617685.0,
+      "avg_value_20d": 1477307539.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 77,
@@ -191358,7 +191339,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8461,
+      "atr20_to_60": 0.8471,
       "contractions": [
         20.9135,
         23.5443,
@@ -191416,10 +191397,10 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 12569000.0,
+      "avg_value_20d": 12569008.0,
       "industry": "",
       "split_adjusted": false,
-      "rs_rating": 72,
+      "rs_rating": 71,
       "rs_universe": 1569,
       "tt_count": 6,
       "tt_fail": [
@@ -191509,7 +191490,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 147046496.0,
+      "avg_value_20d": 147203053.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 89,
@@ -191600,7 +191581,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 193738203.0,
+      "avg_value_20d": 193867994.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 81,
@@ -191691,7 +191672,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 358906741.0,
+      "avg_value_20d": 359300077.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 53,
@@ -191788,7 +191769,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 213409495.0,
+      "avg_value_20d": 213409005.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 74,
@@ -191824,7 +191805,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8044,
+      "atr20_to_60": 0.8076,
       "contractions": [
         2.2098,
         2.1465,
@@ -191880,7 +191861,7 @@
         "Squeeze 剛爆發（前 30 日中度壓縮）"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 43094355.0,
+      "avg_value_20d": 43094317.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 64,
@@ -191974,7 +191955,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 423476049.0,
+      "avg_value_20d": 423475943.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 79,
@@ -192010,7 +191991,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8846,
+      "atr20_to_60": 0.8851,
       "contractions": [
         1.3357,
         7.4462,
@@ -192065,7 +192046,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 282552510.0,
+      "avg_value_20d": 282552858.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 64,
@@ -192158,7 +192139,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 490805175.0,
+      "avg_value_20d": 490805316.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 76,
@@ -192249,7 +192230,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 239966632.0,
+      "avg_value_20d": 244021172.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 62,
@@ -192288,7 +192269,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8469,
+      "atr20_to_60": 0.847,
       "contractions": [
         4.1183,
         2.9811,
@@ -192343,7 +192324,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 287076492.0,
+      "avg_value_20d": 287079981.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 75,
@@ -192437,7 +192418,7 @@
         "週線 Squeeze 爆發"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 733086502.0,
+      "avg_value_20d": 733145593.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 72,
@@ -192532,7 +192513,7 @@
         "週線 Squeeze 爆發"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 15966330.0,
+      "avg_value_20d": 15966307.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 80,
@@ -192568,7 +192549,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.7925,
+      "atr20_to_60": 0.7928,
       "contractions": [
         18.469,
         3.7904,
@@ -192625,7 +192606,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 31072894.0,
+      "avg_value_20d": 31073048.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 88,
@@ -192717,7 +192698,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 20432106.0,
+      "avg_value_20d": 20433251.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 59,
@@ -192757,7 +192738,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 1.037,
+      "atr20_to_60": 1.0372,
       "contractions": [
         28.3209,
         29.4063,
@@ -192813,7 +192794,7 @@
         "週線 Squeeze 爆發"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 31119502.0,
+      "avg_value_20d": 31119500.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 92,
@@ -192905,7 +192886,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 40360853.0,
+      "avg_value_20d": 40360842.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 43,
@@ -193001,7 +192982,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 30790462.0,
+      "avg_value_20d": 30790327.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 80,
@@ -193094,7 +193075,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 30067503.0,
+      "avg_value_20d": 30067473.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 85,
@@ -193186,7 +193167,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 32622164.0,
+      "avg_value_20d": 32621939.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 43,
@@ -193284,7 +193265,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 346277503.0,
+      "avg_value_20d": 346276876.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 79,
@@ -193320,7 +193301,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8189,
+      "atr20_to_60": 0.8195,
       "contractions": [
         2.914,
         6.5845,
@@ -193376,7 +193357,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 417051363.0,
+      "avg_value_20d": 417052399.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 67,
@@ -193470,7 +193451,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 14664993.0,
+      "avg_value_20d": 14665031.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 92,
@@ -193562,7 +193543,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 12765526.0,
+      "avg_value_20d": 12765471.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 91,
@@ -193654,7 +193635,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 10876012.0,
+      "avg_value_20d": 10902144.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 70,
@@ -193748,7 +193729,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 244970726.0,
+      "avg_value_20d": 244970664.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 79,
@@ -193839,7 +193820,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 461290963.0,
+      "avg_value_20d": 461292352.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 81,
@@ -193880,7 +193861,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8898,
+      "atr20_to_60": 0.8899,
       "contractions": [
         4.5491,
         4.7111,
@@ -193936,7 +193917,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 319716003.0,
+      "avg_value_20d": 319861862.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 68,
@@ -194030,7 +194011,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 170781791.0,
+      "avg_value_20d": 170877579.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 67,
@@ -194124,7 +194105,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 241617622.0,
+      "avg_value_20d": 241617947.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 76,
@@ -194218,7 +194199,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 27526537.0,
+      "avg_value_20d": 27526526.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 90,
@@ -194310,7 +194291,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 41296891.0,
+      "avg_value_20d": 41296650.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 79,
@@ -194346,7 +194327,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8651,
+      "atr20_to_60": 0.8667,
       "contractions": [
         2.3404,
         6.7755,
@@ -194402,7 +194383,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 13847947.0,
+      "avg_value_20d": 13847904.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 92,
@@ -194438,7 +194419,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8674,
+      "atr20_to_60": 0.8682,
       "contractions": [
         4.191,
         1.7815,
@@ -194494,10 +194475,10 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 305307329.0,
+      "avg_value_20d": 305320336.0,
       "industry": "",
       "split_adjusted": false,
-      "rs_rating": 68,
+      "rs_rating": 67,
       "rs_universe": 1569,
       "tt_count": 5,
       "tt_fail": [
@@ -194533,7 +194514,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8335,
+      "atr20_to_60": 0.8347,
       "contractions": [
         10.8905,
         10.0787,
@@ -194588,7 +194569,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 57110594.0,
+      "avg_value_20d": 57110558.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 73,
@@ -194684,7 +194665,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 368885253.0,
+      "avg_value_20d": 368885295.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 78,
@@ -194720,7 +194701,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.95,
+      "atr20_to_60": 0.9501,
       "contractions": [
         2.6894,
         2.4538,
@@ -194776,7 +194757,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 331137682.0,
+      "avg_value_20d": 331293915.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 86,
@@ -194868,7 +194849,7 @@
         "週線 Squeeze 爆發"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 503555530.0,
+      "avg_value_20d": 504364686.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 74,
@@ -194906,7 +194887,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.9581,
+      "atr20_to_60": 0.9582,
       "contractions": [
         10.1601,
         5.2576,
@@ -194961,7 +194942,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 501713033.0,
+      "avg_value_20d": 502568753.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 73,
@@ -195055,7 +195036,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 525471755.0,
+      "avg_value_20d": 525691123.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 93,
@@ -195147,7 +195128,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 32789292.0,
+      "avg_value_20d": 32788958.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 61,
@@ -195187,7 +195168,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.8687,
+      "atr20_to_60": 0.8688,
       "contractions": [
         3.3548,
         12.9225,
@@ -195242,7 +195223,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 515521592.0,
+      "avg_value_20d": 515519800.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 80,
@@ -195334,7 +195315,7 @@
         "週線 Squeeze 爆發"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 565508954.0,
+      "avg_value_20d": 565509820.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 73,
@@ -195427,7 +195408,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 8966093099.0,
+      "avg_value_20d": 9004062821.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 61,
@@ -195518,7 +195499,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 29529314.0,
+      "avg_value_20d": 29529355.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 87,
@@ -195556,7 +195537,7 @@
         "pivot_valid": true,
         "current_clear_trigger": true
       },
-      "atr20_to_60": 0.9269,
+      "atr20_to_60": 0.9273,
       "contractions": [
         8.3137,
         4.6172,
@@ -195611,7 +195592,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 52374105.0,
+      "avg_value_20d": 52374142.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 85,
@@ -195703,7 +195684,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 70193904.0,
+      "avg_value_20d": 70193941.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 96,
@@ -195794,7 +195775,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 27686715.0,
+      "avg_value_20d": 27686685.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 80,
@@ -195885,7 +195866,7 @@
         "接近 Pivot"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 30093253.0,
+      "avg_value_20d": 30154392.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 84,
@@ -195977,7 +195958,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 20317580.0,
+      "avg_value_20d": 20317555.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 89,
@@ -196068,7 +196049,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 70243920.0,
+      "avg_value_20d": 70250759.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 90,
@@ -196104,7 +196085,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.7811,
+      "atr20_to_60": 0.7816,
       "contractions": [
         13.3748,
         14.1555,
@@ -196158,111 +196139,13 @@
         "VCP 4/5"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 79839963.0,
+      "avg_value_20d": 79839988.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 72,
       "rs_universe": 1569,
       "tt_count": null,
       "tt_fail": [],
-      "is_new": true,
-      "new_reason": "今日達到 VCP 4/5 入選門檻"
-    },
-    {
-      "market": "US",
-      "symbol": "CAT",
-      "name": "Caterpillar Inc.",
-      "exchange": "",
-      "score": 4,
-      "stop_price": 528.0,
-      "breakout_vol_ratio": null,
-      "score_components": {
-        "trend": false,
-        "two_contractions": true,
-        "contracting": true,
-        "volume_dry": true,
-        "pivot_condition": true
-      },
-      "structure_quality_good": false,
-      "structure_quality_label": "",
-      "structure_quality_components": {
-        "trend": false,
-        "two_contractions": true,
-        "regression_contracting": true,
-        "volume_dry": true,
-        "atr20_to_60_le_1": true,
-        "pivot_valid": true,
-        "current_clear_trigger": false
-      },
-      "atr20_to_60": 0.6672,
-      "contractions": [
-        20.4345,
-        22.392,
-        15.6671,
-        11.3419
-      ],
-      "contraction_bars": [
-        13,
-        6,
-        6,
-        8
-      ],
-      "time_shrinking": false,
-      "last_tight": false,
-      "contracts": "-20% → -22% → -16% → -11%",
-      "pivot": 605.28,
-      "last": 574.12,
-      "distance": -5.15,
-      "change_pct": -1.69,
-      "volume_dry": true,
-      "type": "forming",
-      "state": "⚪ VCP 成形中",
-      "squeeze_level": "none",
-      "squeeze_state": "⚪ 無壓縮",
-      "momentum": "↘ 多方減弱",
-      "momentum_dir": "bull_down",
-      "squeeze_run_days": 0,
-      "squeeze_fire_days": null,
-      "squeeze_fire": false,
-      "squeeze_fire_dir": null,
-      "squeeze_fire_prev_level": "",
-      "squeeze_fire_prev_bars": 0,
-      "sqz_w_level": "",
-      "sqz_w_run": 0,
-      "sqz_w_fire_weeks": null,
-      "sqz_w_fire": false,
-      "sqz_w_fire_dir": null,
-      "sqz_w_prev_level": "",
-      "sqz_w_prev_bars": 0,
-      "sqz_w_partial": true,
-      "combo": false,
-      "breakout_days": null,
-      "breakout_date": null,
-      "breakout_return_pct": null,
-      "breakout_high_pct": null,
-      "holding_pivot": false,
-      "pulse_signal": "wait",
-      "pulse_label": "⏳ 等待",
-      "pulse_points": 1,
-      "pulse_reasons": [
-        "VCP 4/5"
-      ],
-      "data_date": "2026-12-30",
-      "avg_value_20d": 1584348682.0,
-      "industry": "",
-      "split_adjusted": false,
-      "rs_rating": 16,
-      "rs_universe": 1569,
-      "tt_count": 0,
-      "tt_fail": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7
-      ],
       "is_new": true,
       "new_reason": "今日達到 VCP 4/5 入選門檻"
     },
@@ -196346,7 +196229,7 @@
         "VCP 4/5"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 38042112.0,
+      "avg_value_20d": 38042754.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 80,
@@ -196438,7 +196321,7 @@
         "週線 Squeeze 爆發"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 189466112.0,
+      "avg_value_20d": 189468710.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 75,
@@ -196474,7 +196357,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.7398,
+      "atr20_to_60": 0.7396,
       "contractions": [
         10.3314,
         4.1887,
@@ -196529,7 +196412,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 120586545.0,
+      "avg_value_20d": 120686204.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 81,
@@ -196621,10 +196504,10 @@
         "空方減弱"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 72336920.0,
+      "avg_value_20d": 72337287.0,
       "industry": "",
       "split_adjusted": false,
-      "rs_rating": 32,
+      "rs_rating": 31,
       "rs_universe": 1569,
       "tt_count": 0,
       "tt_fail": [
@@ -196720,7 +196603,7 @@
         "週線 Squeeze 爆發"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 281302850.0,
+      "avg_value_20d": 281365354.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 60,
@@ -196759,7 +196642,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.8001,
+      "atr20_to_60": 0.8086,
       "contractions": [
         2.8301,
         4.2361,
@@ -196814,7 +196697,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 54778328.0,
+      "avg_value_20d": 54778337.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 87,
@@ -196905,7 +196788,7 @@
         "中度壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 25011986.0,
+      "avg_value_20d": 25011991.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 88,
@@ -196943,7 +196826,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 1.0327,
+      "atr20_to_60": 1.0329,
       "contractions": [
         5.6415,
         9.5769,
@@ -196997,7 +196880,7 @@
         "VCP 4/5"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 50493277.0,
+      "avg_value_20d": 50493314.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 90,
@@ -197089,7 +196972,7 @@
         "多方增強"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 23808311.0,
+      "avg_value_20d": 23808543.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 94,
@@ -197179,7 +197062,7 @@
         "VCP 4/5"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 25980105.0,
+      "avg_value_20d": 25980029.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 90,
@@ -197271,7 +197154,7 @@
         "週線 Squeeze 爆發"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 15970554.0,
+      "avg_value_20d": 15970712.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 94,
@@ -197362,7 +197245,7 @@
         "Squeeze 剛爆發（前 3 日一般壓縮）"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 30648848.0,
+      "avg_value_20d": 30648825.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 84,
@@ -197455,7 +197338,7 @@
         "VCP 4/5"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 13455433.0,
+      "avg_value_20d": 13455442.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 92,
@@ -197546,7 +197429,7 @@
         "一般壓縮"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 19615948.0,
+      "avg_value_20d": 19618143.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 19,
@@ -197589,7 +197472,7 @@
         "pivot_valid": true,
         "current_clear_trigger": false
       },
-      "atr20_to_60": 0.8614,
+      "atr20_to_60": 0.8638,
       "contractions": [
         5.172,
         7.6181,
@@ -197643,7 +197526,7 @@
         "VCP 4/5"
       ],
       "data_date": "2026-12-30",
-      "avg_value_20d": 44357814.0,
+      "avg_value_20d": 44357799.0,
       "industry": "",
       "split_adjusted": false,
       "rs_rating": 69,
@@ -197654,6 +197537,101 @@
       ],
       "is_new": true,
       "new_reason": "今日達到 VCP 4/5 入選門檻"
+    },
+    {
+      "market": "US",
+      "symbol": "TMDX",
+      "name": "TransMedics Group, Inc.",
+      "exchange": "",
+      "score": 4,
+      "stop_price": 85.0,
+      "breakout_vol_ratio": null,
+      "score_components": {
+        "trend": true,
+        "two_contractions": true,
+        "contracting": false,
+        "volume_dry": true,
+        "pivot_condition": true
+      },
+      "structure_quality_good": false,
+      "structure_quality_label": "",
+      "structure_quality_components": {
+        "trend": true,
+        "two_contractions": true,
+        "regression_contracting": false,
+        "volume_dry": true,
+        "atr20_to_60_le_1": true,
+        "pivot_valid": true,
+        "current_clear_trigger": false
+      },
+      "atr20_to_60": 0.9196,
+      "contractions": [
+        10.7074,
+        16.6109,
+        11.5939,
+        12.8291
+      ],
+      "contraction_bars": [
+        7,
+        13,
+        2,
+        4
+      ],
+      "time_shrinking": false,
+      "last_tight": false,
+      "contracts": "-11% → -17% → -12% → -13%",
+      "pivot": 98.8,
+      "last": 92.49,
+      "distance": -6.39,
+      "change_pct": -4.76,
+      "volume_dry": true,
+      "type": "forming",
+      "state": "⚪ VCP 成形中",
+      "squeeze_level": "weak",
+      "squeeze_state": "🩷 一般壓縮",
+      "momentum": "↓ 空方增強",
+      "momentum_dir": "bear_down",
+      "squeeze_run_days": 18,
+      "squeeze_fire_days": null,
+      "squeeze_fire": false,
+      "squeeze_fire_dir": null,
+      "squeeze_fire_prev_level": "",
+      "squeeze_fire_prev_bars": 0,
+      "sqz_w_level": "weak",
+      "sqz_w_run": 7,
+      "sqz_w_fire_weeks": null,
+      "sqz_w_fire": false,
+      "sqz_w_fire_dir": null,
+      "sqz_w_prev_level": "",
+      "sqz_w_prev_bars": 0,
+      "sqz_w_partial": true,
+      "combo": true,
+      "breakout_days": null,
+      "breakout_date": null,
+      "breakout_return_pct": null,
+      "breakout_high_pct": null,
+      "holding_pivot": false,
+      "pulse_signal": "wait",
+      "pulse_label": "⏳ 等待",
+      "pulse_points": 1.5,
+      "pulse_reasons": [
+        "VCP 4/5",
+        "一般壓縮"
+      ],
+      "data_date": "2026-12-30",
+      "avg_value_20d": 59481619.0,
+      "industry": "",
+      "split_adjusted": false,
+      "rs_rating": 58,
+      "rs_universe": 1569,
+      "tt_count": 4,
+      "tt_fail": [
+        2,
+        3,
+        7
+      ],
+      "is_new": false,
+      "new_reason": ""
     }
   ],
   "intraday_results": [
