@@ -3,11 +3,11 @@
   "status": "ok",
   "market": "TW",
   "mode": "full",
-  "generated_at": "2027-01-01T18:32:28+08:00",
+  "generated_at": "2027-01-02T02:59:45+08:00",
   "source_note": "近期新聞由 Google News RSS 公開索引彙整；VCPulse 僅整理事件、可能影響與當下價格反應，不預測新聞一定造成上漲或下跌。",
   "updated_stocks": 133,
-  "ok": 130,
-  "failed": 3,
+  "ok": 0,
+  "failed": 133,
   "stocks": {
     "1216": {
       "symbol": "1216",
@@ -51,7 +51,8 @@
           "market_reaction": "當日價格反應相對有限（+0.9%）。 目前接近 Pivot。",
           "vcp_relation": "💎 結構品質佳；VCP 5/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E7%B5%B1%E4%B8%80%22+%E5%8F%B0%E8%82%A1+OR+1216&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "3691": {
       "symbol": "3691",
@@ -95,7 +96,8 @@
           "market_reaction": "當日價格反應偏強（+4.6%）。 目前為今日帶量突破 Pivot。",
           "vcp_relation": "💎 結構品質佳；VCP 4/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E7%A2%A9%E7%A6%BE%22+%E5%8F%B0%E8%82%A1+OR+3691&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "4566": {
       "symbol": "4566",
@@ -127,7 +129,8 @@
           "market_reaction": "當日價格反應偏強（+3.8%）。 目前為今日帶量突破 Pivot。",
           "vcp_relation": "💎 結構品質佳；VCP 4/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E6%99%82%E7%A2%A9%E5%B7%A5%E6%A5%AD%22+%E5%8F%B0%E8%82%A1+OR+4566&hl=zh-TW&gl=TW&ceid=TW:zh-"
     },
     "2603": {
       "symbol": "2603",
@@ -171,7 +174,8 @@
           "market_reaction": "當日價格反應相對有限（+0.6%）。 目前為今日帶量突破 Pivot。",
           "vcp_relation": "💎 結構品質佳；VCP 4/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E9%95%B7%E6%A6%AE%22+%E5%8F%B0%E8%82%A1+OR+2603&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "5483": {
       "symbol": "5483",
@@ -215,7 +219,8 @@
           "market_reaction": "當日價格反應偏強（+3.7%）。 目前為今日帶量突破 Pivot。",
           "vcp_relation": "VCP 4/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E4%B8%AD%E7%BE%8E%E6%99%B6%22+%E5%8F%B0%E8%82%A1+OR+5483&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "6922": {
       "symbol": "6922",
@@ -259,7 +264,8 @@
           "market_reaction": "當日價格反應偏強（+9.9%）。 目前接近 Pivot。",
           "vcp_relation": "VCP 4/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%AE%B8%E6%9B%9C%22+%E5%8F%B0%E8%82%A1+OR+6922&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "2027": {
       "symbol": "2027",
@@ -279,7 +285,8 @@
           "market_reaction": "當日價格反應相對有限（-0.9%）。 目前接近 Pivot。",
           "vcp_relation": "💎 結構品質佳；VCP 5/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%A4%A7%E6%88%90%E9%8B%BC%22+%E5%8F%B0%E8%82%A1+OR+2027&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "6488": {
       "symbol": "6488",
@@ -323,7 +330,8 @@
           "market_reaction": "當日價格反應偏強（+5.8%）。 目前接近 Pivot。",
           "vcp_relation": "VCP 4/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E7%92%B0%E7%90%83%E6%99%B6%22+%E5%8F%B0%E8%82%A1+OR+6488&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "4571": {
       "symbol": "4571",
@@ -367,7 +375,8 @@
           "market_reaction": "當日價格反應偏強（+4.9%）。 目前接近 Pivot。",
           "vcp_relation": "VCP 4/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E9%88%9E%E8%88%88-KY%22+%E5%8F%B0%E8%82%A1+OR+4571&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "2610": {
       "symbol": "2610",
@@ -411,7 +420,8 @@
           "market_reaction": "當日價格反應偏強（+4.5%）。 目前接近 Pivot。",
           "vcp_relation": "VCP 4/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E8%8F%AF%E8%88%AA%22+%E5%8F%B0%E8%82%A1+OR+2610&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "3653": {
       "symbol": "3653",
@@ -455,7 +465,8 @@
           "market_reaction": "當日價格反應相對有限（-2.0%）。 目前接近 Pivot。",
           "vcp_relation": "💎 結構品質佳；VCP 4/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%81%A5%E7%AD%96%22+%E5%8F%B0%E8%82%A1+OR+3653&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "1476": {
       "symbol": "1476",
@@ -499,14 +510,16 @@
           "market_reaction": "當日價格反應偏強（+3.6%）。 目前接近 Pivot。",
           "vcp_relation": "VCP 4/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%84%92%E9%B4%BB%22+%E5%8F%B0%E8%82%A1+OR+1476&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "5521": {
       "symbol": "5521",
       "name": "工信",
       "market": "TW",
       "updated_at": "2027-01-01T18:31+08:00",
-      "items": []
+      "items": [],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%B7%A5%E4%BF%A1%22+%E5%8F%B0%E8%82%A1+OR+5521&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "9933": {
       "symbol": "9933",
@@ -550,7 +563,8 @@
           "market_reaction": "當日價格反應偏強（+2.6%）。 目前接近 Pivot。",
           "vcp_relation": "VCP 4/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E4%B8%AD%E9%BC%8E%22+%E5%8F%B0%E8%82%A1+OR+9933&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "2033": {
       "symbol": "2033",
@@ -594,14 +608,16 @@
           "market_reaction": "當日價格反應相對有限（+0.5%）。 目前接近 Pivot。",
           "vcp_relation": "💎 結構品質佳；VCP 4/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E4%BD%B3%E5%A4%A7%22+%E5%8F%B0%E8%82%A1+OR+2033&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "5009": {
       "symbol": "5009",
       "name": "榮剛",
       "market": "TW",
       "updated_at": "2027-01-01T18:31+08:00",
-      "items": []
+      "items": [],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E6%A6%AE%E5%89%9B%22+%E5%8F%B0%E8%82%A1+OR+5009&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "2727": {
       "symbol": "2727",
@@ -645,7 +661,8 @@
           "market_reaction": "當日價格反應相對有限（+1.3%）。 目前接近 Pivot。",
           "vcp_relation": "VCP 4/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E7%8E%8B%E5%93%81%22+%E5%8F%B0%E8%82%A1+OR+2727&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "2421": {
       "symbol": "2421",
@@ -677,7 +694,8 @@
           "market_reaction": "當日價格反應相對有限（+0.8%）。 目前接近 Pivot。",
           "vcp_relation": "VCP 4/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%BB%BA%E6%BA%96%22+%E5%8F%B0%E8%82%A1+OR+2421&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "1210": {
       "symbol": "1210",
@@ -721,7 +739,8 @@
           "market_reaction": "當日價格反應相對有限（+0.8%）。 目前接近 Pivot。",
           "vcp_relation": "VCP 4/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%A4%A7%E6%88%90%22+%E5%8F%B0%E8%82%A1+OR+1210&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "3311": {
       "symbol": "3311",
@@ -765,7 +784,8 @@
           "market_reaction": "當日價格反應偏強（+10.0%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "💎 結構品質佳；VCP 3/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E9%96%8E%E6%9A%89%22+%E5%8F%B0%E8%82%A1+OR+3311&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "6689": {
       "symbol": "6689",
@@ -809,7 +829,8 @@
           "market_reaction": "當日價格反應偏強（+9.9%）。 目前仍在 VCP 成形階段。",
           "vcp_relation": "💎 結構品質佳；VCP 4/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E4%BC%8A%E9%9B%B2%E8%B0%B7%22+%E5%8F%B0%E8%82%A1+OR+6689&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "2254": {
       "symbol": "2254",
@@ -829,7 +850,8 @@
           "market_reaction": "當日價格反應相對有限（+0.3%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "💎 結構品質佳；VCP 3/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%B7%A8%E9%8E%A7%E7%B2%BE%E5%AF%86%22+%E5%8F%B0%E8%82%A1+OR+2254&hl=zh-TW&gl=TW&ceid=TW:zh-"
     },
     "2609": {
       "symbol": "2609",
@@ -873,7 +895,8 @@
           "market_reaction": "當日價格反應相對有限（+0.3%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "💎 結構品質佳；VCP 3/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E9%99%BD%E6%98%8E%22+%E5%8F%B0%E8%82%A1+OR+2609&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "1503": {
       "symbol": "1503",
@@ -893,14 +916,16 @@
           "market_reaction": "當日價格反應相對有限（+2.0%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 3/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%A3%AB%E9%9B%BB%22+%E5%8F%B0%E8%82%A1+OR+1503&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "3609": {
       "symbol": "3609",
       "name": "三一東林",
       "market": "TW",
       "updated_at": "2027-01-01T18:31+08:00",
-      "items": []
+      "items": [],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E4%B8%89%E4%B8%80%E6%9D%B1%E6%9E%97%22+%E5%8F%B0%E8%82%A1+OR+3609&hl=zh-TW&gl=TW&ceid=TW:zh-"
     },
     "6470": {
       "symbol": "6470",
@@ -944,7 +969,8 @@
           "market_reaction": "當日價格反應偏強（+2.3%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%AE%87%E6%99%BA%22+%E5%8F%B0%E8%82%A1+OR+6470&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "2453": {
       "symbol": "2453",
@@ -964,7 +990,8 @@
           "market_reaction": "當日價格反應相對有限（+1.6%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%87%8C%E7%BE%A4%22+%E5%8F%B0%E8%82%A1+OR+2453&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "2353": {
       "symbol": "2353",
@@ -1008,7 +1035,8 @@
           "market_reaction": "當日價格反應相對有限（+1.6%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%AE%8F%E7%A2%81%22+%E5%8F%B0%E8%82%A1+OR+2353&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "6579": {
       "symbol": "6579",
@@ -1052,7 +1080,8 @@
           "market_reaction": "當日價格反應相對有限（+1.2%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E7%A0%94%E6%8F%9A%22+%E5%8F%B0%E8%82%A1+OR+6579&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "6176": {
       "symbol": "6176",
@@ -1084,21 +1113,24 @@
           "market_reaction": "當日價格反應偏弱（-2.6%）。 目前接近 Pivot。",
           "vcp_relation": "VCP 4/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E7%91%9E%E5%84%80%22+%E5%8F%B0%E8%82%A1+OR+6176&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "5209": {
       "symbol": "5209",
       "name": "新鼎",
       "market": "TW",
       "updated_at": "2027-01-01T18:31+08:00",
-      "items": []
+      "items": [],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E6%96%B0%E9%BC%8E%22+%E5%8F%B0%E8%82%A1+OR+5209&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "3708": {
       "symbol": "3708",
       "name": "上緯控股",
       "market": "TW",
       "updated_at": "2027-01-01T18:31+08:00",
-      "items": []
+      "items": [],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E4%B8%8A%E7%B7%AF%E6%8E%A7%E8%82%A1%22+%E5%8F%B0%E8%82%A1+OR+3708&hl=zh-TW&gl=TW&ceid=TW:zh-"
     },
     "3703": {
       "symbol": "3703",
@@ -1142,7 +1174,8 @@
           "market_reaction": "當日價格反應相對有限（-1.5%）。 目前接近 Pivot。",
           "vcp_relation": "VCP 4/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E6%AC%A3%E9%99%B8%22+%E5%8F%B0%E8%82%A1+OR+3703&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "4961": {
       "symbol": "4961",
@@ -1150,7 +1183,7 @@
       "market": "TW",
       "updated_at": "2027-01-01T16:34+08:00",
       "items": [],
-      "fetch_error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E5%A4%A9%E9%88%BA%22+%E5%8F%B0%E8%82%A1+OR+4961&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%A4%A9%E9%88%BA%22+%E5%8F%B0%E8%82%A1+OR+4961&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "2615": {
       "symbol": "2615",
@@ -1195,21 +1228,23 @@
           "vcp_relation": "VCP 4/5；量縮"
         }
       ],
-      "fetch_error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E8%90%AC%E6%B5%B7%22+%E5%8F%B0%E8%82%A1+OR+2615&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E8%90%AC%E6%B5%B7%22+%E5%8F%B0%E8%82%A1+OR+2615&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "6782": {
       "symbol": "6782",
       "name": "視陽",
       "market": "TW",
       "updated_at": "2027-01-01T18:31+08:00",
-      "items": []
+      "items": [],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E8%A6%96%E9%99%BD%22+%E5%8F%B0%E8%82%A1+OR+6782&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "9914": {
       "symbol": "9914",
       "name": "美利達",
       "market": "TW",
       "updated_at": "2027-01-01T18:31+08:00",
-      "items": []
+      "items": [],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E7%BE%8E%E5%88%A9%E9%81%94%22+%E5%8F%B0%E8%82%A1+OR+9914&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "7767": {
       "symbol": "7767",
@@ -1253,7 +1288,8 @@
           "market_reaction": "當日價格反應偏強（+9.6%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E4%BB%81%E5%A4%A7%E8%B3%87%E8%A8%8A%22+%E5%8F%B0%E8%82%A1+OR+7767&hl=zh-TW&gl=TW&ceid=TW:zh-"
     },
     "8436": {
       "symbol": "8436",
@@ -1297,7 +1333,8 @@
           "market_reaction": "當日價格反應偏強（+4.0%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 3/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%A4%A7%E6%B1%9F%22+%E5%8F%B0%E8%82%A1+OR+8436&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "4938": {
       "symbol": "4938",
@@ -1341,7 +1378,8 @@
           "market_reaction": "當日價格反應偏弱（-2.2%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 3/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%92%8C%E7%A2%A9%22+%E5%8F%B0%E8%82%A1+OR+4938&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "2345": {
       "symbol": "2345",
@@ -1385,7 +1423,8 @@
           "market_reaction": "當日價格反應偏強（+10.0%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E6%99%BA%E9%82%A6%22+%E5%8F%B0%E8%82%A1+OR+2345&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "2471": {
       "symbol": "2471",
@@ -1429,7 +1468,8 @@
           "market_reaction": "當日價格反應偏強（+9.9%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E8%B3%87%E9%80%9A%22+%E5%8F%B0%E8%82%A1+OR+2471&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "8099": {
       "symbol": "8099",
@@ -1473,7 +1513,8 @@
           "market_reaction": "當日價格反應偏強（+9.9%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%A4%A7%E4%B8%96%E7%A7%91%22+%E5%8F%B0%E8%82%A1+OR+8099&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "6614": {
       "symbol": "6614",
@@ -1517,7 +1558,8 @@
           "market_reaction": "當日價格反應偏強（+9.9%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E8%B3%87%E6%8B%93%E5%AE%8F%E5%AE%87%22+%E5%8F%B0%E8%82%A1+OR+6614&hl=zh-TW&gl=TW&ceid=TW:zh-"
     },
     "7819": {
       "symbol": "7819",
@@ -1561,7 +1603,8 @@
           "market_reaction": "當日價格反應偏強（+9.9%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E7%B2%BE%E8%AA%A0%E9%87%91%E8%9E%8D%22+%E5%8F%B0%E8%82%A1+OR+7819&hl=zh-TW&gl=TW&ceid=TW:zh-"
     },
     "7765": {
       "symbol": "7765",
@@ -1605,7 +1648,8 @@
           "market_reaction": "當日價格反應偏強（+9.9%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E4%B8%AD%E8%8F%AF%E8%B3%87%E5%AE%89%22+%E5%8F%B0%E8%82%A1+OR+7765&hl=zh-TW&gl=TW&ceid=TW:zh-"
     },
     "6690": {
       "symbol": "6690",
@@ -1649,7 +1693,8 @@
           "market_reaction": "當日價格反應偏強（+9.9%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%AE%89%E7%A2%81%E8%B3%87%E8%A8%8A%22+%E5%8F%B0%E8%82%A1+OR+6690&hl=zh-TW&gl=TW&ceid=TW:zh-"
     },
     "2480": {
       "symbol": "2480",
@@ -1693,7 +1738,8 @@
           "market_reaction": "當日價格反應偏強（+9.9%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E6%95%A6%E9%99%BD%E7%A7%91%22+%E5%8F%B0%E8%82%A1+OR+2480&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "6590": {
       "symbol": "6590",
@@ -1737,7 +1783,8 @@
           "market_reaction": "當日價格反應偏強（+9.8%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E6%99%AE%E9%B4%BB%22+%E5%8F%B0%E8%82%A1+OR+6590&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "2543": {
       "symbol": "2543",
@@ -1781,7 +1828,8 @@
           "market_reaction": "當日價格反應偏強（+9.8%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E7%9A%87%E6%98%8C%22+%E5%8F%B0%E8%82%A1+OR+2543&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "7823": {
       "symbol": "7823",
@@ -1825,14 +1873,16 @@
           "market_reaction": "當日價格反應偏強（+9.8%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%A5%A7%E7%BE%A9%E8%B3%BD%E5%8D%9A-KY%E5%89%B5%22+%E5%8F%B0%E8%82%A1+OR+7823&hl=zh-TW&gl=TW"
     },
     "3062": {
       "symbol": "3062",
       "name": "建漢",
       "market": "TW",
       "updated_at": "2027-01-01T18:31+08:00",
-      "items": []
+      "items": [],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%BB%BA%E6%BC%A2%22+%E5%8F%B0%E8%82%A1+OR+3062&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "6214": {
       "symbol": "6214",
@@ -1876,7 +1926,8 @@
           "market_reaction": "當日價格反應偏強（+9.3%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E7%B2%BE%E8%AA%A0%22+%E5%8F%B0%E8%82%A1+OR+6214&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "6279": {
       "symbol": "6279",
@@ -1908,7 +1959,8 @@
           "market_reaction": "當日價格反應相對有限（-1.0%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 3/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E8%83%A1%E9%80%A3%22+%E5%8F%B0%E8%82%A1+OR+6279&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "2208": {
       "symbol": "2208",
@@ -1952,7 +2004,8 @@
           "market_reaction": "當日價格反應相對有限（+0.9%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 3/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%8F%B0%E8%88%B9%22+%E5%8F%B0%E8%82%A1+OR+2208&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "6023": {
       "symbol": "6023",
@@ -1996,7 +2049,8 @@
           "market_reaction": "當日價格反應相對有限（+0.7%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 3/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%85%83%E5%A4%A7%E6%9C%9F%22+%E5%8F%B0%E8%82%A1+OR+6023&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "8431": {
       "symbol": "8431",
@@ -2040,7 +2094,8 @@
           "market_reaction": "當日價格反應相對有限（+0.6%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 3/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%8C%AF%E9%91%BD%E7%A7%91%22+%E5%8F%B0%E8%82%A1+OR+8431&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "2379": {
       "symbol": "2379",
@@ -2084,7 +2139,8 @@
           "market_reaction": "當日價格反應偏強（+4.6%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E7%91%9E%E6%98%B1%22+%E5%8F%B0%E8%82%A1+OR+2379&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "6811": {
       "symbol": "6811",
@@ -2128,7 +2184,8 @@
           "market_reaction": "當日價格反應偏強（+8.4%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%AE%8F%E7%A2%81%E8%B3%87%E8%A8%8A%22+%E5%8F%B0%E8%82%A1+OR+6811&hl=zh-TW&gl=TW&ceid=TW:zh-"
     },
     "2412": {
       "symbol": "2412",
@@ -2172,7 +2229,8 @@
           "market_reaction": "當日價格反應相對有限（-0.3%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 3/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E4%B8%AD%E8%8F%AF%E9%9B%BB%22+%E5%8F%B0%E8%82%A1+OR+2412&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "8016": {
       "symbol": "8016",
@@ -2192,7 +2250,8 @@
           "market_reaction": "當日價格反應相對有限（+0.2%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 3/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E7%9F%BD%E5%89%B5%22+%E5%8F%B0%E8%82%A1+OR+8016&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "9917": {
       "symbol": "9917",
@@ -2236,7 +2295,8 @@
           "market_reaction": "當日價格反應相對有限（+0.0%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 3/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E4%B8%AD%E4%BF%9D%E7%A7%91%22+%E5%8F%B0%E8%82%A1+OR+9917&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "8272": {
       "symbol": "8272",
@@ -2280,7 +2340,8 @@
           "market_reaction": "當日價格反應偏強（+7.6%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%85%A8%E6%99%AF%E8%BB%9F%E9%AB%94%22+%E5%8F%B0%E8%82%A1+OR+8272&hl=zh-TW&gl=TW&ceid=TW:zh-"
     },
     "5388": {
       "symbol": "5388",
@@ -2325,7 +2386,7 @@
           "vcp_relation": "VCP 1/5"
         }
       ],
-      "fetch_error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E4%B8%AD%E7%A3%8A%22+%E5%8F%B0%E8%82%A1+OR+5388&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E4%B8%AD%E7%A3%8A%22+%E5%8F%B0%E8%82%A1+OR+5388&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "8050": {
       "symbol": "8050",
@@ -2369,7 +2430,8 @@
           "market_reaction": "當日價格反應偏弱（-2.3%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%BB%A3%E7%A9%8D%22+%E5%8F%B0%E8%82%A1+OR+8050&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "1536": {
       "symbol": "1536",
@@ -2413,7 +2475,8 @@
           "market_reaction": "當日價格反應偏強（+10.0%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%92%8C%E5%A4%A7%22+%E5%8F%B0%E8%82%A1+OR+1536&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "3022": {
       "symbol": "3022",
@@ -2457,7 +2520,8 @@
           "market_reaction": "當日價格反應偏強（+9.9%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%A8%81%E5%BC%B7%E9%9B%BB%22+%E5%8F%B0%E8%82%A1+OR+3022&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "4540": {
       "symbol": "4540",
@@ -2501,7 +2565,8 @@
           "market_reaction": "當日價格反應偏強（+9.9%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%85%A8%E7%90%83%E5%82%B3%E5%8B%95%22+%E5%8F%B0%E8%82%A1+OR+4540&hl=zh-TW&gl=TW&ceid=TW:zh-"
     },
     "6902": {
       "symbol": "6902",
@@ -2545,14 +2610,16 @@
           "market_reaction": "當日價格反應偏強（+9.9%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22GOGOLOOK%22+%E5%8F%B0%E8%82%A1+OR+6902&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "6188": {
       "symbol": "6188",
       "name": "廣明",
       "market": "TW",
       "updated_at": "2027-01-01T18:31+08:00",
-      "items": []
+      "items": [],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%BB%A3%E6%98%8E%22+%E5%8F%B0%E8%82%A1+OR+6188&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "7805": {
       "symbol": "7805",
@@ -2596,7 +2663,8 @@
           "market_reaction": "當日價格反應偏強（+9.8%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%A8%81%E8%81%AF%E9%80%9A%22+%E5%8F%B0%E8%82%A1+OR+7805&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "6533": {
       "symbol": "6533",
@@ -2616,7 +2684,8 @@
           "market_reaction": "當日價格反應相對有限（+1.6%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E6%99%B6%E5%BF%83%E7%A7%91%22+%E5%8F%B0%E8%82%A1+OR+6533&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "6561": {
       "symbol": "6561",
@@ -2660,7 +2729,8 @@
           "market_reaction": "當日價格反應相對有限（-1.5%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E6%98%AF%E6%96%B9%22+%E5%8F%B0%E8%82%A1+OR+6561&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "1519": {
       "symbol": "1519",
@@ -2704,7 +2774,8 @@
           "market_reaction": "當日價格反應相對有限（-1.2%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E8%8F%AF%E5%9F%8E%22+%E5%8F%B0%E8%82%A1+OR+1519&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "4105": {
       "symbol": "4105",
@@ -2748,7 +2819,8 @@
           "market_reaction": "當日價格反應相對有限（+1.2%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E6%9D%B1%E6%B4%8B%22+%E5%8F%B0%E8%82%A1+OR+4105&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "5212": {
       "symbol": "5212",
@@ -2792,7 +2864,8 @@
           "market_reaction": "當日價格反應偏強（+5.2%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%87%8C%E7%B6%B2%22+%E5%8F%B0%E8%82%A1+OR+5212&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "8114": {
       "symbol": "8114",
@@ -2824,7 +2897,8 @@
           "market_reaction": "當日價格反應相對有限（-1.2%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E6%8C%AF%E6%A8%BA%E9%9B%BB%22+%E5%8F%B0%E8%82%A1+OR+8114&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "1609": {
       "symbol": "1609",
@@ -2856,7 +2930,8 @@
           "market_reaction": "當日價格反應偏強（+5.2%）。 目前仍在 VCP 成形階段。",
           "vcp_relation": "VCP 4/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%A4%A7%E4%BA%9E%22+%E5%8F%B0%E8%82%A1+OR+1609&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "3029": {
       "symbol": "3029",
@@ -2900,7 +2975,8 @@
           "market_reaction": "當日價格反應偏強（+5.2%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E9%9B%B6%E5%A3%B9%22+%E5%8F%B0%E8%82%A1+OR+3029&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "2466": {
       "symbol": "2466",
@@ -2944,7 +3020,8 @@
           "market_reaction": "當日價格反應相對有限（+1.0%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%86%A0%E8%A5%BF%E9%9B%BB%22+%E5%8F%B0%E8%82%A1+OR+2466&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "2540": {
       "symbol": "2540",
@@ -2964,7 +3041,8 @@
           "market_reaction": "當日價格反應相對有限（+0.9%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E6%84%9B%E5%B1%B1%E6%9E%97%22+%E5%8F%B0%E8%82%A1+OR+2540&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "2332": {
       "symbol": "2332",
@@ -3008,7 +3086,8 @@
           "market_reaction": "當日價格反應相對有限（+0.8%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%8F%8B%E8%A8%8A%22+%E5%8F%B0%E8%82%A1+OR+2332&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "2504": {
       "symbol": "2504",
@@ -3052,7 +3131,8 @@
           "market_reaction": "當日價格反應相對有限（+0.7%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%9C%8B%E7%94%A2%22+%E5%8F%B0%E8%82%A1+OR+2504&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "4123": {
       "symbol": "4123",
@@ -3096,7 +3176,8 @@
           "market_reaction": "當日價格反應偏強（+4.5%）。 目前仍在 VCP 成形階段。",
           "vcp_relation": "VCP 4/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22%E6%99%9F%E5%BE%B7%22+%E5%8F%B0%E8%82%A1+OR+4123&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "2006": {
       "symbol": "2006",
@@ -3140,7 +3221,8 @@
           "market_reaction": "當日價格反應相對有限（-0.4%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E6%9D%B1%E5%92%8C%E9%8B%BC%E9%90%B5%22+%E5%8F%B0%E8%82%A1+OR+2006&hl=zh-TW&gl=TW&ceid=TW:zh-"
     },
     "3558": {
       "symbol": "3558",
@@ -3184,7 +3266,8 @@
           "market_reaction": "當日價格反應相對有限（-0.4%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E7%A5%9E%E6%BA%96%22+%E5%8F%B0%E8%82%A1+OR+3558&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "6245": {
       "symbol": "6245",
@@ -3228,7 +3311,8 @@
           "market_reaction": "當日價格反應相對有限（+0.3%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E7%AB%8B%E7%AB%AF%22+%E5%8F%B0%E8%82%A1+OR+6245&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "6743": {
       "symbol": "6743",
@@ -3272,7 +3356,8 @@
           "market_reaction": "當日價格反應相對有限（+0.3%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%AE%89%E6%99%AE%E6%96%B0%22+%E5%8F%B0%E8%82%A1+OR+6743&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "8071": {
       "symbol": "8071",
@@ -3316,7 +3401,8 @@
           "market_reaction": "當日價格反應偏強（+4.2%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E8%83%BD%E7%8E%87%E7%B6%B2%E9%80%9A%22+%E5%8F%B0%E8%82%A1+OR+8071&hl=zh-TW&gl=TW&ceid=TW:zh-"
     },
     "2207": {
       "symbol": "2207",
@@ -3360,14 +3446,16 @@
           "market_reaction": "當日價格反應相對有限（+0.0%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%92%8C%E6%B3%B0%E8%BB%8A%22+%E5%8F%B0%E8%82%A1+OR+2207&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "6199": {
       "symbol": "6199",
       "name": "天品",
       "market": "TW",
       "updated_at": "2027-01-01T18:32+08:00",
-      "items": []
+      "items": [],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%A4%A9%E5%93%81%22+%E5%8F%B0%E8%82%A1+OR+6199&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "6725": {
       "symbol": "6725",
@@ -3411,7 +3499,8 @@
           "market_reaction": "當日價格反應偏強（+3.9%）。 目前仍在 VCP 成形階段。",
           "vcp_relation": "VCP 4/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E7%9F%BD%E7%A7%91%E5%AE%8F%E6%99%9F%22+%E5%8F%B0%E8%82%A1+OR+6725&hl=zh-TW&gl=TW&ceid=TW:zh-"
     },
     "6901": {
       "symbol": "6901",
@@ -3431,7 +3520,8 @@
           "market_reaction": "當日價格反應偏強（+3.2%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E9%91%BD%E7%9F%B3%E6%8A%95%E8%B3%87%22+%E5%8F%B0%E8%82%A1+OR+6901&hl=zh-TW&gl=TW&ceid=TW:zh-"
     },
     "7777": {
       "symbol": "7777",
@@ -3475,7 +3565,8 @@
           "market_reaction": "當日價格反應偏強（+3.0%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E8%83%BD%E7%8E%87%E4%BA%9E%E6%B4%B2%22+%E5%8F%B0%E8%82%A1+OR+7777&hl=zh-TW&gl=TW&ceid=TW:zh-"
     },
     "6416": {
       "symbol": "6416",
@@ -3519,7 +3610,8 @@
           "market_reaction": "當日價格反應偏強（+3.0%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E7%91%9E%E7%A5%BA%E9%9B%BB%E9%80%9A%22+%E5%8F%B0%E8%82%A1+OR+6416&hl=zh-TW&gl=TW&ceid=TW:zh-"
     },
     "6584": {
       "symbol": "6584",
@@ -3563,7 +3655,8 @@
           "market_reaction": "當日價格反應偏強（+3.0%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%8D%97%E4%BF%8A%E5%9C%8B%E9%9A%9B%22+%E5%8F%B0%E8%82%A1+OR+6584&hl=zh-TW&gl=TW&ceid=TW:zh-"
     },
     "2419": {
       "symbol": "2419",
@@ -3607,7 +3700,8 @@
           "market_reaction": "當日價格反應偏強（+2.8%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E4%BB%B2%E7%90%A6%22+%E5%8F%B0%E8%82%A1+OR+2419&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "3014": {
       "symbol": "3014",
@@ -3651,7 +3745,8 @@
           "market_reaction": "當日價格反應偏強（+6.7%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E8%81%AF%E9%99%BD%22+%E5%8F%B0%E8%82%A1+OR+3014&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "2451": {
       "symbol": "2451",
@@ -3695,7 +3790,8 @@
           "market_reaction": "當日價格反應偏強（+2.7%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%89%B5%E8%A6%8B%22+%E5%8F%B0%E8%82%A1+OR+2451&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "3704": {
       "symbol": "3704",
@@ -3739,7 +3835,8 @@
           "market_reaction": "當日價格反應偏弱（-2.5%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%90%88%E5%8B%A4%E6%8E%A7%22+%E5%8F%B0%E8%82%A1+OR+3704&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "8478": {
       "symbol": "8478",
@@ -3783,14 +3880,16 @@
           "market_reaction": "當日價格反應偏強（+2.3%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E6%9D%B1%E5%93%A5%E9%81%8A%E8%89%87%22+%E5%8F%B0%E8%82%A1+OR+8478&hl=zh-TW&gl=TW&ceid=TW:zh-"
     },
     "2030": {
       "symbol": "2030",
       "name": "彰源",
       "market": "TW",
       "updated_at": "2027-01-01T18:32+08:00",
-      "items": []
+      "items": [],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%BD%B0%E6%BA%90%22+%E5%8F%B0%E8%82%A1+OR+2030&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "2464": {
       "symbol": "2464",
@@ -3834,7 +3933,8 @@
           "market_reaction": "當日價格反應相對有限（+2.0%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E7%9B%9F%E7%AB%8B%22+%E5%8F%B0%E8%82%A1+OR+2464&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "5258": {
       "symbol": "5258",
@@ -3866,7 +3966,8 @@
           "market_reaction": "當日價格反應相對有限（-1.9%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E8%99%B9%E5%A0%A1%22+%E5%8F%B0%E8%82%A1+OR+5258&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "5263": {
       "symbol": "5263",
@@ -3898,7 +3999,8 @@
           "market_reaction": "當日價格反應相對有限（+1.7%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E6%99%BA%E5%B4%B4%22+%E5%8F%B0%E8%82%A1+OR+5263&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "8069": {
       "symbol": "8069",
@@ -3942,14 +4044,16 @@
           "market_reaction": "當日價格反應相對有限（+1.7%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%85%83%E5%A4%AA%22+%E5%8F%B0%E8%82%A1+OR+8069&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "1514": {
       "symbol": "1514",
       "name": "亞力",
       "market": "TW",
       "updated_at": "2027-01-01T18:32+08:00",
-      "items": []
+      "items": [],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E4%BA%9E%E5%8A%9B%22+%E5%8F%B0%E8%82%A1+OR+1514&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "6143": {
       "symbol": "6143",
@@ -3993,28 +4097,32 @@
           "market_reaction": "當日價格反應相對有限（+1.6%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E6%8C%AF%E6%9B%9C%22+%E5%8F%B0%E8%82%A1+OR+6143&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "6412": {
       "symbol": "6412",
       "name": "群電",
       "market": "TW",
       "updated_at": "2027-01-01T18:32+08:00",
-      "items": []
+      "items": [],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E7%BE%A4%E9%9B%BB%22+%E5%8F%B0%E8%82%A1+OR+6412&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "1773": {
       "symbol": "1773",
       "name": "勝一",
       "market": "TW",
       "updated_at": "2027-01-01T18:32+08:00",
-      "items": []
+      "items": [],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%8B%9D%E4%B8%80%22+%E5%8F%B0%E8%82%A1+OR+1773&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "3059": {
       "symbol": "3059",
       "name": "華晶科",
       "market": "TW",
       "updated_at": "2027-01-01T18:32+08:00",
-      "items": []
+      "items": [],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E8%8F%AF%E6%99%B6%E7%A7%91%22+%E5%8F%B0%E8%82%A1+OR+3059&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "3529": {
       "symbol": "3529",
@@ -4058,14 +4166,16 @@
           "market_reaction": "當日價格反應相對有限（+1.4%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%8A%9B%E6%97%BA%22+%E5%8F%B0%E8%82%A1+OR+3529&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "3357": {
       "symbol": "3357",
       "name": "臺慶科",
       "market": "TW",
       "updated_at": "2027-01-01T18:32+08:00",
-      "items": []
+      "items": [],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E8%87%BA%E6%85%B6%E7%A7%91%22+%E5%8F%B0%E8%82%A1+OR+3357&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "6944": {
       "symbol": "6944",
@@ -4085,7 +4195,8 @@
           "market_reaction": "當日價格反應相對有限（-1.2%）。 目前仍在 VCP 成形階段。",
           "vcp_relation": "VCP 4/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%85%86%E8%81%AF%E5%AF%A6%E6%A5%AD%22+%E5%8F%B0%E8%82%A1+OR+6944&hl=zh-TW&gl=TW&ceid=TW:zh-"
     },
     "2002": {
       "symbol": "2002",
@@ -4129,7 +4240,8 @@
           "market_reaction": "當日價格反應相對有限（-1.1%）。 目前仍在 VCP 成形階段。",
           "vcp_relation": "VCP 4/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E4%B8%AD%E9%8B%BC%22+%E5%8F%B0%E8%82%A1+OR+2002&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "1590": {
       "symbol": "1590",
@@ -4149,7 +4261,8 @@
           "market_reaction": "當日價格反應相對有限（+1.0%）。 目前仍在 VCP 成形階段。",
           "vcp_relation": "VCP 4/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E4%BA%9E%E5%BE%B7%E5%AE%A2-KY%22+%E5%8F%B0%E8%82%A1+OR+1590&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "3152": {
       "symbol": "3152",
@@ -4169,7 +4282,8 @@
           "market_reaction": "當日價格反應相對有限（+0.9%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E7%92%9F%E5%BE%B7%22+%E5%8F%B0%E8%82%A1+OR+3152&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "1215": {
       "symbol": "1215",
@@ -4201,14 +4315,16 @@
           "market_reaction": "當日價格反應相對有限（+0.9%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%8D%9C%E8%9C%82%22+%E5%8F%B0%E8%82%A1+OR+1215&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "3005": {
       "symbol": "3005",
       "name": "神基",
       "market": "TW",
       "updated_at": "2027-01-01T18:32+08:00",
-      "items": []
+      "items": [],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E7%A5%9E%E5%9F%BA%22+%E5%8F%B0%E8%82%A1+OR+3005&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "2535": {
       "symbol": "2535",
@@ -4228,7 +4344,8 @@
           "market_reaction": "當日價格反應相對有限（-0.6%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E9%81%94%E6%AC%A3%E5%B7%A5%22+%E5%8F%B0%E8%82%A1+OR+2535&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "6753": {
       "symbol": "6753",
@@ -4272,14 +4389,16 @@
           "market_reaction": "當日價格反應相對有限（-0.4%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E9%BE%8D%E5%BE%B7%E9%80%A0%E8%88%B9%22+%E5%8F%B0%E8%82%A1+OR+6753&hl=zh-TW&gl=TW&ceid=TW:zh-"
     },
     "5410": {
       "symbol": "5410",
       "name": "國眾",
       "market": "TW",
       "updated_at": "2027-01-01T18:32+08:00",
-      "items": []
+      "items": [],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%9C%8B%E7%9C%BE%22+%E5%8F%B0%E8%82%A1+OR+5410&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "5353": {
       "symbol": "5353",
@@ -4323,7 +4442,8 @@
           "market_reaction": "當日價格反應相對有限（+0.2%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%8F%B0%E6%9E%97%22+%E5%8F%B0%E8%82%A1+OR+5353&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "6525": {
       "symbol": "6525",
@@ -4355,7 +4475,8 @@
           "market_reaction": "當日價格反應相對有限（-0.2%）。 目前仍在 VCP 成形階段。",
           "vcp_relation": "VCP 4/5；量縮"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E6%8D%B7%E6%95%8F-KY%22+%E5%8F%B0%E8%82%A1+OR+6525&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "1229": {
       "symbol": "1229",
@@ -4399,7 +4520,8 @@
           "market_reaction": "當日價格反應相對有限（+0.1%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E8%81%AF%E8%8F%AF%22+%E5%8F%B0%E8%82%A1+OR+1229&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "3044": {
       "symbol": "3044",
@@ -4443,7 +4565,8 @@
           "market_reaction": "當日價格反應相對有限（-0.1%）。 目前仍在 VCP 成形階段。",
           "vcp_relation": "VCP 4/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E5%81%A5%E9%BC%8E%22+%E5%8F%B0%E8%82%A1+OR+3044&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "6146": {
       "symbol": "6146",
@@ -4487,7 +4610,8 @@
           "market_reaction": "當日價格反應相對有限（+0.0%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 2/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E8%80%95%E8%88%88%22+%E5%8F%B0%E8%82%A1+OR+6146&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "6907": {
       "symbol": "6907",
@@ -4531,7 +4655,8 @@
           "market_reaction": "當日價格反應偏強（+3.2%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E9%9B%85%E7%89%B9%E5%8A%9B-KY%22+%E5%8F%B0%E8%82%A1+OR+6907&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "5536": {
       "symbol": "5536",
@@ -4575,7 +4700,8 @@
           "market_reaction": "當日價格反應偏強（+2.8%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E8%81%96%E6%9A%89%2A%22+%E5%8F%B0%E8%82%A1+OR+5536&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "8374": {
       "symbol": "8374",
@@ -4619,7 +4745,8 @@
           "market_reaction": "當日價格反應偏強（+2.5%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E7%BE%85%E6%98%87%22+%E5%8F%B0%E8%82%A1+OR+8374&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "5288": {
       "symbol": "5288",
@@ -4663,7 +4790,8 @@
           "market_reaction": "當日價格反應相對有限（-1.9%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E8%B1%90%E7%A5%A5-KY%22+%E5%8F%B0%E8%82%A1+OR+5288&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "6541": {
       "symbol": "6541",
@@ -4707,7 +4835,8 @@
           "market_reaction": "當日價格反應相對有限（+1.6%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E6%B3%B0%E7%A6%8F-KY%22+%E5%8F%B0%E8%82%A1+OR+6541&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     },
     "4953": {
       "symbol": "4953",
@@ -4739,7 +4868,8 @@
           "market_reaction": "當日價格反應相對有限（+1.1%）。 目前處於突破後追蹤階段。",
           "vcp_relation": "VCP 1/5"
         }
-      ]
+      ],
+      "fetch_error": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22%E7%B7%AF%E8%87%B4%22+%E5%8F%B0%E8%82%A1+OR+4953&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     }
   }
 }
