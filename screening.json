@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02 02:51",
+  "generated_at": "2027-01-02 03:34",
   "timezone": "Asia/Taipei",
   "new_feature_version": 2,
   "dual_snapshot_version": 1,
@@ -40,8 +40,8 @@
     },
     "US": {
       "data_date": "2026-12-31",
-      "count": 183,
-      "scanned_at": "2027-01-02 02:33",
+      "count": 184,
+      "scanned_at": "2027-01-02 03:33",
       "snapshot_type": "intraday"
     }
   },
@@ -7023,7 +7023,9 @@
     "7874": "禾碩康-KY",
     "7881": "科明",
     "6599": "普達系統",
-    "7762": "吉晟生"
+    "7762": "吉晟生",
+    "ANT": "ANT",
+    "MDLN": "MDLN"
   },
   "theme_weight_mode": "evidence",
   "theme_weight_shadow_history": [
@@ -106207,7 +106209,7 @@
         "data_date": "2026-12-31",
         "name": "Align Technology",
         "source": "VCPulse scanner",
-        "rs_rating": 34,
+        "rs_rating": 33,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -106263,7 +106265,7 @@
         "data_date": "2026-12-31",
         "name": "Alphabet Inc. (Class A)",
         "source": "VCPulse scanner",
-        "rs_rating": 28,
+        "rs_rating": 27,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -106309,7 +106311,7 @@
         "data_date": "2026-12-31",
         "name": "Amazon",
         "source": "VCPulse scanner",
-        "rs_rating": 74,
+        "rs_rating": 73,
         "tt_count": 7,
         "tt_fail": []
       },
@@ -106555,6 +106557,20 @@
           4,
           5,
           6,
+          7
+        ]
+      },
+      "APP": {
+        "price": 493.24,
+        "prev_close": 495.14,
+        "data_date": "2026-12-31",
+        "name": "AppLovin",
+        "source": "VCPulse scanner",
+        "rs_rating": 87,
+        "tt_count": 4,
+        "tt_fail": [
+          2,
+          4,
           7
         ]
       },
@@ -106897,7 +106913,7 @@
         "data_date": "2026-12-31",
         "name": "Block, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 57,
+        "rs_rating": 56,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -107090,7 +107106,7 @@
         "data_date": "2026-12-31",
         "name": "C.H. Robinson",
         "source": "VCPulse scanner",
-        "rs_rating": 37,
+        "rs_rating": 36,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -107499,7 +107515,7 @@
         "data_date": "2026-12-31",
         "name": "Citigroup",
         "source": "VCPulse scanner",
-        "rs_rating": 31,
+        "rs_rating": 30,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -107826,7 +107842,7 @@
         "data_date": "2026-12-31",
         "name": "CRH plc",
         "source": "VCPulse scanner",
-        "rs_rating": 30,
+        "rs_rating": 29,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -108040,7 +108056,7 @@
         "data_date": "2026-12-31",
         "name": "Dexcom",
         "source": "VCPulse scanner",
-        "rs_rating": 70,
+        "rs_rating": 69,
         "tt_count": 6,
         "tt_fail": [
           4
@@ -108069,7 +108085,7 @@
         "data_date": "2026-12-31",
         "name": "Digital Realty",
         "source": "VCPulse scanner",
-        "rs_rating": 47,
+        "rs_rating": 46,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -108122,7 +108138,7 @@
         "data_date": "2026-12-31",
         "name": "Domino's",
         "source": "VCPulse scanner",
-        "rs_rating": 73,
+        "rs_rating": 72,
         "tt_count": 5,
         "tt_fail": [
           2,
@@ -108335,7 +108351,7 @@
         "data_date": "2026-12-31",
         "name": "Elevance Health",
         "source": "VCPulse scanner",
-        "rs_rating": 64,
+        "rs_rating": 63,
         "tt_count": 5,
         "tt_fail": [
           1,
@@ -108406,7 +108422,7 @@
         "data_date": "2026-12-31",
         "name": "EQT Corporation",
         "source": "VCPulse scanner",
-        "rs_rating": 32,
+        "rs_rating": 31,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -109368,7 +109384,7 @@
         "data_date": "2026-12-31",
         "name": "Hubbell Incorporated",
         "source": "VCPulse scanner",
-        "rs_rating": 35,
+        "rs_rating": 34,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -109533,7 +109549,7 @@
         "data_date": "2026-12-31",
         "name": "Intel",
         "source": "VCPulse scanner",
-        "rs_rating": 20,
+        "rs_rating": 19,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -109624,7 +109640,7 @@
         "data_date": "2026-12-31",
         "name": "Intuitive Surgical",
         "source": "VCPulse scanner",
-        "rs_rating": 46,
+        "rs_rating": 45,
         "tt_count": 2,
         "tt_fail": [
           2,
@@ -109824,7 +109840,7 @@
         "data_date": "2026-12-31",
         "name": "Keysight Technologies",
         "source": "VCPulse scanner",
-        "rs_rating": 50,
+        "rs_rating": 49,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -109839,7 +109855,7 @@
         "data_date": "2026-12-31",
         "name": "Kimberly-Clark",
         "source": "VCPulse scanner",
-        "rs_rating": 50,
+        "rs_rating": 49,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -109945,7 +109961,7 @@
         "data_date": "2026-12-31",
         "name": "L3Harris",
         "source": "VCPulse scanner",
-        "rs_rating": 47,
+        "rs_rating": 46,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -110021,7 +110037,7 @@
         "data_date": "2026-12-31",
         "name": "Lennar",
         "source": "VCPulse scanner",
-        "rs_rating": 12,
+        "rs_rating": 11,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -110069,7 +110085,7 @@
         "data_date": "2026-12-31",
         "name": "Linde plc",
         "source": "VCPulse scanner",
-        "rs_rating": 59,
+        "rs_rating": 58,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -110276,7 +110292,7 @@
         "data_date": "2026-12-31",
         "name": "Masco",
         "source": "VCPulse scanner",
-        "rs_rating": 67,
+        "rs_rating": 66,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -110392,7 +110408,7 @@
         "data_date": "2026-12-31",
         "name": "Mettler Toledo",
         "source": "VCPulse scanner",
-        "rs_rating": 79,
+        "rs_rating": 78,
         "tt_count": 6,
         "tt_fail": [
           5
@@ -110404,7 +110420,7 @@
         "data_date": "2026-12-31",
         "name": "MGM Resorts",
         "source": "VCPulse scanner",
-        "rs_rating": 35,
+        "rs_rating": 34,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -110439,7 +110455,7 @@
         "data_date": "2026-12-31",
         "name": "Micron Technology",
         "source": "VCPulse scanner",
-        "rs_rating": 78,
+        "rs_rating": 77,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -110928,7 +110944,7 @@
         "data_date": "2026-12-31",
         "name": "Omnicom Group",
         "source": "VCPulse scanner",
-        "rs_rating": 76,
+        "rs_rating": 75,
         "tt_count": 7,
         "tt_fail": []
       },
@@ -110955,7 +110971,7 @@
         "data_date": "2026-12-31",
         "name": "Oneok",
         "source": "VCPulse scanner",
-        "rs_rating": 68,
+        "rs_rating": 67,
         "tt_count": 6,
         "tt_fail": [
           4
@@ -111298,7 +111314,7 @@
         "data_date": "2026-12-31",
         "name": "Prudential Financial",
         "source": "VCPulse scanner",
-        "rs_rating": 53,
+        "rs_rating": 52,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -111454,7 +111470,7 @@
         "data_date": "2026-12-31",
         "name": "Reddit",
         "source": "VCPulse scanner",
-        "rs_rating": 9,
+        "rs_rating": 8,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -111515,7 +111531,7 @@
         "data_date": "2026-12-31",
         "name": "Regions Financial Corporation",
         "source": "VCPulse scanner",
-        "rs_rating": 30,
+        "rs_rating": 29,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -111599,7 +111615,7 @@
         "data_date": "2026-12-31",
         "name": "Rockwell Automation",
         "source": "VCPulse scanner",
-        "rs_rating": 39,
+        "rs_rating": 38,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -111624,7 +111640,7 @@
         "data_date": "2026-12-31",
         "name": "Rollins, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 43,
+        "rs_rating": 42,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -112442,7 +112458,7 @@
         "data_date": "2026-12-31",
         "name": "Twilio",
         "source": "VCPulse scanner",
-        "rs_rating": 38,
+        "rs_rating": 37,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -112818,7 +112834,7 @@
         "data_date": "2026-12-31",
         "name": "W. R. Berkley Corporation",
         "source": "VCPulse scanner",
-        "rs_rating": 65,
+        "rs_rating": 64,
         "tt_count": 5,
         "tt_fail": [
           5,
@@ -112893,7 +112909,7 @@
         "data_date": "2026-12-31",
         "name": "Waters Corporation",
         "source": "VCPulse scanner",
-        "rs_rating": 85,
+        "rs_rating": 84,
         "tt_count": 7,
         "tt_fail": []
       },
@@ -113118,7 +113134,7 @@
         "data_date": "2026-12-31",
         "name": "Zimmer Biomet",
         "source": "VCPulse scanner",
-        "rs_rating": 75,
+        "rs_rating": 74,
         "tt_count": 5,
         "tt_fail": [
           5,
@@ -113149,6 +113165,13 @@
         "name": "SPCX",
         "source": "VCPulse scanner"
       },
+      "ANT": {
+        "price": 144.7,
+        "prev_close": 153.37,
+        "data_date": "2026-12-31",
+        "name": "ANT",
+        "source": "VCPulse scanner"
+      },
       "ASML": {
         "price": 1354.29,
         "prev_close": 1367.67,
@@ -113166,6 +113189,16 @@
           7
         ]
       },
+      "SHOP": {
+        "price": 172.11,
+        "prev_close": 176.06,
+        "data_date": "2026-12-31",
+        "name": "SHOP",
+        "source": "VCPulse scanner",
+        "rs_rating": 84,
+        "tt_count": 7,
+        "tt_fail": []
+      },
       "ARM": {
         "price": 171.56,
         "prev_close": 175.4,
@@ -113180,16 +113213,6 @@
           5,
           7
         ]
-      },
-      "SHOP": {
-        "price": 172.11,
-        "prev_close": 176.06,
-        "data_date": "2026-12-31",
-        "name": "SHOP",
-        "source": "VCPulse scanner",
-        "rs_rating": 84,
-        "tt_count": 7,
-        "tt_fail": []
       },
       "PDD": {
         "price": 86.48,
@@ -113266,6 +113289,20 @@
           6
         ]
       },
+      "MDLN": {
+        "price": 39.29,
+        "prev_close": 40.6,
+        "data_date": "2026-12-31",
+        "name": "MDLN",
+        "source": "VCPulse scanner",
+        "rs_rating": 52,
+        "tt_count": 4,
+        "tt_fail": [
+          2,
+          3,
+          6
+        ]
+      },
       "RKLB": {
         "price": 51.95,
         "prev_close": 53.46,
@@ -113273,24 +113310,6 @@
         "name": "RKLB",
         "source": "VCPulse scanner",
         "rs_rating": 12,
-        "tt_count": 0,
-        "tt_fail": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6,
-          7
-        ]
-      },
-      "MSTR": {
-        "price": 64.1,
-        "prev_close": 62.42,
-        "data_date": "2026-12-31",
-        "name": "MSTR",
-        "source": "VCPulse scanner",
-        "rs_rating": 4,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -113317,6 +113336,24 @@
           7
         ]
       },
+      "MSTR": {
+        "price": 64.1,
+        "prev_close": 62.42,
+        "data_date": "2026-12-31",
+        "name": "MSTR",
+        "source": "VCPulse scanner",
+        "rs_rating": 4,
+        "tt_count": 0,
+        "tt_fail": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      },
       "NBIS": {
         "price": 85.94,
         "prev_close": 88.2,
@@ -113327,40 +113364,6 @@
         "tt_count": 1,
         "tt_fail": [
           1,
-          3,
-          4,
-          5,
-          6,
-          7
-        ]
-      },
-      "CRWV": {
-        "price": 51.57,
-        "prev_close": 53.82,
-        "data_date": "2026-12-31",
-        "name": "CRWV",
-        "source": "VCPulse scanner",
-        "rs_rating": 8,
-        "tt_count": 2,
-        "tt_fail": [
-          1,
-          2,
-          3,
-          4,
-          7
-        ]
-      },
-      "ALNY": {
-        "price": 170.58,
-        "prev_close": 172.91,
-        "data_date": "2026-12-31",
-        "name": "ALNY",
-        "source": "VCPulse scanner",
-        "rs_rating": 7,
-        "tt_count": 0,
-        "tt_fail": [
-          1,
-          2,
           3,
           4,
           5,
@@ -113405,7 +113408,7 @@
         "data_date": "2026-12-31",
         "name": "GFS",
         "source": "VCPulse scanner",
-        "rs_rating": 20,
+        "rs_rating": 19,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -113518,7 +113521,7 @@
         "data_date": "2026-12-31",
         "name": "Protagonist Therapeutics, Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 83,
+        "rs_rating": 82,
         "tt_count": 7,
         "tt_fail": []
       },
@@ -113575,7 +113578,7 @@
         "data_date": "2026-12-31",
         "name": "Transocean Ltd.",
         "source": "VCPulse scanner",
-        "rs_rating": 37,
+        "rs_rating": 36,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -113805,7 +113808,7 @@
         "data_date": "2026-12-31",
         "name": "Fluor Corp",
         "source": "VCPulse scanner",
-        "rs_rating": 62,
+        "rs_rating": 61,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -113972,7 +113975,7 @@
         "data_date": "2026-12-31",
         "name": "Txnm Energy Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 55,
+        "rs_rating": 54,
         "tt_count": 5,
         "tt_fail": [
           2,
@@ -114100,7 +114103,7 @@
         "data_date": "2026-12-31",
         "name": "Hut 8 Corp.",
         "source": "VCPulse scanner",
-        "rs_rating": 18,
+        "rs_rating": 17,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -114195,7 +114198,7 @@
         "data_date": "2026-12-31",
         "name": "Southwest Gas Holdings, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 45,
+        "rs_rating": 44,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -114232,7 +114235,7 @@
         "data_date": "2026-12-31",
         "name": "Valley National Bancorp",
         "source": "VCPulse scanner",
-        "rs_rating": 41,
+        "rs_rating": 40,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -114248,7 +114251,7 @@
         "data_date": "2026-12-31",
         "name": "Esco Technologies Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 23,
+        "rs_rating": 22,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -114266,7 +114269,7 @@
         "data_date": "2026-12-31",
         "name": "MiniMed Group, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 72
+        "rs_rating": 71
       },
       "ORA": {
         "price": 82.96,
@@ -114292,7 +114295,7 @@
         "data_date": "2026-12-31",
         "name": "Clear Secure, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 86,
+        "rs_rating": 85,
         "tt_count": 6,
         "tt_fail": [
           2
@@ -114411,7 +114414,7 @@
         "data_date": "2026-12-31",
         "name": "Novanta Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 61,
+        "rs_rating": 60,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -114913,7 +114916,7 @@
         "data_date": "2026-12-31",
         "name": "Kodiak Gas Services, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 33,
+        "rs_rating": 32,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -114962,7 +114965,7 @@
         "data_date": "2026-12-31",
         "name": "Lumen Technologies, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 18,
+        "rs_rating": 17,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -115290,7 +115293,7 @@
         "data_date": "2026-12-31",
         "name": "Golar Lng Ltd",
         "source": "VCPulse scanner",
-        "rs_rating": 48,
+        "rs_rating": 47,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -115422,7 +115425,7 @@
         "data_date": "2026-12-31",
         "name": "Csw Industrials, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 44,
+        "rs_rating": 43,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -115450,7 +115453,7 @@
         "data_date": "2026-12-31",
         "name": "Cogent Biosciences, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 16,
+        "rs_rating": 15,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -115563,7 +115566,7 @@
         "data_date": "2026-12-31",
         "name": "RadNet, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 33,
+        "rs_rating": 32,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -115624,7 +115627,7 @@
         "data_date": "2026-12-31",
         "name": "Apple Hospitality REIT, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 87,
+        "rs_rating": 86,
         "tt_count": 6,
         "tt_fail": [
           5
@@ -115669,7 +115672,7 @@
         "data_date": "2026-12-31",
         "name": "Patterson Uti Energy Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 80,
+        "rs_rating": 79,
         "tt_count": 5,
         "tt_fail": [
           2,
@@ -115737,7 +115740,7 @@
         "data_date": "2026-12-31",
         "name": "Enova International, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 49,
+        "rs_rating": 48,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -115789,7 +115792,7 @@
         "data_date": "2026-12-31",
         "name": "Ufp Industries Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 25,
+        "rs_rating": 24,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -115868,7 +115871,7 @@
         "data_date": "2026-12-31",
         "name": "Cactus, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 60,
+        "rs_rating": 59,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -116014,7 +116017,7 @@
         "data_date": "2026-12-31",
         "name": "Urban Outfitters Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 36,
+        "rs_rating": 35,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -116084,7 +116087,7 @@
         "data_date": "2026-12-31",
         "name": "Laureate Education, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 32,
+        "rs_rating": 31,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -116286,7 +116289,7 @@
         "data_date": "2026-12-31",
         "name": "ServisFirst Bancshares, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 34,
+        "rs_rating": 33,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -116538,7 +116541,7 @@
         "data_date": "2026-12-31",
         "name": "Texas Capital Bancshares Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 27,
+        "rs_rating": 26,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -116724,7 +116727,7 @@
         "data_date": "2026-12-31",
         "name": "Construction Partners, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 11,
+        "rs_rating": 10,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -116855,7 +116858,7 @@
         "data_date": "2026-12-31",
         "name": "Oceaneering International Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 40,
+        "rs_rating": 39,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -117154,7 +117157,7 @@
         "data_date": "2026-12-31",
         "name": "Cabot Corp",
         "source": "VCPulse scanner",
-        "rs_rating": 22,
+        "rs_rating": 21,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -117213,7 +117216,7 @@
         "data_date": "2026-12-31",
         "name": "Highwoods Properties, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 58,
+        "rs_rating": 57,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -117291,7 +117294,7 @@
         "data_date": "2026-12-31",
         "name": "Kadant Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 38,
+        "rs_rating": 37,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -117326,7 +117329,7 @@
         "data_date": "2026-12-31",
         "name": "Teradata Corp",
         "source": "VCPulse scanner",
-        "rs_rating": 66,
+        "rs_rating": 65,
         "tt_count": 6,
         "tt_fail": [
           5
@@ -117351,7 +117354,7 @@
         "data_date": "2026-12-31",
         "name": "First Bancorp",
         "source": "VCPulse scanner",
-        "rs_rating": 31,
+        "rs_rating": 30,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -117520,7 +117523,7 @@
         "data_date": "2026-12-31",
         "name": "Knife River Corp",
         "source": "VCPulse scanner",
-        "rs_rating": 19,
+        "rs_rating": 18,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -117796,7 +117799,7 @@
         "data_date": "2026-12-31",
         "name": "Kulicke & Soffa Industries Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 13,
+        "rs_rating": 12,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -117932,7 +117935,7 @@
         "data_date": "2026-12-31",
         "name": "Dyne Therapeutics, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 42,
+        "rs_rating": 41,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -118479,7 +118482,7 @@
         "data_date": "2026-12-31",
         "name": "Brookdale Senior Living Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 29,
+        "rs_rating": 28,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -118496,7 +118499,7 @@
         "data_date": "2026-12-31",
         "name": "Euronet Worldwide, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 51,
+        "rs_rating": 50,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -118651,7 +118654,7 @@
         "data_date": "2026-12-31",
         "name": "Kb Home",
         "source": "VCPulse scanner",
-        "rs_rating": 17,
+        "rs_rating": 16,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -118730,7 +118733,7 @@
         "data_date": "2026-12-31",
         "name": "CarGurus, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 46,
+        "rs_rating": 45,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -118850,7 +118853,7 @@
         "data_date": "2026-12-31",
         "name": "Lci Industries",
         "source": "VCPulse scanner",
-        "rs_rating": 44,
+        "rs_rating": 43,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -118883,7 +118886,7 @@
         "data_date": "2026-12-31",
         "name": "EquipmentShare.com Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 26,
+        "rs_rating": 25,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -119003,7 +119006,7 @@
         "data_date": "2026-12-31",
         "name": "Sonos Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 81,
+        "rs_rating": 80,
         "tt_count": 7,
         "tt_fail": []
       },
@@ -119262,7 +119265,7 @@
         "data_date": "2026-12-31",
         "name": "Imax Corp",
         "source": "VCPulse scanner",
-        "rs_rating": 71,
+        "rs_rating": 70,
         "tt_count": 6,
         "tt_fail": [
           5
@@ -119309,7 +119312,7 @@
         "data_date": "2026-12-31",
         "name": "Legence Corp.",
         "source": "VCPulse scanner",
-        "rs_rating": 11,
+        "rs_rating": 10,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -119454,7 +119457,7 @@
         "data_date": "2026-12-31",
         "name": "Veeco Instruments Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 25,
+        "rs_rating": 24,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -119500,7 +119503,7 @@
         "data_date": "2026-12-31",
         "name": "InvenTrust Properties Corp.",
         "source": "VCPulse scanner",
-        "rs_rating": 45,
+        "rs_rating": 44,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -119592,7 +119595,7 @@
         "data_date": "2026-12-31",
         "name": "Beacon Financial Corp",
         "source": "VCPulse scanner",
-        "rs_rating": 41,
+        "rs_rating": 40,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -119944,7 +119947,7 @@
         "data_date": "2026-12-31",
         "name": "Ducommun Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 56,
+        "rs_rating": 55,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -120184,7 +120187,7 @@
         "data_date": "2026-12-31",
         "name": "Artisan Partners Asset Management Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 24,
+        "rs_rating": 23,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -120229,7 +120232,7 @@
         "data_date": "2026-12-31",
         "name": "BOISE CASCADE Co",
         "source": "VCPulse scanner",
-        "rs_rating": 15,
+        "rs_rating": 14,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -120451,7 +120454,7 @@
         "data_date": "2026-12-31",
         "name": "Xenia Hotels & Resorts, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 77,
+        "rs_rating": 76,
         "tt_count": 5,
         "tt_fail": [
           1,
@@ -120508,7 +120511,7 @@
         "data_date": "2026-12-31",
         "name": "Ingevity Corp",
         "source": "VCPulse scanner",
-        "rs_rating": 21,
+        "rs_rating": 20,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -121089,7 +121092,7 @@
         "data_date": "2026-12-31",
         "name": "Albany Innovative Materials, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 54,
+        "rs_rating": 53,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -121458,7 +121461,7 @@
         "data_date": "2026-12-31",
         "name": "Newmark Group, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 15,
+        "rs_rating": 14,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -121527,7 +121530,7 @@
         "data_date": "2026-12-31",
         "name": "StoneCo Ltd.",
         "source": "VCPulse scanner",
-        "rs_rating": 9,
+        "rs_rating": 8,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -121821,7 +121824,7 @@
         "data_date": "2026-12-31",
         "name": "Ani Pharmaceuticals Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 52,
+        "rs_rating": 51,
         "tt_count": 3,
         "tt_fail": [
           2,
@@ -121865,7 +121868,7 @@
         "data_date": "2026-12-31",
         "name": "Interface Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 28,
+        "rs_rating": 27,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -122145,7 +122148,7 @@
         "data_date": "2026-12-31",
         "name": "NovaGold Corp",
         "source": "VCPulse scanner",
-        "rs_rating": 10,
+        "rs_rating": 9,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -122274,7 +122277,7 @@
         "data_date": "2026-12-31",
         "name": "Upstart Holdings, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 8,
+        "rs_rating": 7,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -122496,7 +122499,7 @@
         "data_date": "2026-12-31",
         "name": "ICF International, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 51,
+        "rs_rating": 50,
         "tt_count": 5,
         "tt_fail": [
           1,
@@ -122644,7 +122647,7 @@
         "data_date": "2026-12-31",
         "name": "1St Source Corp",
         "source": "VCPulse scanner",
-        "rs_rating": 48,
+        "rs_rating": 47,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -122911,7 +122914,7 @@
         "data_date": "2026-12-31",
         "name": "Mannkind Corp",
         "source": "VCPulse scanner",
-        "rs_rating": 69,
+        "rs_rating": 68,
         "tt_count": 6,
         "tt_fail": [
           7
@@ -122960,7 +122963,7 @@
         "data_date": "2026-12-31",
         "name": "Tecnoglass Holdings Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 84,
+        "rs_rating": 83,
         "tt_count": 7,
         "tt_fail": []
       },
@@ -123026,7 +123029,7 @@
         "data_date": "2026-12-31",
         "name": "Universal Technical Institute Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 63,
+        "rs_rating": 62,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -123526,7 +123529,7 @@
         "data_date": "2026-12-31",
         "name": "Sylvamo Corp",
         "source": "VCPulse scanner",
-        "rs_rating": 40,
+        "rs_rating": 39,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -123550,7 +123553,7 @@
         "data_date": "2026-12-31",
         "name": "Harmonic Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 52,
+        "rs_rating": 51,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -124006,7 +124009,7 @@
         "data_date": "2026-12-31",
         "name": "DIEBOLD NIXDORF, Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 14,
+        "rs_rating": 13,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -124038,7 +124041,7 @@
         "data_date": "2026-12-31",
         "name": "Adient plc",
         "source": "VCPulse scanner",
-        "rs_rating": 17,
+        "rs_rating": 16,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -124195,7 +124198,7 @@
         "data_date": "2026-12-31",
         "name": "Shoals Technologies Group, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 19,
+        "rs_rating": 18,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -125057,7 +125060,7 @@
         "data_date": "2026-12-31",
         "name": "Trimas Corp",
         "source": "VCPulse scanner",
-        "rs_rating": 49,
+        "rs_rating": 48,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -125349,7 +125352,7 @@
         "data_date": "2026-12-31",
         "name": "Dauch Corp",
         "source": "VCPulse scanner",
-        "rs_rating": 14,
+        "rs_rating": 13,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -125708,7 +125711,7 @@
         "data_date": "2026-12-31",
         "name": "Scansource, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 42,
+        "rs_rating": 41,
         "tt_count": 3,
         "tt_fail": [
           1,
@@ -126001,7 +126004,7 @@
         "data_date": "2026-12-31",
         "name": "Metropolitan Bank Holding Corp.",
         "source": "VCPulse scanner",
-        "rs_rating": 39,
+        "rs_rating": 38,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -126120,7 +126123,7 @@
         "data_date": "2026-12-31",
         "name": "Mitek Systems Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 82,
+        "rs_rating": 81,
         "tt_count": 7,
         "tt_fail": []
       },
@@ -126504,7 +126507,7 @@
         "data_date": "2026-12-31",
         "name": "ProPetro Holding Corp.",
         "source": "VCPulse scanner",
-        "rs_rating": 10,
+        "rs_rating": 9,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -126658,7 +126661,7 @@
         "data_date": "2026-12-31",
         "name": "Zenas BioPharma, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 24,
+        "rs_rating": 23,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -126908,7 +126911,7 @@
         "data_date": "2026-12-31",
         "name": "Revolve Group, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 23,
+        "rs_rating": 22,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -127169,7 +127172,7 @@
         "data_date": "2026-12-31",
         "name": "Ardelyx, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 12,
+        "rs_rating": 11,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -127798,7 +127801,7 @@
         "data_date": "2026-12-31",
         "name": "Rigel Pharmaceuticals Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 43,
+        "rs_rating": 42,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -127841,7 +127844,7 @@
         "data_date": "2026-12-31",
         "name": "Sonic Automotive Inc",
         "source": "VCPulse scanner",
-        "rs_rating": 27,
+        "rs_rating": 26,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -127886,7 +127889,7 @@
         "data_date": "2026-12-31",
         "name": "Flex LNG Ltd.",
         "source": "VCPulse scanner",
-        "rs_rating": 16,
+        "rs_rating": 15,
         "tt_count": 0,
         "tt_fail": [
           1,
@@ -130208,7 +130211,7 @@
         "data_date": "2026-12-31",
         "name": "New ERA Energy & Digital, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 29,
+        "rs_rating": 28,
         "tt_count": 4,
         "tt_fail": [
           1,
@@ -130428,7 +130431,7 @@
         "data_date": "2026-12-31",
         "name": "Franklin BSP Realty Trust, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 22,
+        "rs_rating": 21,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -130526,7 +130529,7 @@
         "data_date": "2026-12-31",
         "name": "Generate Biomedicines, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 21
+        "rs_rating": 20
       },
       "TRTX": {
         "price": 6.63,
@@ -130891,7 +130894,7 @@
         "data_date": "2026-12-31",
         "name": "4D Molecular Therapeutics, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 26,
+        "rs_rating": 25,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -133424,7 +133427,7 @@
         "data_date": "2026-12-31",
         "name": "Power Solutions International, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 13,
+        "rs_rating": 12,
         "tt_count": 1,
         "tt_fail": [
           1,
@@ -134890,7 +134893,7 @@
         "data_date": "2026-12-31",
         "name": "Nu Skin Enterprises, Inc.",
         "source": "VCPulse scanner",
-        "rs_rating": 36,
+        "rs_rating": 35,
         "tt_count": 2,
         "tt_fail": [
           1,
@@ -218563,7 +218566,7 @@
       "avg_value_20d": 271188740.0,
       "industry": "",
       "split_adjusted": false,
-      "rs_rating": 37,
+      "rs_rating": 36,
       "rs_universe": 1566,
       "tt_count": 1,
       "tt_fail": [
@@ -218944,7 +218947,7 @@
       "avg_value_20d": 36267619.0,
       "industry": "",
       "split_adjusted": false,
-      "rs_rating": 63,
+      "rs_rating": 62,
       "rs_universe": 1566,
       "tt_count": 2,
       "tt_fail": [
@@ -219601,7 +219604,7 @@
       "avg_value_20d": 12547608.0,
       "industry": "",
       "split_adjusted": false,
-      "rs_rating": 69,
+      "rs_rating": 68,
       "rs_universe": 1566,
       "tt_count": 6,
       "tt_fail": [
@@ -221456,7 +221459,7 @@
       "avg_value_20d": 55116820.0,
       "industry": "",
       "split_adjusted": false,
-      "rs_rating": 55,
+      "rs_rating": 54,
       "rs_universe": 1566,
       "tt_count": 5,
       "tt_fail": [
@@ -221734,7 +221737,7 @@
       "avg_value_20d": 205432002.0,
       "industry": "",
       "split_adjusted": false,
-      "rs_rating": 73,
+      "rs_rating": 72,
       "rs_universe": 1566,
       "tt_count": 5,
       "tt_fail": [
@@ -223774,7 +223777,7 @@
       "avg_value_20d": 9212137826.0,
       "industry": "",
       "split_adjusted": false,
-      "rs_rating": 74,
+      "rs_rating": 73,
       "rs_universe": 1566,
       "tt_count": 7,
       "tt_fail": [],
@@ -224602,7 +224605,7 @@
       "avg_value_20d": 304555484.0,
       "industry": "",
       "split_adjusted": false,
-      "rs_rating": 85,
+      "rs_rating": 84,
       "rs_universe": 1566,
       "tt_count": 7,
       "tt_fail": [],
@@ -230663,7 +230666,7 @@
       "avg_value_20d": 78028729.0,
       "industry": "",
       "split_adjusted": false,
-      "rs_rating": 72,
+      "rs_rating": 71,
       "rs_universe": 1566,
       "tt_count": null,
       "tt_fail": [],
@@ -231036,7 +231039,7 @@
       "avg_value_20d": 22501869.0,
       "industry": "",
       "split_adjusted": false,
-      "rs_rating": 40,
+      "rs_rating": 39,
       "rs_universe": 1566,
       "tt_count": 2,
       "tt_fail": [
@@ -231045,6 +231048,101 @@
         4,
         5,
         7
+      ],
+      "is_new": false,
+      "new_reason": ""
+    },
+    {
+      "market": "US",
+      "symbol": "MDLN",
+      "name": "MDLN",
+      "exchange": "",
+      "score": 4,
+      "stop_price": 40.62,
+      "breakout_vol_ratio": null,
+      "score_components": {
+        "trend": true,
+        "two_contractions": true,
+        "contracting": true,
+        "volume_dry": false,
+        "pivot_condition": true
+      },
+      "structure_quality_good": false,
+      "structure_quality_label": "",
+      "structure_quality_components": {
+        "trend": true,
+        "two_contractions": true,
+        "regression_contracting": true,
+        "volume_dry": false,
+        "atr20_to_60_le_1": true,
+        "pivot_valid": true,
+        "current_clear_trigger": false
+      },
+      "atr20_to_60": 0.8812,
+      "contractions": [
+        12.4966,
+        12.1442,
+        7.6718,
+        1.8836
+      ],
+      "contraction_bars": [
+        10,
+        7,
+        3,
+        2
+      ],
+      "time_shrinking": true,
+      "last_tight": true,
+      "contracts": "-12% → -12% → -8% → -2%",
+      "pivot": 42.16,
+      "last": 39.29,
+      "distance": -6.81,
+      "change_pct": -3.23,
+      "volume_dry": false,
+      "type": "forming",
+      "state": "⚪ VCP 成形中",
+      "squeeze_level": "weak",
+      "squeeze_state": "🩷 一般壓縮",
+      "momentum": "↓ 空方增強",
+      "momentum_dir": "bear_down",
+      "squeeze_run_days": 21,
+      "squeeze_fire_days": null,
+      "squeeze_fire": false,
+      "squeeze_fire_dir": null,
+      "squeeze_fire_prev_level": "",
+      "squeeze_fire_prev_bars": 0,
+      "sqz_w_level": "",
+      "sqz_w_run": 0,
+      "sqz_w_fire_weeks": 2,
+      "sqz_w_fire": false,
+      "sqz_w_fire_dir": "bull",
+      "sqz_w_prev_level": "weak",
+      "sqz_w_prev_bars": 15,
+      "sqz_w_partial": true,
+      "combo": true,
+      "breakout_days": null,
+      "breakout_date": null,
+      "breakout_return_pct": null,
+      "breakout_high_pct": null,
+      "holding_pivot": false,
+      "pulse_signal": "wait",
+      "pulse_label": "⏳ 等待",
+      "pulse_points": 1.5,
+      "pulse_reasons": [
+        "VCP 4/5",
+        "一般壓縮"
+      ],
+      "data_date": "2026-12-31",
+      "avg_value_20d": 500646406.0,
+      "industry": "",
+      "split_adjusted": false,
+      "rs_rating": 52,
+      "rs_universe": 1566,
+      "tt_count": 4,
+      "tt_fail": [
+        2,
+        3,
+        6
       ],
       "is_new": false,
       "new_reason": ""
@@ -231788,6 +231886,5 @@
       "is_new": false,
       "new_reason": ""
     }
-  ],
-  "benchmark_refreshed_at": "2027-01-02 02:51"
+  ]
 }
